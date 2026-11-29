@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-11-29T13:36:34.896Z",
+  "trend": {
+    "id": "t_da971d6d6f",
+    "title": "Essager Magnetic Wireless Charger Car Phone Holder 15W RGB Seven Color Light Fast…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 87.09528427273833,
+    "keywords": [
+      "essager",
+      "magnetic",
+      "wireless",
+      "charger",
+      "car",
+      "phone",
+      "holder",
+      "15w"
+    ],
+    "query": "essager magnetic wireless charger",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007097351039:12000039392015377&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "5000 sold",
+    "eligible": true,
+    "observedAt": "2026-11-29T13:36:22.976Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Essager Magnetic Wireless Charger Car Phone Holder 15W RGB Seven Color Light Fast…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007097351039:12000039392015377&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "5000 sold",
+        "score": 87.09528427273833
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "essager magnetic wireless charger",
+    "url": "",
+    "images": [],
+    "costZar": 255,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

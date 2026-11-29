@@ -1,0 +1,124 @@
+{
+  "generatedAt": "2026-11-29T13:36:34.896Z",
+  "trend": {
+    "id": "t_4055c73081",
+    "title": "Car Memory Foam Neck Pillow Protection Lumbar Backrest Cushion Lumbar Cushion Car…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81,
+    "keywords": [
+      "car",
+      "memory",
+      "foam",
+      "neck",
+      "pillow",
+      "protection",
+      "lumbar",
+      "backrest"
+    ],
+    "query": "car memory foam neck",
+    "category": "home",
+    "url": "https://www.aliexpress.com/item/3256807252086703.html",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-11-29T13:36:22.976Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Car Memory Foam Neck Pillow Protection Lumbar Backrest Cushion Lumbar Cushion Car…",
+        "url": "https://www.aliexpress.com/item/3256807252086703.html",
+        "traffic": "10000 sold",
+        "score": 81
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Car Memory Foam Neck Pillow Protection Lumbar Backrest Cushion Lumbar Cushion Car Headrest Cushion Amagi",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006997317228:12000038991077513&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S13a6bb84c3e74dfaa3503e76d8603c4dU.jpg"
+      ],
+      "costZar": 40,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "360° Adjustable Memory Foam Car Headrest Pillow Ice-silk Fabric Kids Adult Car Travel Head Neck Support Relieve Fatigue",
+      "url": "https://www.aliexpress.com/item/3256809197698051.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sd3b20d0c59dc4ec484428f9677bb6ef5d.jpg"
+      ],
+      "costZar": 334,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Car Memory Foam Neck Pillow Protection Lumbar Backrest Cushion Lumbar Cushion Car Headrest Cushion",
+      "url": "https://www.aliexpress.com/item/3256807252086703.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S74c33d031ceb44a2abef79aa5d7d93b7n.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Car Memory Foam Neck Pillow & Lumbar Waist Support Cushion for Car Seat",
+      "url": "https://www.aliexpress.com/item/3256812987665051.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sbb69a4616db249f58244908d1816d70bf.jpg"
+      ],
+      "costZar": 81,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Car Memory Foam Neck Pillow Protection Lumbar Backrest Cushion Lumbar Cushion Car Headrest Cushion",
+    "url": "https://www.aliexpress.com/item/3256807252086703.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S74c33d031ceb44a2abef79aa5d7d93b7n.jpg"
+    ],
+    "costZar": 19,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+  },
+  "decision": "Saved as draft (high confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

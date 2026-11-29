@@ -1,0 +1,124 @@
+{
+  "generatedAt": "2026-11-29T13:36:34.896Z",
+  "trend": {
+    "id": "t_23718ad5ac",
+    "title": "180ML Mini Air Humidifier USB Electric Aroma Diffuser Essential Oil Purifier…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 84,
+    "keywords": [
+      "180ml",
+      "mini",
+      "air",
+      "humidifier",
+      "usb",
+      "electric",
+      "aroma",
+      "diffuser"
+    ],
+    "query": "180ml mini air humidifier",
+    "category": "home",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008248103251:12000044371305078&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "100000 sold",
+    "eligible": true,
+    "observedAt": "2026-11-29T13:36:22.976Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "180ML Mini Air Humidifier USB Electric Aroma Diffuser Essential Oil Purifier…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008248103251:12000044371305078&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "100000 sold",
+        "score": 84
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "180ML Mini Air Humidifier USB Electric Aroma Diffuser Essential Oil Purifier Aromatherapy Mist Maker Lights For Car Home Bedroom",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007240353619:12000039918829357&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S110db4df6d3a4cd6892ede566abdbcbd0.jpg"
+      ],
+      "costZar": 87,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Portable Air Humidifier Aroma Essential Oil Diffuser for Home Car Aromatherapy 180ML USB Aroma Humidifier with LED Color Lamp",
+      "url": "https://www.aliexpress.com/item/3256809606753026.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S89b6aa0ec91a434d905928ff926144a7S.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "180ML mini Air Humidifier Aromatherapy Diffuser Essential Oil Aromatherapy Spray Household Bedroom Car Mounted mute Humidifier",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009384512035:12000048937579553&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sbd4400a254b948b996a6f5425d0edd63p.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "180ML Mini USB Electric Air Humidifier Essential Oil Aroma Diffuser with Mist Maker Lights for Car Home Bedroom",
+      "url": "https://www.aliexpress.com/item/3256813453926234.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S27a19462fb97404b82eb5bb319ca73d3X.png"
+      ],
+      "costZar": 76,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "180ML mini Air Humidifier Aromatherapy Diffuser Essential Oil Aromatherapy Spray Household Bedroom Car Mounted mute Humidifier",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009384512035:12000048937579553&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sbd4400a254b948b996a6f5425d0edd63p.jpg"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+  },
+  "decision": "Saved as draft (high confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
