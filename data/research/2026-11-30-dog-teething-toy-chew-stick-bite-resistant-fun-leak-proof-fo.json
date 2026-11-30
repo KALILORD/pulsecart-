@@ -1,0 +1,124 @@
+{
+  "generatedAt": "2026-11-30T15:50:00.987Z",
+  "trend": {
+    "id": "t_cafcbe6c4c",
+    "title": "Dog Teething Toy Chew Stick Bite Resistant Fun Leak Proof Food Toy Pet Teether Cleaner…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 82.01084275689499,
+    "keywords": [
+      "dog",
+      "teething",
+      "toy",
+      "chew",
+      "stick",
+      "bite",
+      "resistant",
+      "fun"
+    ],
+    "query": "dog teething toy chew",
+    "category": "pets",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007038408023:12000039179636410&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "4000 sold",
+    "eligible": true,
+    "observedAt": "2026-11-30T15:49:49.774Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Dog Teething Toy Chew Stick Bite Resistant Fun Leak Proof Food Toy Pet Teether Cleaner…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007038408023:12000039179636410&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "4000 sold",
+        "score": 82.01084275689499
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Dog Teething Toy Chew Stick Bite Resistant Fun Leak Proof Food Toy Pet Teether Cleaner Stick",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007038408023:12000039179636410&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S5f625c16673848228ab1b688b25b1f21J.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "HH-Dog Sound Plush Toy Hot Dog Chewing Toy Pet Grinding Teeth Squeaky Plush Toy Puppy Bite-resistant Interactive Chew Toy",
+      "url": "https://www.aliexpress.com/item/3256809850973802.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S5740d7ec34b44f64af5356aa6c9e214fa.jpg"
+      ],
+      "costZar": 27,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Funny Santa Claus Christmas Dog Toys Teeth Cleaning Elk Dog Toy Gingerbread Man Bite Resistant Interactive Pet Toy Xmas Gift",
+      "url": "https://www.aliexpress.com/item/3256813384054081.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sd47a8241e9464543bd59e06484b4b987p.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Dog Toys Chew Pet Dog Chew Toys Rubber Bone Toy Bite Resistant Puppy Interactive Stick Puppy Chewing Toy Squeaky Interactive Dog Toys",
+      "url": "https://www.aliexpress.com/item/3256813276306929.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sd06fc5295f164f129297a87eb42cd28fY.jpg"
+      ],
+      "costZar": 35,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Dog Teething Toy Chew Stick Bite Resistant Fun Leak Proof Food Toy Pet Teether Cleaner Stick",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007038408023:12000039179636410&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S5f625c16673848228ab1b688b25b1f21J.jpg"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+  },
+  "decision": "Published automatically (high confidence, landed R71).",
+  "localLeads": []
+}

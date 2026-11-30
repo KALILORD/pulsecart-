@@ -1,0 +1,119 @@
+{
+  "generatedAt": "2026-11-30T15:50:00.987Z",
+  "trend": {
+    "id": "t_e81bc9c54b",
+    "title": "we buy cars",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 82.79588001734407,
+    "keywords": [
+      "buy",
+      "cars"
+    ],
+    "query": "we buy cars",
+    "event": "Warning from WeBuyCars to anyone selling their cars, and a businessman files to liquidate luxury car dealership in South Africa",
+    "category": "lifestyle",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "500+",
+    "eligible": true,
+    "observedAt": "2026-11-30T15:49:49.980Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "we buy cars",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "500+",
+        "score": 82.79588001734407
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Oversized Car Microfiber Towel – Strong Absorbent Wash Cloth & High-Efficiency Cleaning Wipe, Dark Gray",
+      "url": "https://www.aliexpress.com/item/3256813207157372.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S2c6c36b2c3284e27bc9e3cfa53970908B.jpg"
+      ],
+      "costZar": 49,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Multi Purpose Car Wash Microfiber Towel Double Sided Thick Cleaning Cloth Super Absorbent Lint Free Drying Rag for Window Table",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013255639240:12000060703986088&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sbbccd53416eb4ef8b9abd797f4a5f14bJ.jpg"
+      ],
+      "costZar": 23,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Thicken Microfiber Cleaning Cloths Lint Free Microfiber Cleaning Towel Cloths Reusable Cleaning Towels Absorbent for Car Window",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013265972507:12000060694791366&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S60271a1111ba4886a1bef573472740bbV.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Car F1 Ferrari Bburago 1:43 F1 Ferrari SF23 SF24 # 16 # 55 Die Casting Model Car Toy Collection First order equation Las Vegas 16 SF23 Monza 55",
+      "url": "https://www.aliexpress.com/item/3256807773958760.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sa2c9781d4fe740f686a1455e1aa5e134o.png"
+      ],
+      "costZar": 228,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Thicken Microfiber Cleaning Cloths Lint Free Microfiber Cleaning Towel Cloths Reusable Cleaning Towels Absorbent for Car Window",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013265972507:12000060694791366&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S60271a1111ba4886a1bef573472740bbV.jpg"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+  },
+  "decision": "Published automatically (high confidence, landed R71).",
+  "localLeads": []
+}

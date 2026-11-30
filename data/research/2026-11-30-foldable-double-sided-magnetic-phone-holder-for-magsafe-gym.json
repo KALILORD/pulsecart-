@@ -1,0 +1,124 @@
+{
+  "generatedAt": "2026-11-30T15:50:00.987Z",
+  "trend": {
+    "id": "t_64776ac2db",
+    "title": "Magnetic Phone Holder Foldable Double Sided Magnetic Phone Holder for Magsafe Gym…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 82.01084275689499,
+    "keywords": [
+      "magnetic",
+      "phone",
+      "holder",
+      "foldable",
+      "double",
+      "sided",
+      "magnetic",
+      "phone"
+    ],
+    "query": "magnetic phone holder foldable",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256811919219334.html",
+    "traffic": "4000 sold",
+    "eligible": true,
+    "observedAt": "2026-11-30T15:49:49.774Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Magnetic Phone Holder Foldable Double Sided Magnetic Phone Holder for Magsafe Gym…",
+        "url": "https://www.aliexpress.com/item/3256811919219334.html",
+        "traffic": "4000 sold",
+        "score": 82.01084275689499
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "360° Vacuum Magnetic Phone Holder Suction Cup Car Mount Foldable Desk Stand Strong Magnet for iPhone Samsung Android Universal",
+      "url": "https://www.aliexpress.com/item/3256813444528325.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S390010fbb93e4cb89ab2f26f23c07cc5P.jpg"
+      ],
+      "costZar": 69,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Magnetic Suction Cup Phone Mount for MagSafe 360° Adjustable Foldable Car Holder Pocket Size Portable Car Mount",
+      "url": "https://www.aliexpress.com/item/3256812117849165.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sfccefce69e484a0e8b46e4767ddc2bc1u.jpg"
+      ],
+      "costZar": 113,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Foldable Double Sided Magnetic Phone Holder for Magsafe Gym Treadmill Universal Folding Car Holder Magnetic Smartphone Stand",
+      "url": "https://www.aliexpress.com/item/3256811919219334.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sea4c24f9978c4adaae0c423d58a042c4L.jpg"
+      ],
+      "costZar": 59,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Magnetic Phone Holder Foldable Vacuum Magnet Car Bracket Upgraded Version Multi-angles Adjustment Strong Magnetic Suck Foldable Car Navigation Phone Holder",
+      "url": "https://www.aliexpress.com/item/3256813440602990.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Se912327573b9466f8e1422dcc0400661v.jpg"
+      ],
+      "costZar": 179,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Foldable Double Sided Magnetic Phone Holder for Magsafe Gym Treadmill Universal Folding Car Holder Magnetic Smartphone Stand",
+    "url": "https://www.aliexpress.com/item/3256811919219334.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sea4c24f9978c4adaae0c423d58a042c4L.jpg"
+    ],
+    "costZar": 59,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+  },
+  "decision": "Published automatically (high confidence, landed R124).",
+  "localLeads": []
+}

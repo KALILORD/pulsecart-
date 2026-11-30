@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-11-30T15:50:00.987Z",
+  "trend": {
+    "id": "t_07c3bcb588",
+    "title": "7 Egg Cooker Machine with Auto Power Off Multi-Function Portable Breakfast Maker for…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.7157213520477,
+    "keywords": [
+      "egg",
+      "cooker",
+      "machine",
+      "auto",
+      "power",
+      "off",
+      "multi",
+      "function"
+    ],
+    "query": "egg cooker machine auto",
+    "category": "lifestyle",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006860686853:12000061644312236&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "8000 sold",
+    "eligible": true,
+    "observedAt": "2026-11-30T15:49:49.774Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "7 Egg Cooker Machine with Auto Power Off Multi-Function Portable Breakfast Maker for…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006860686853:12000061644312236&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "8000 sold",
+        "score": 79.7157213520477
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "egg cooker machine auto",
+    "url": "",
+    "images": [],
+    "costZar": 240,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
