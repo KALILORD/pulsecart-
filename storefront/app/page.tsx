@@ -38,7 +38,7 @@ export default function HomePage() {
     "Free delivery over R500",
     "New trends scanned daily",
     "7-day returns",
-    "Packed in South Africa",
+    "Ships from overseas suppliers",
     ...products.map((product) => product.title),
     "Trend radar updated daily",
   ];
@@ -206,7 +206,7 @@ export default function HomePage() {
               <p className="eyebrow text-signal-deep">The drop</p>
               <h2 className="mt-3 text-4xl font-bold sm:text-5xl">This week&apos;s edit.</h2>
               <p className="mt-4 text-slate">
-                Three picks, each with a real reason to exist. We check the supplier, the landed
+                Every pick has a real reason to exist. We check the supplier, the landed
                 cost and the delivery window before anything goes live.
               </p>
             </div>

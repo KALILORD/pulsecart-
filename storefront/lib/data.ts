@@ -16,7 +16,7 @@ const FALLBACK_CONFIG: SiteConfig = {
     locale: "en-ZA",
   },
   legal: {
-    companyName: "PulseCart (Pty) Ltd",
+    companyName: "PulseCart",
     registrationNumber: "TODO",
     address: "Johannesburg, South Africa",
     returnsDays: 7,

@@ -44,8 +44,8 @@
     "x": { "enabled": false, "mode": "manual" }
   },
   "legal": {
-    "companyName": "PulseCart (Pty) Ltd",
-    "registrationNumber": "TODO",
+    "companyName": "PulseCart",
+    "registrationNumber": "not registered",
     "address": "Johannesburg, South Africa",
     "returnsDays": 7,
     "deliveryEstimate": "7-14 working days"

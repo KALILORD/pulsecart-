@@ -36,9 +36,11 @@ export default function ShippingPage() {
             <div>
               <h2 className="text-2xl font-bold">Delivery</h2>
               <p className="mt-3 text-sm leading-relaxed text-slate">
-                We deliver nationwide across South Africa. Orders are packed after stock is
-                confirmed, then handed to a tracked courier. The estimate below is from dispatch,
-                not from the moment you place the order.
+                We deliver nationwide across South Africa. Goods are sourced from overseas suppliers
+                and shipped from the supplier; PulseCart does not pack in a South African warehouse.
+                Once we confirm stock, we order from the supplier and it ships to you. The estimate
+                below is <strong>estimated</strong> from dispatch, not guaranteed, and not from the
+                moment you place the order.
               </p>
 
               <div className="mt-5 overflow-hidden rounded-2xl border border-ink/10 bg-white">
@@ -70,6 +72,9 @@ export default function ShippingPage() {
               <p className="mt-3 text-xs leading-relaxed text-slate">
                 Delivery is calculated at checkout. Remote areas may take an extra day or two. If
                 your address is outside the courier network, we will contact you before dispatch.
+                Because goods ship from overseas, any customs, import duties or VAT at destination
+                are not included and may be charged by local authorities; you are responsible for
+                those unless stated otherwise. Exact origin country is not guaranteed per item.
               </p>
             </div>
 
@@ -140,6 +145,13 @@ export default function ShippingPage() {
                     Wrong size or colour, where the listing offered a choice.
                   </li>
                 </ul>
+                <p className="mt-4 text-sm leading-relaxed text-slate">
+                  <strong>Statutory rights.</strong> Nothing in this policy limits your rights under
+                  the Consumer Protection Act. Goods that are defective, damaged, faulty, incorrect
+                  or not fit for purpose are covered beyond the {site.legal.returnsDays}-day
+                  change-of-mind window where the law requires. We are not a lawyer — this is
+                  practical, not legal advice.
+                </p>
                 <h3 className="mt-5 text-sm font-semibold">What is not eligible?</h3>
                 <ul className="mt-3 space-y-2 text-sm leading-relaxed text-slate">
                   <li className="flex items-start gap-2">
