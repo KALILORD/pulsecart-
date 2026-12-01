@@ -1,0 +1,124 @@
+{
+  "generatedAt": "2026-12-01T22:53:56.677Z",
+  "trend": {
+    "id": "t_f92548def4",
+    "title": "Car Air Freshener Essential Oil, Provides a Long-Lasting Fragrance to Your Car, One…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.01084275689499,
+    "keywords": [
+      "car",
+      "air",
+      "freshener",
+      "essential",
+      "oil",
+      "provides",
+      "long",
+      "lasting"
+    ],
+    "query": "car air freshener essential",
+    "category": "auto",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012309921153:12000058039941361&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "4000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-01T22:53:44.707Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Car Air Freshener Essential Oil, Provides a Long-Lasting Fragrance to Your Car, One…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012309921153:12000058039941361&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "4000 sold",
+        "score": 79.01084275689499
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Car Air Freshener Bubble Gum Scent Organic Cans Odor Eliminator Essential Long-Lasting Strong Fragrance For Auto Home Closet",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008001267204:12000043218131866&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S0bde5d48ab69434db8498f7dbbe0b17dN.jpg"
+      ],
+      "costZar": 23,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Car Air Freshener Essential Oil, Provides a Long-Lasting Fragrance to Your Car, One Bottle Lasts for 180 Days",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012736739630:12000059189061915&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Se7dc257aa0724c838c5e41772d922863g.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Car Air Freshener Set Hanging Car Perfume Spray Diamond Crystal Bottle Wooden Cap Long Lasting Fresh Scent Odor Eliminator Auto Interior Accessories Black Pink Grey Orange",
+      "url": "https://www.aliexpress.com/item/3256813436757954.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S90fb921f458049018a9a9be4647a5ff44.jpg"
+      ],
+      "costZar": 73,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Stick On Trash Can Deodorizer Pods LongLasting Fragrance Powerful Odor Eliminator Osmanthus Lavender Selif Adhesive Air Freshene",
+      "url": "https://www.aliexpress.com/item/3256813471833139.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S181de01d723845ba8c6517b0176be530Y.png"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Car Air Freshener Essential Oil, Provides a Long-Lasting Fragrance to Your Car, One Bottle Lasts for 180 Days",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012736739630:12000059189061915&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Se7dc257aa0724c838c5e41772d922863g.jpg"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+  },
+  "decision": "Published automatically (high confidence, landed R71).",
+  "localLeads": []
+}

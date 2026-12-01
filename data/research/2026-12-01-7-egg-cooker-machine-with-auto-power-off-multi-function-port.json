@@ -1,0 +1,124 @@
+{
+  "generatedAt": "2026-12-01T22:53:56.677Z",
+  "trend": {
+    "id": "t_d8b5a87913",
+    "title": "Egg Cooker Automatic Power Off Home 7 Eggs Multi-Functional Steamed Egg Custard Boiled…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.49528427273833,
+    "keywords": [
+      "egg",
+      "cooker",
+      "automatic",
+      "power",
+      "off",
+      "home",
+      "eggs",
+      "multi"
+    ],
+    "query": "egg cooker automatic power",
+    "category": "home",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007329937455:12000040291274377&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "5000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-01T22:53:44.707Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Egg Cooker Automatic Power Off Home 7 Eggs Multi-Functional Steamed Egg Custard Boiled…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007329937455:12000040291274377&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "5000 sold",
+        "score": 79.49528427273833
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "7 Egg Cooker Machine with Auto Power Off Multi-Function Portable Breakfast Maker for Steaming Custard and Boiling Eggs",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006860686853:12000038541882343&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sce7872e8e21c4be0a5b35085303c0aaf0.jpg"
+      ],
+      "costZar": 75,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Automatic Electric Egg Streamer Multifunctional Electric Egg Boiler Double Layers Egg Cooker Mini Kitchen Breakfast Machine",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006782829741:12000062037322686&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sfa86cd8cd81c46829a8a391171116bfau.jpg"
+      ],
+      "costZar": 75,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Egg Cooker Automatic Power Off Home 7 Eggs Multi-Functional Steamed Egg Custard Boiled Egg Machine Breakfast Artifact",
+      "url": "https://www.aliexpress.com/item/3256809857784081.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S91759732f3db49e494f5b9d05885371fN.jpg"
+      ],
+      "costZar": 120,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Egg Cooker Automatic Power Off NEW Multifunctional Electric Egg Cooker Heater Automatic Power Off Mini Eggs Food Steamer Poacher Breakfast Cooking Machine EU",
+      "url": "https://www.aliexpress.com/item/3256805781994152.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sf4cd954d9ce04e6784f86f5bcfc64b97w.jpg"
+      ],
+      "costZar": 79,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "7 Egg Cooker Machine with Auto Power Off Multi-Function Portable Breakfast Maker for Steaming Custard and Boiling Eggs",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006860686853:12000038541882343&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sce7872e8e21c4be0a5b35085303c0aaf0.jpg"
+    ],
+    "costZar": 75,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+  },
+  "decision": "Published automatically (high confidence, landed R140).",
+  "localLeads": []
+}

@@ -1,0 +1,124 @@
+{
+  "generatedAt": "2026-12-01T22:53:56.677Z",
+  "trend": {
+    "id": "t_cf5c763a06",
+    "title": "Kitchen Gadgets 3-in-1Hand-cranked Rotating Fruit/Vegetable Peeler Stainless Steel…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78.38632997712426,
+    "keywords": [
+      "kitchen",
+      "gadgets",
+      "1hand",
+      "cranked",
+      "rotating",
+      "fruit",
+      "vegetable",
+      "peeler"
+    ],
+    "query": "kitchen gadgets 1hand cranked",
+    "category": "home",
+    "url": "https://www.aliexpress.com/item/3256808706926265.html",
+    "traffic": "3000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-01T22:53:44.707Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Kitchen Gadgets 3-in-1Hand-cranked Rotating Fruit/Vegetable Peeler Stainless Steel…",
+        "url": "https://www.aliexpress.com/item/3256808706926265.html",
+        "traffic": "3000 sold",
+        "score": 78.38632997712426
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "3-in-1Hand-cranked Rotating Fruit/Vegetable Peeler Stainless Steel Blades Apple Cutter Household Peeling Machine Kitchen Gadgets",
+      "url": "https://www.aliexpress.com/item/3256810467160535.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3df35a43118a4725869161f669fefcb8D.jpg"
+      ],
+      "costZar": 195,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Hand Crank Meat Grinder Portable Manual Food Mincer For Meat Vegetables Fruits Nuts Sausage Making Kitchen Chopper Tool",
+      "url": "https://www.aliexpress.com/item/3256811438484269.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S688b7ad164db4723870acaab5c31fcbfm.jpeg"
+      ],
+      "costZar": 105,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "1 PC Hand Crank Shredder Butter Cheese Stainless Steel Rotary Grater Kitchen Tools",
+      "url": "https://www.aliexpress.com/item/3256810403621038.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S457f12df05364bbabe872788270ea5e0p.jpg"
+      ],
+      "costZar": 66,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Kitchen Gadget 1Pc Round Microwave Egg Steamer Plastic Egg Poacher Nonstick Cooker Reusable Kitchen Gadget Quick Breakfast Egg Mold 2 Cavity",
+      "url": "https://www.aliexpress.com/item/3256813306700660.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sc8ddac6fe2cd40dfa421bb983c78d36fI.jpeg"
+      ],
+      "costZar": 69,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "1 PC Hand Crank Shredder Butter Cheese Stainless Steel Rotary Grater Kitchen Tools",
+    "url": "https://www.aliexpress.com/item/3256810403621038.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S457f12df05364bbabe872788270ea5e0p.jpg"
+    ],
+    "costZar": 66,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch."
+  },
+  "decision": "Published automatically (high confidence, landed R131).",
+  "localLeads": []
+}

@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-01T22:53:56.677Z",
+  "trend": {
+    "id": "t_37daaff6d6",
+    "title": "Fitness Resistance Bands 5Pcs Tpe Resistance Bands Fitness Set Rubber Loop Strength…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78.38632997712426,
+    "keywords": [
+      "fitness",
+      "resistance",
+      "bands",
+      "5pcs",
+      "tpe",
+      "resistance",
+      "bands",
+      "fitness"
+    ],
+    "query": "fitness resistance bands 5pcs",
+    "category": "fitness",
+    "url": "https://www.aliexpress.com/item/3256809666578613.html",
+    "traffic": "3000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-01T22:53:44.707Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Fitness Resistance Bands 5Pcs Tpe Resistance Bands Fitness Set Rubber Loop Strength…",
+        "url": "https://www.aliexpress.com/item/3256809666578613.html",
+        "traffic": "3000 sold",
+        "score": 78.38632997712426
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "fitness resistance bands 5pcs",
+    "url": "",
+    "images": [],
+    "costZar": 295,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
