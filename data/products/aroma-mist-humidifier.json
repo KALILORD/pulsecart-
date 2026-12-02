@@ -17,9 +17,19 @@
   ],
   "priceZar": 327.99,
   "currency": "ZAR",
-  "images": ["/products/humidifier.webp"],
+  "images": [
+    "/products/humidifier.webp"
+  ],
   "category": "home",
-  "tags": ["Home & Living", "humidifier", "aroma diffuser", "mist", "desk", "South Africa", "trending"],
+  "tags": [
+    "Home & Living",
+    "humidifier",
+    "aroma diffuser",
+    "mist",
+    "desk",
+    "South Africa",
+    "trending"
+  ],
   "trend": {
     "id": "t_b601173c9a",
     "title": "Mini USB aroma diffusers and mist makers",
@@ -30,10 +40,15 @@
     "supplier": "AliExpress",
     "title": "Home Diffuser Steam Mini Mist Maker Negative Ion Humidifier Donuts Humidifier Features Negative Ion Humidifier",
     "url": "https://www.aliexpress.com/item/1005010460493935.html",
-    "images": ["/products/humidifier.webp"],
+    "images": [
+      "/products/humidifier.webp"
+    ],
     "costZar": 61,
     "shippingZar": 65,
-    "deliveryDays": [10, 18],
+    "deliveryDays": [
+      10,
+      18
+    ],
     "inStock": true,
     "confidence": "high",
     "notes": "Launch catalogue item. Supplier price and stock re-checked before dispatch.",
@@ -42,10 +57,16 @@
   "seo": {
     "title": "Aroma Mist Humidifier | PulseCart",
     "description": "A desk-sized aroma mist humidifier with a warm night-light glow. Quiet, USB-powered and delivered across South Africa.",
-    "keywords": ["aroma humidifier", "mist maker", "desk humidifier", "essential oil diffuser", "South Africa"]
+    "keywords": [
+      "aroma humidifier",
+      "mist maker",
+      "desk humidifier",
+      "essential oil diffuser",
+      "South Africa"
+    ]
   },
   "status": "published",
   "demo": true,
   "createdAt": "2026-11-02T20:01:00.000Z",
-  "updatedAt": "2026-11-02T20:01:00.000Z"
+  "updatedAt": "2026-12-02T14:05:08.428Z"
 }

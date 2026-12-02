@@ -17,9 +17,19 @@
   ],
   "priceZar": 256.99,
   "currency": "ZAR",
-  "images": ["/products/bottle-charms.webp"],
+  "images": [
+    "/products/bottle-charms.webp"
+  ],
   "category": "home",
-  "tags": ["Home & Living", "mini bottles", "craft", "charms", "diy", "South Africa", "trending"],
+  "tags": [
+    "Home & Living",
+    "mini bottles",
+    "craft",
+    "charms",
+    "diy",
+    "South Africa",
+    "trending"
+  ],
   "trend": {
     "id": "t_demo_bottle_charms",
     "title": "Miniature bottle charms for phone cases and crafts",
@@ -30,10 +40,15 @@
     "supplier": "AliExpress",
     "title": "Mini Bottle decoration 50 Pieces of Mini Drink Bottle Doll House Decoration, DIY Mobile Phone Case Wine Bottle Doll House Decoration",
     "url": "https://www.aliexpress.com/item/1005008811901531.html",
-    "images": ["/products/bottle-charms.webp"],
+    "images": [
+      "/products/bottle-charms.webp"
+    ],
     "costZar": 34,
     "shippingZar": 65,
-    "deliveryDays": [10, 18],
+    "deliveryDays": [
+      10,
+      18
+    ],
     "inStock": true,
     "confidence": "high",
     "notes": "Launch catalogue item. Supplier price and stock re-checked before dispatch.",
@@ -42,10 +57,16 @@
   "seo": {
     "title": "Mini Bottle Charm Set — 50 Pieces | PulseCart",
     "description": "Fifty assorted miniature bottle charms for phone cases, resin, dollhouses and craft projects. Delivered across South Africa.",
-    "keywords": ["mini bottle charms", "craft supplies", "phone case charms", "dollhouse bottles", "South Africa"]
+    "keywords": [
+      "mini bottle charms",
+      "craft supplies",
+      "phone case charms",
+      "dollhouse bottles",
+      "South Africa"
+    ]
   },
   "status": "published",
   "demo": true,
   "createdAt": "2026-11-02T20:02:00.000Z",
-  "updatedAt": "2026-11-02T20:02:00.000Z"
+  "updatedAt": "2026-12-02T14:05:09.694Z"
 }

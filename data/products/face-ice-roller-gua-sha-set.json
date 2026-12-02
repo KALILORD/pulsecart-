@@ -17,9 +17,19 @@
   ],
   "priceZar": 230.99,
   "currency": "ZAR",
-  "images": ["/products/ice-roller.webp"],
+  "images": [
+    "/products/ice-roller.webp"
+  ],
   "category": "beauty",
-  "tags": ["Beauty & Wellness", "ice roller", "gua sha", "skincare", "self care", "South Africa", "trending"],
+  "tags": [
+    "Beauty & Wellness",
+    "ice roller",
+    "gua sha",
+    "skincare",
+    "self care",
+    "South Africa",
+    "trending"
+  ],
   "trend": {
     "id": "t_2fc25de2f2",
     "title": "Facial ice rollers and gua sha sets",
@@ -30,10 +40,15 @@
     "supplier": "AliExpress",
     "title": "1pc Ice Roller For Face And Eye Facial Beauty Ice Roller Skin Care Tools Ice Facial Cube Silicone Ice Mold Beauty Accessories",
     "url": "https://www.aliexpress.com/item/1005008106912760.html",
-    "images": ["/products/ice-roller.webp"],
+    "images": [
+      "/products/ice-roller.webp"
+    ],
     "costZar": 24,
     "shippingZar": 65,
-    "deliveryDays": [10, 18],
+    "deliveryDays": [
+      10,
+      18
+    ],
     "inStock": true,
     "confidence": "high",
     "notes": "Launch catalogue item. Supplier price and stock re-checked before dispatch.",
@@ -42,10 +57,16 @@
   "seo": {
     "title": "Face Ice Roller & Gua Sha Set | PulseCart",
     "description": "The five-minute morning de-puff. Shop the face ice roller and gua sha set, delivered nationwide across South Africa.",
-    "keywords": ["face ice roller", "gua sha set", "skincare tools", "de-puff", "South Africa"]
+    "keywords": [
+      "face ice roller",
+      "gua sha set",
+      "skincare tools",
+      "de-puff",
+      "South Africa"
+    ]
   },
   "status": "published",
   "demo": true,
   "createdAt": "2026-11-02T20:00:00.000Z",
-  "updatedAt": "2026-11-02T20:00:00.000Z"
+  "updatedAt": "2026-12-02T14:05:09.093Z"
 }
