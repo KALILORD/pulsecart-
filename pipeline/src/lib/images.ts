@@ -79,7 +79,7 @@ export async function generateAiConcept(
   if (!env.geminiApiKey) return null;
 
   const apiKey = env.geminiApiKey;
-  const model = "gemini-2.0-flash-preview-image-generation";
+  const model = env.geminiImageModel;
   const base64 = reference.toString("base64");
   const prompt = [
     "Using the supplied product photo as the ONLY product reference, create a clean studio-style product image.",
@@ -117,13 +117,24 @@ export async function generateAiConcept(
 
     const data = (await response.json()) as {
       candidates?: Array<{
-        content?: { parts?: Array<{ inlineData?: { data?: string }; text?: string }> };
+        content?: {
+          parts?: Array<{
+            inlineData?: { data?: string };
+            inline_data?: { data?: string };
+            text?: string;
+          }>;
+        };
       }>;
     };
     const parts = data.candidates?.[0]?.content?.parts ?? [];
-    const imagePart = parts.find((part) => part.inlineData?.data);
-    if (!imagePart?.inlineData?.data) return null;
-    return Buffer.from(imagePart.inlineData.data, "base64");
+    const encoded = parts
+      .map((part) => part.inlineData?.data ?? part.inline_data?.data)
+      .find((value): value is string => typeof value === "string" && value.length > 0);
+    if (!encoded) {
+      warn("images", "AI image API returned no image data", JSON.stringify(data).slice(0, 300));
+      return null;
+    }
+    return Buffer.from(encoded, "base64");
   } catch (error) {
     warn("images", "AI image error", (error as Error).message);
     return null;

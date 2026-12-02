@@ -1,4 +1,6 @@
 import path from "node:path";
+import { readFile } from "node:fs/promises";
+import { env, ROOT } from "../config";
 import { log, warn } from "../lib/log";
 import { listJson, writeJson } from "../lib/store";
 import {
@@ -26,44 +28,65 @@ export async function imagesStage(): Promise<Product[]> {
     return [];
   }
 
-  let processed = 0;
+  let localised = 0;
   let concepts = 0;
+  const conceptLimit = env.aiImagesPerRun;
 
   for (const product of list) {
     const source = product.images[0];
-    if (!source || !source.startsWith("http")) continue; // already local
 
-    const local = await processSupplierImage(source, product.slug, 1);
-    if (!local) {
-      warn("images", `could not process ${product.slug}`);
-      continue;
+    // 1. Localise a remote supplier photo if still needed.
+    if (source && source.startsWith("http")) {
+      const local = await processSupplierImage(source, product.slug, 1);
+      if (local) {
+        product.images = [local.file, ...product.images.slice(1)];
+        localised += 1;
+      } else {
+        warn("images", `could not localise ${product.slug}`);
+      }
     }
 
-    product.images = [local.file, ...product.images.slice(1)];
-    processed += 1;
-
-    // AI concept is optional: needs a Gemini key, and never replaces the real photo.
-    try {
-      const downloaded = await fetch(source, { signal: AbortSignal.timeout(25_000) });
-      if (downloaded.ok) {
-        const buffer = Buffer.from(await downloaded.arrayBuffer());
-        const concept = await generateAiConcept(buffer, product.title);
-        if (concept) {
-          const saved = await saveAiConcept(concept, product.slug);
-          if (saved) {
-            product.aiConceptImage = saved.file;
-            concepts += 1;
+    // 2. AI concept — optional, limited per run, never replaces the real photo.
+    if (env.geminiApiKey && !product.aiConceptImage && concepts < conceptLimit) {
+      const referencePath = product.images[0];
+      if (referencePath) {
+        try {
+          let reference: Buffer | null = null;
+          if (referencePath.startsWith("http")) {
+            const response = await fetch(referencePath, {
+              signal: AbortSignal.timeout(25_000),
+            });
+            if (response.ok) reference = Buffer.from(await response.arrayBuffer());
+          } else {
+            reference = await readFile(
+              path.join(ROOT, "storefront", "public", referencePath.replace(/^\//, "")),
+            );
           }
+
+          if (reference) {
+            const concept = await generateAiConcept(reference, product.title);
+            if (concept) {
+              const saved = await saveAiConcept(concept, product.slug);
+              if (saved) {
+                product.aiConceptImage = saved.file;
+                concepts += 1;
+                log("images", `concept created for ${product.slug}`, saved.file);
+              }
+            }
+          }
+        } catch (error) {
+          warn("images", `concept skipped for ${product.slug}`, (error as Error).message);
         }
       }
-    } catch (error) {
-      warn("images", `AI concept skipped for ${product.slug}`, (error as Error).message);
     }
 
     product.updatedAt = new Date().toISOString();
     writeJson(path.join(PRODUCTS_DIR, `${product.slug}.json`), product);
   }
 
-  log("images", `${processed} product image(s) localised, ${concepts} AI concept(s)`);
+  log(
+    "images",
+    `${localised} image(s) localised, ${concepts} AI concept(s) (limit ${conceptLimit}/run)`,
+  );
   return list;
 }
