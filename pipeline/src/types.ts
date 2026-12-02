@@ -13,7 +13,7 @@ export type Confidence = "high" | "medium" | "low";
 
 export type ProductStatus = "draft" | "published" | "archived";
 
-export type PostStatus = "queued" | "published" | "failed" | "manual";
+export type PostStatus = "queued" | "published" | "failed" | "manual" | "needs_review";
 
 export interface ChannelConfig {
   enabled: boolean;

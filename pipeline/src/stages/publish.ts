@@ -2,6 +2,7 @@ import path from "node:path";
 import { config, POSTS_DIR } from "../config";
 import { log, warn } from "../lib/log";
 import { readJson, writeJson } from "../lib/store";
+import { reviewSocialText } from "./content";
 import { publishBluesky } from "../channels/bluesky";
 import { publishMastodon } from "../channels/mastodon";
 import { publishTelegram } from "../channels/telegram";
@@ -18,6 +19,23 @@ const PUBLISHERS: Partial<Record<Channel, Publisher>> = {
 export async function publishStage(): Promise<SocialPost[]> {
   const queuePath = path.join(POSTS_DIR, "queue.json");
   const queue = readJson<SocialPost[]>(queuePath, []);
+
+  // Re-check every queued post against the honesty gate before publishing.
+  let held = 0;
+  for (const post of queue) {
+    if (post.status !== "queued") continue;
+    const issues = reviewSocialText(post.text);
+    if (issues.length > 0) {
+      post.status = "needs_review";
+      post.error = `Review: ${issues.join(", ")}`;
+      held += 1;
+    }
+  }
+  if (held > 0) {
+    warn("publish", `${held} queued post(s) held for review (unsupported claims)`);
+    writeJson(queuePath, queue);
+  }
+
   const queued = queue.filter((post) => post.status === "queued").sort((a, b) => a.scheduledFor.localeCompare(b.scheduledFor));
 
   if (queued.length === 0) {

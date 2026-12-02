@@ -86,7 +86,7 @@ FACTS (do not invent numbers, reviews, or claims):
 
 RULES:
 - South African English. Prices in rand with a capital R (e.g. R349).
-- Honest, confident, a little playful. No fake urgency, no fake reviews, no "best ever" claims.
+- Honest, confident, a little playful. NO fake urgency ("only X left", "hurry"), NO reviews/star counts, NO guarantees, NO local/packed-in-SA claims (goods ship from overseas suppliers), NO safety/certification claims (safe, certified, pet-friendly, non-toxic), NO superlatives (best, #1, perfect). A post containing any of these will be quarantined and never published.
 - Title max 65 characters, sentence case, no supplier spam or ALL CAPS.
 - Tagline max 90 characters.
 - Description: exactly 3 short paragraphs. First paragraph hooks into the trend. Second explains the product and who it is for. Third covers delivery and returns.
@@ -148,6 +148,26 @@ function normalizeGenerated(product: Product, generated: GeneratedContent | null
   };
 }
 
+/**
+ * Honesty review gate (deterministic, no API needed).
+ * Blocks organic posts containing claims we cannot back up, so they are parked
+ * for human review instead of being auto-published. Modelled on the review gate
+ * in the user's physics-made-simple pipeline.
+ */
+const BANNED_CLAIMS: Array<{ pattern: RegExp; reason: string }> = [
+  { pattern: /\b(only\s+\d+\s+left|last\s+\d+\s+(hours?|days?)|selling\s+fast|almost\s+sold\s+out|hurry|act\s+now)\b/i, reason: "fake urgency" },
+  { pattern: /\b(★{1,5}\s*\d|\d[\.,]\d\s*\/\s*5|five[- ]star|\d+\s*reviews?)\b/i, reason: "review count/stars we cannot verify" },
+  // Allow honest negations like "not guaranteed" / "no guarantee".
+  { pattern: /(?<!not\s)(?<!no\s)\b(guaranteed|money[- ]back\s+guarantee|risk[- ]free)\b/i, reason: "guarantee we do not offer" },
+  { pattern: /\b(local|made\s+in\s+(south\s+)?africa|packed\s+in\s+(south\s+)?africa|from\s+our\s+(sa|south african)\s+warehouse)\b/i, reason: "local origin claim while goods ship overseas" },
+  { pattern: /\b(safe|certified|sans|ce[- ]marked|pet[- ]friendly|non[- ]toxic|medical[- ]grade)\b/i, reason: "safety/certification claim without supplier proof" },
+  { pattern: /\b(best|number\s+one|#1|perfect|amazing|revolutionary)\b/i, reason: "unsupported superlative" },
+];
+
+export function reviewSocialText(text: string): string[] {
+  return BANNED_CLAIMS.filter((rule) => rule.pattern.test(text)).map((rule) => rule.reason);
+}
+
 function composeWithinLimit(body: string, url: string, limit: number): string {
   const tokenIndex = body.indexOf(URL_TOKEN);
 
@@ -180,6 +200,7 @@ function queueForProduct(product: Product, content: GeneratedContent, queue: Soc
     const url = productUrl(product.slug, channel);
     const automatic = channelConfig.enabled && channelConfig.mode !== "manual";
     const text = composeWithinLimit(content.social[channel], url, limits[channel]);
+    const issues = reviewSocialText(text);
 
     added.push({
       id: `post_${shortHash(`${product.id}:${channel}`, 10)}`,
@@ -189,8 +210,9 @@ function queueForProduct(product: Product, content: GeneratedContent, queue: Soc
       text,
       imageUrl: product.images[0],
       url,
-      status: automatic ? "queued" : "manual",
+      status: issues.length > 0 ? "needs_review" : automatic ? "queued" : "manual",
       scheduledFor: new Date(scheduled.getTime() + index * 15 * 60 * 1000).toISOString(),
+      ...(issues.length > 0 ? { error: `Review: ${issues.join(", ")}` } : {}),
     });
   });
 
@@ -231,7 +253,12 @@ export async function contentStage(): Promise<Product[]> {
     writeJson(path.join(PRODUCTS_DIR, `${product.slug}.json`), updated);
     const posts = queueForProduct(updated, content, queue);
     queue.push(...posts);
-    log("content", `Updated "${updated.title}"`, `${posts.length} new posts queued`);
+    const held = posts.filter((post) => post.status === "needs_review").length;
+    log(
+      "content",
+      `Updated "${updated.title}"`,
+      `${posts.length - held} queued, ${held} held for review`,
+    );
   }
 
   queue.sort((a, b) => a.scheduledFor.localeCompare(b.scheduledFor));
