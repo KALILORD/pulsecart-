@@ -52,6 +52,10 @@ export interface Product {
   compareAtPriceZar?: number;
   currency: "ZAR";
   images: string[];
+  /** Short demo clips (mp4/webm). Add your own real footage only. */
+  videos?: string[];
+  /** Real reviews collected after delivery. Never populate with invented ones. */
+  reviews?: Array<{ name: string; rating: number; text: string; date: string }>;
   category: string;
   tags: string[];
   trend: ProductTrendRef;
@@ -95,6 +99,7 @@ export interface BrandConfig {
   domain: string;
   email: string;
   whatsapp: string;
+  phone?: string;
   currency: "ZAR";
   market: string;
   locale: string;

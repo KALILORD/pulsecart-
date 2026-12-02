@@ -72,9 +72,23 @@ export default function ShippingPage() {
               <p className="mt-3 text-xs leading-relaxed text-slate">
                 Delivery is calculated at checkout. Remote areas may take an extra day or two. If
                 your address is outside the courier network, we will contact you before dispatch.
-                Because goods ship from overseas, any customs, import duties or VAT at destination
-                are not included and may be charged by local authorities; you are responsible for
-                those unless stated otherwise. Exact origin country is not guaranteed per item.
+              </p>
+              <p className="mt-3 text-xs leading-relaxed text-slate">
+                <strong>Customs, duties and tax.</strong> Prices are rand prices for the item; they
+                do not include customs duty, import VAT or courier import fees. SARS charges import
+                VAT at 15% on the customs value plus a 10% uplift plus any duty, and low-value
+                parcel rules are changing (the R500 VAT relief is being removed). Check the current
+                rules on{" "}
+                <a
+                  href="https://www.sars.gov.za/customs-and-excise/duties-and-taxes/duties-and-taxes-for-importers/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-semibold text-ink underline underline-offset-2"
+                >
+                  SARS&apos;s importer page
+                </a>{" "}
+                and ask your courier what it will charge. Exact origin country is not guaranteed
+                per item. We are not a tax adviser.
               </p>
             </div>
 

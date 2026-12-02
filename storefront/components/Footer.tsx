@@ -103,6 +103,16 @@ export function Footer({ brand, legal }: FooterProps) {
                   {brand.email}
                 </a>
               </li>
+              {brand.phone && (
+                <li>
+                  <a
+                    href={`tel:${brand.phone.replace(/[^0-9+]/g, "")}`}
+                    className="inline-flex items-center gap-2 text-paper/70 transition hover:text-acid"
+                  >
+                    {brand.phone} · support
+                  </a>
+                </li>
+              )}
               <li>
                 <Link href="/privacy/" className="text-paper/70 transition hover:text-acid">
                   Privacy policy

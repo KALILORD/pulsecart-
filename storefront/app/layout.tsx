@@ -71,6 +71,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
   return (
     <html lang="en-ZA" className={`${inter.variable} ${spaceGrotesk.variable}`}>
+      <head>
+        {process.env.NEXT_PUBLIC_CLOUDFLARE_WEB_ANALYTICS_TOKEN && (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({
+              token: process.env.NEXT_PUBLIC_CLOUDFLARE_WEB_ANALYTICS_TOKEN,
+            })}
+          />
+        )}
+      </head>
       <body className="min-h-screen bg-paper font-sans text-ink antialiased">
         <a
           href="#main"

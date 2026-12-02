@@ -10,6 +10,7 @@ import {
   TruckIcon,
 } from "@/components/Icons";
 import { ProductBuyBox } from "@/components/ProductBuyBox";
+import { ImportNotice } from "@/components/ImportNotice";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductGallery } from "@/components/ProductGallery";
 import { categoryLabel } from "@/lib/categories";
@@ -168,7 +169,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
       <section className="container-page py-8 md:py-14">
         <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-start lg:gap-14">
-          <ProductGallery images={product.images} title={product.title} />
+          <ProductGallery
+            images={product.images}
+            videos={product.videos}
+            title={product.title}
+          />
 
           <div>
             <div className="flex flex-wrap items-center gap-2">
@@ -213,6 +218,10 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
             <ProductBuyBox product={product} />
 
+            <div className="mt-5">
+              <ImportNotice />
+            </div>
+
             <div className="mt-7 grid gap-3 sm:grid-cols-3">
               <MiniTrust
                 icon={<TruckIcon className="h-4 w-4" />}
@@ -231,6 +240,29 @@ export default async function ProductPage({ params }: ProductPageProps) {
               />
             </div>
 
+            {product.reviews && product.reviews.length > 0 && (
+              <section className="mt-8 rounded-2xl border border-ink/10 bg-white p-6">
+                <h2 className="font-display text-xl font-bold">Customer reviews</h2>
+                <p className="mt-1 text-xs text-slate">
+                  Collected from customers after delivery. We never publish invented reviews.
+                </p>
+                <ul className="mt-4 space-y-4 divide-y divide-ink/10">
+                  {product.reviews.map((review, index) => (
+                    <li key={`${review.name}-${index}`} className="pt-4 first:pt-0">
+                      <div className="flex items-center justify-between gap-3">
+                        <p className="text-sm font-semibold">{review.name}</p>
+                        <p className="text-xs text-slate" aria-label={`${review.rating} out of 5 stars`}>
+                          {"★".repeat(Math.max(1, Math.min(5, Math.round(review.rating))))}
+                        </p>
+                      </div>
+                      <p className="mt-1 text-sm leading-relaxed text-slate">{review.text}</p>
+                      <p className="mt-1 text-[10px] text-slate">{shortDate(review.date)}</p>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
             <div className="mt-8 divide-y divide-ink/10 border-y border-ink/10">
               <details className="group py-4" open>
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold">
@@ -239,13 +271,15 @@ export default async function ProductPage({ params }: ProductPageProps) {
                 </summary>
                 <div className="pt-3 text-sm leading-relaxed text-slate">
                   <p>
-                    Orders are packed and dispatched from our South African hub. This item
-                    typically arrives in {deliveryWindow(product.supplier)}. You will receive a
-                    tracking update on WhatsApp as soon as it ships.
+                    This item ships from an overseas supplier and typically arrives in{" "}
+                    {deliveryWindow(product.supplier)} (estimated, not guaranteed). Stock and price
+                    are re-checked before dispatch. You will receive the tracking reference by email
+                    as soon as it ships.
                   </p>
                   <p className="mt-2">
-                    Not right? Send it back within {site.legal.returnsDays} days of delivery in its
-                    original condition and we will arrange a refund or exchange.
+                    Not right? Email us within {site.legal.returnsDays} days of delivery in its
+                    original condition and we will arrange a refund or exchange. This does not limit
+                    your statutory rights for defective or incorrect goods.
                   </p>
                 </div>
               </details>
@@ -256,9 +290,9 @@ export default async function ProductPage({ params }: ProductPageProps) {
                 </summary>
                 <div className="pt-3 text-sm leading-relaxed text-slate">
                   <p>
-                    We source this product from a vetted supplier and check the live price, stock
-                    and product imagery before it goes live. Supplier details stay internal so our
-                    sourcing stays protected.
+                    We source this product from public supplier listings and re-check price, stock
+                    and imagery before dispatch. Automated checks flag items for review, but we
+                    cannot independently certify the supplier, origin, materials or safety.
                   </p>
                   <p className="mt-2">
                     Product colours and finishes can vary slightly between batches. If you need a

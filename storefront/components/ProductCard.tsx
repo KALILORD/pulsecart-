@@ -81,7 +81,7 @@ export function ProductCard({ product, rank, className, priority }: ProductCardP
         <div className="shrink-0 text-right">
           <p className="font-display text-lg font-bold tracking-tight">{formatZar(product.priceZar)}</p>
           <p className="mt-0.5 text-[10px] font-medium uppercase tracking-wide text-slate">
-            Incl. VAT
+            Item price · duties excl.
           </p>
         </div>
       </div>

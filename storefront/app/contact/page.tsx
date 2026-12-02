@@ -12,28 +12,38 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact/" },
 };
 
-const FAQ = [
-  {
-    question: "Where is my order?",
-    answer:
-      "Send us your order name or the reference we gave you on WhatsApp. We will check the courier status and reply with the latest update.",
-  },
-  {
-    question: "Can I change my address after ordering?",
-    answer:
-      "If the parcel has not been handed to the courier yet, yes. Message us as soon as possible with the order details and the correct address.",
-  },
-  {
-    question: "Can I pay on delivery?",
-    answer:
-      "Not right now. Orders are confirmed first, then paid by secure card link or EFT. This protects both sides while we verify stock.",
-  },
-  {
-    question: "Do you ship outside South Africa?",
-    answer:
-      "The store is built for South African delivery. For a neighbouring country, message us before ordering and we will confirm whether we can quote a courier.",
-  },
-];
+function buildFaq(legal: { deliveryEstimate: string; returnsDays: number; email: string }) {
+  return [
+    {
+      question: "How long does delivery take?",
+      answer: `${legal.deliveryEstimate}. Goods ship from an overseas supplier, and customs, import duties or VAT may be charged separately — check current SARS rules and your courier before ordering.`,
+    },
+    {
+      question: "Where is my order / how do I track it?",
+      answer:
+        "Once the supplier hands the parcel to the courier, we email you the tracking reference and carrier used. Email us with your order reference if you have not received an update.",
+    },
+    {
+      question: "What do I do if my item is damaged?",
+      answer:
+        "Photograph the parcel and contents before discarding packaging, then email us within 48 hours of delivery. We will arrange a replacement or refund and open a courier claim where needed.",
+    },
+    {
+      question: "What is your returns policy?",
+      answer: `Change-of-mind returns are accepted within ${legal.returnsDays} days on unused items in original packaging. This does not limit your statutory rights under the Consumer Protection Act for defective, damaged or incorrect goods. Email ${legal.email} first — do not ship anything back before we confirm.`,
+    },
+    {
+      question: "Can I change my address after ordering?",
+      answer:
+        "If the supplier has not shipped yet, yes. Email us as soon as possible with your order reference and the correct address.",
+    },
+    {
+      question: "Do you ship outside South Africa?",
+      answer:
+        "The store is built for South African delivery. For a neighbouring country, email us before ordering and we will confirm whether we can quote a courier.",
+    },
+  ];
+}
 
 export default function ContactPage() {
   const site = getConfig();
@@ -164,7 +174,11 @@ export default function ContactPage() {
               </p>
             </div>
             <div className="divide-y divide-ink/10 border-y border-ink/10">
-              {FAQ.map((entry) => (
+              {buildFaq({
+                deliveryEstimate: site.legal.deliveryEstimate,
+                returnsDays: site.legal.returnsDays,
+                email: site.brand.email,
+              }).map((entry) => (
                 <details key={entry.question} className="group py-5">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold">
                     {entry.question}

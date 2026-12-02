@@ -103,12 +103,23 @@ export default function HomePage() {
               We watch what South Africa is talking about, find the product behind the hype, and
               put it on your doorstep. A small, deliberate drop — never a crowded catalogue.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-3">
+            <Link
+              href={`/products/${featured.slug}/`}
+              className="mt-7 inline-flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-xl border border-ink/10 bg-white/70 px-4 py-3 transition hover:border-ink"
+            >
+              <span className="text-sm font-semibold">{featured.title}</span>
+              <span className="font-display text-lg font-bold">{formatZar(featured.priceZar)}</span>
+              <ArrowUpRightIcon className="h-4 w-4 self-center text-slate" />
+            </Link>
+            <div className="mt-6 flex flex-wrap items-center gap-4">
               <Link href="/shop/" className="btn-primary">
                 Shop the drop
                 <ArrowRightIcon className="h-4 w-4" />
               </Link>
-              <Link href="/trends/" className="btn-ghost">
+              <Link
+                href="/trends/"
+                className="text-sm font-semibold text-slate underline underline-offset-4 transition hover:text-ink"
+              >
                 See the trend radar
               </Link>
             </div>
@@ -346,20 +357,23 @@ export default function HomePage() {
               edits.
             </p>
           </div>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {categories.map((category) => {
-              const count = products.filter((product) => product.category === category.id).length;
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              { id: "home", label: "Fix it", blurb: "Practical things that make a job easier." },
+              { id: "tech", label: "Wow", blurb: "Small gadgets with a big reaction." },
+              { id: "beauty", label: "Gift it", blurb: "Little treats they will actually use." },
+              { id: "lifestyle", label: "Seasonal", blurb: "What the moment is talking about." },
+            ].map((angle) => {
+              const count = products.filter((product) => product.category === angle.id).length;
               return (
                 <Link
-                  key={category.id}
-                  href={`/category/${category.id}/`}
+                  key={angle.id}
+                  href={`/category/${angle.id}/`}
                   className="group flex items-start justify-between gap-4 rounded-2xl border border-ink/10 bg-white p-6 transition hover:border-ink hover:shadow-lg hover:shadow-ink/5"
                 >
                   <div>
-                    <h3 className="text-lg font-semibold">{category.label}</h3>
-                    <p className="mt-2 max-w-[16rem] text-sm leading-relaxed text-slate">
-                      {category.blurb}
-                    </p>
+                    <h3 className="text-lg font-semibold">{angle.label}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-slate">{angle.blurb}</p>
                   </div>
                   <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-ink/10 text-xs font-bold tabular-nums text-slate transition group-hover:border-ink group-hover:bg-ink group-hover:text-paper">
                     {String(count).padStart(2, "0")}

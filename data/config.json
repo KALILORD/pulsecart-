@@ -8,7 +8,8 @@
     "whatsapp": "27657296635",
     "currency": "ZAR",
     "market": "ZA",
-    "locale": "en-ZA"
+    "locale": "en-ZA",
+    "phone": "+27 65 729 6635"
   },
   "pipeline": {
     "trendGeo": "ZA",
@@ -62,9 +63,9 @@
     }
   },
   "legal": {
-    "companyName": "PulseCart",
+    "companyName": "PulseCart (sole trader, not registered)",
     "registrationNumber": "not registered",
-    "address": "Johannesburg, South Africa",
+    "address": "Johannesburg, South Africa (physical address to be confirmed)",
     "returnsDays": 7,
     "deliveryEstimate": "estimated ~10-18 working days after dispatch; not guaranteed"
   }

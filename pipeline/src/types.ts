@@ -28,6 +28,7 @@ export interface AppConfig {
     domain: string;
     email: string;
     whatsapp: string;
+    phone?: string;
     currency: "ZAR";
     market: string;
     locale: string;

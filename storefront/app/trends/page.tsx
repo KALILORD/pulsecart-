@@ -158,8 +158,14 @@ export default function TrendsPage() {
                                 style={{ width: `${Math.min(100, Math.max(4, trend.score))}%` }}
                               />
                             </div>
-                            <span className="w-9 text-right font-display text-sm font-bold tabular-nums">
+                            <span
+                              title="Estimated momentum score from automated signals — not a sales figure"
+                              className="w-14 text-right font-display text-sm font-bold tabular-nums"
+                            >
                               {Math.round(trend.score)}
+                              <small className="block text-[9px] font-medium uppercase tracking-wide text-slate">
+                                est.
+                              </small>
                             </span>
                           </div>
 
