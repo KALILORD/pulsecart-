@@ -13,7 +13,7 @@ import {
 } from "@/components/Icons";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductImage } from "@/components/ProductImage";
-import { categoryMeta } from "@/lib/categories";
+import { CATEGORIES, categoryMeta } from "@/lib/categories";
 import { contactHref, whatsappLink } from "@/lib/contact";
 import { getConfig, getFeaturedProduct, getProducts, getTrendRadar } from "@/lib/data";
 import { formatZar, trendSourceLabel } from "@/lib/format";
@@ -178,7 +178,7 @@ export default function HomePage() {
             <div className="absolute -left-3 bottom-28 hidden max-w-[12rem] rounded-2xl border border-ink/10 bg-white p-4 shadow-xl shadow-ink/10 sm:block">
               <ShieldIcon className="h-5 w-5 text-signal-deep" />
               <p className="mt-2 text-xs font-semibold leading-snug">
-                Supplier checked before it goes live
+                Stock and price re-checked before dispatch
               </p>
             </div>
           </div>
@@ -198,6 +198,23 @@ export default function HomePage() {
           ))}
         </div>
       </div>
+
+      <section className="border-b border-ink/10 bg-white">
+        <div className="container-page py-8">
+          <p className="eyebrow text-signal-deep">Explore your interests</p>
+          <div className="hide-scrollbar mt-4 flex gap-3 overflow-x-auto pb-1">
+            {CATEGORIES.map((category) => (
+              <Link
+                key={category.id}
+                href={`/category/${category.id}/`}
+                className="whitespace-nowrap rounded-full border border-ink/15 bg-white px-5 py-2.5 text-sm font-semibold text-ink transition hover:border-ink hover:bg-ink hover:text-paper"
+              >
+                {category.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <section className="border-b border-ink/10">
         <div className="container-page py-16 md:py-24">
@@ -258,8 +275,8 @@ export default function HomePage() {
               />
               <Step
                 number="03"
-                title="We ship to you"
-                body="Your order is confirmed on WhatsApp, then packed and sent anywhere in South Africa."
+                title="We send it on"
+                body="We order from the overseas supplier, who ships to your South African address. Stock and price are re-checked, and import fees may apply at checkout."
               />
             </div>
           </div>

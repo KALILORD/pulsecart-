@@ -42,6 +42,12 @@ export function ProductCard({ product, rank, className, priority }: ProductCardP
           )}
         </div>
 
+        <div className="absolute bottom-3 left-3">
+          <span className="rounded-full bg-paper/90 px-2 py-1 text-[9px] font-bold uppercase tracking-[0.12em] text-ink backdrop-blur">
+            Ships from overseas
+          </span>
+        </div>
+
         <div className="absolute bottom-3 right-3">
           <AddToCart product={product} variant="icon" className="shadow-lg shadow-ink/20" />
         </div>
@@ -58,6 +64,19 @@ export function ProductCard({ product, rank, className, priority }: ProductCardP
             </Link>
           </h3>
           <p className="mt-1 line-clamp-2 text-sm leading-relaxed text-slate">{product.tagline}</p>
+          {(typeof product.supplier.orders === "number" ||
+            typeof product.supplier.rating === "number") && (
+            <p className="mt-1.5 text-[10px] leading-relaxed text-slate">
+              {typeof product.supplier.orders === "number" && (
+                <span>Supplier reports {product.supplier.orders.toLocaleString("en-ZA")} sold</span>
+              )}
+              {typeof product.supplier.orders === "number" &&
+                typeof product.supplier.rating === "number" && <span> · </span>}
+              {typeof product.supplier.rating === "number" && (
+                <span>Supplier rating {product.supplier.rating.toFixed(1)}★</span>
+              )}
+            </p>
+          )}
         </div>
         <div className="shrink-0 text-right">
           <p className="font-display text-lg font-bold tracking-tight">{formatZar(product.priceZar)}</p>

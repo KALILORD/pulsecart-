@@ -26,6 +26,13 @@ export interface ProductSupplier {
   confidence: Confidence;
   notes?: string;
   checkedAt: string;
+  /** Evidence from automated supplier verification; never a guarantee. */
+  country?: string;
+  origin?: "south-africa" | "overseas" | "unknown";
+  local?: boolean;
+  verified?: boolean;
+  needsReview?: boolean;
+  evidenceNotes?: string[];
 }
 
 export interface ProductSeo {

@@ -19,7 +19,9 @@ export function Header() {
             <span className="hidden sm:inline">Free delivery on orders over R500</span>
             <span className="sm:hidden">Free delivery over R500</span>
           </p>
-          <p className="hidden text-paper/60 md:block">Trends scanned daily · delivered nationwide</p>
+          <p className="hidden text-paper/60 md:block">
+            Ships from overseas · import fees may apply at checkout
+          </p>
           <p className="text-paper/80">7-day returns</p>
         </div>
       </div>
