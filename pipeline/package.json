@@ -8,6 +8,7 @@
     "start": "tsx src/run.ts all",
     "scan": "tsx src/run.ts scan",
     "research": "tsx src/run.ts research",
+    "images": "tsx src/run.ts images",
     "content": "tsx src/run.ts content",
     "publish": "tsx src/run.ts publish",
     "typecheck": "tsc --noEmit"
@@ -15,10 +16,12 @@
   "dependencies": {
     "cheerio": "^1.2.0",
     "fast-xml-parser": "^5.11.2",
+    "sharp": "^0.35.6",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
+    "@types/sharp": "^0.31.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }

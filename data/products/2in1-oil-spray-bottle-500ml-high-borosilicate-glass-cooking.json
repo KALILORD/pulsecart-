@@ -18,7 +18,7 @@
   "priceZar": 217.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S8f9785128e1a458e83938813799906160.jpg"
+    "/products/2in1-oil-spray-bottle-500ml-high-borosilicate-glass-cooking.webp"
   ],
   "category": "kitchen",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-26T14:04:19.984Z",
-  "updatedAt": "2026-12-01T22:54:00.135Z"
+  "updatedAt": "2026-12-02T13:26:20.290Z"
 }

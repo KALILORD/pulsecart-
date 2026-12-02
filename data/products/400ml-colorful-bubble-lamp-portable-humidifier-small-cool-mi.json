@@ -18,7 +18,7 @@
   "priceZar": 215.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S6eb60365a1874ab6b5a737f99fe9d1eeu.jpg"
+    "/products/400ml-colorful-bubble-lamp-portable-humidifier-small-cool-mi.webp"
   ],
   "category": "kitchen",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-13T12:25:10.075Z",
-  "updatedAt": "2026-12-01T22:54:00.137Z"
+  "updatedAt": "2026-12-02T13:26:24.371Z"
 }

@@ -18,7 +18,7 @@
   "priceZar": 184.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sd1d0a22723bc49e6b78fd255acbb0e897.png"
+    "/products/1-2-3pcs-ice-face-roller-facial-skincare-ice-roller-set-faci.webp"
   ],
   "category": "beauty",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-21T12:50:55.901Z",
-  "updatedAt": "2026-12-01T22:54:00.129Z"
+  "updatedAt": "2026-12-02T13:26:10.497Z"
 }

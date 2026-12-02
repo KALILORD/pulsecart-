@@ -18,7 +18,7 @@
   "priceZar": 181.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/See9ca3aef6594e29909bfc46392e13a8w.png"
+    "/products/sunset-light-projection-light-with-remote-control-16-color-n.webp"
   ],
   "category": "home",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-11T11:58:41.137Z",
-  "updatedAt": "2026-12-01T22:54:00.157Z"
+  "updatedAt": "2026-12-02T13:27:16.892Z"
 }

@@ -17,7 +17,7 @@
   "priceZar": 215.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S41bb1f1e82594d438063243e1dac28faa.jpg"
+    "/products/mirror-surface-wireless-charger-pad-fast-charging-led-light.webp"
   ],
   "category": "tech",
   "tags": [
@@ -69,5 +69,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-11T11:58:41.137Z",
-  "updatedAt": "2026-12-01T22:54:00.150Z"
+  "updatedAt": "2026-12-02T13:26:58.918Z"
 }

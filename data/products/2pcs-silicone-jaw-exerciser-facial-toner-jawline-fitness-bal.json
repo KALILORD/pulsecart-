@@ -18,7 +18,7 @@
   "priceZar": 184.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S077e1c9a8ca84e24b8df7268211c42d7C.jpg"
+    "/products/2pcs-silicone-jaw-exerciser-facial-toner-jawline-fitness-bal.webp"
   ],
   "category": "fitness",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-28T13:20:03.188Z",
-  "updatedAt": "2026-12-01T22:54:00.135Z"
+  "updatedAt": "2026-12-02T13:26:21.079Z"
 }

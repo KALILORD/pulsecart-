@@ -11,6 +11,7 @@
     "pipeline": "npm run -w @pulsecart/pipeline start",
     "scan": "npm run -w @pulsecart/pipeline scan",
     "research": "npm run -w @pulsecart/pipeline research",
+    "images": "npm run -w @pulsecart/pipeline images",
     "content": "npm run -w @pulsecart/pipeline content",
     "publish": "npm run -w @pulsecart/pipeline publish",
     "dev": "npm run -w @pulsecart/storefront dev",

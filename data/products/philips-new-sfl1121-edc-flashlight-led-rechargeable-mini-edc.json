@@ -17,7 +17,7 @@
   "priceZar": 215.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sd6633278269f467eb639ffad66f9ea1aN.jpg"
+    "/products/philips-new-sfl1121-edc-flashlight-led-rechargeable-mini-edc.webp"
   ],
   "category": "tech",
   "tags": [
@@ -69,5 +69,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-10T12:49:12.279Z",
-  "updatedAt": "2026-12-01T22:54:00.152Z"
+  "updatedAt": "2026-12-02T13:27:04.950Z"
 }

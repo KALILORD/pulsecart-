@@ -3,14 +3,15 @@ import { aiLabel } from "./lib/ai";
 import { fail, log } from "./lib/log";
 import { writeJson } from "./lib/store";
 import { contentStage } from "./stages/content";
+import { imagesStage } from "./stages/images";
 import { publishStage } from "./stages/publish";
 import { researchStage } from "./stages/research";
 import { scanStage } from "./stages/scan";
 import type { PipelineState, Trend } from "./types";
 
-type Mode = "all" | "scan" | "research" | "content" | "publish";
+type Mode = "all" | "scan" | "research" | "images" | "content" | "publish";
 
-const MODES: Mode[] = ["all", "scan", "research", "content", "publish"];
+const MODES: Mode[] = ["all", "scan", "research", "images", "content", "publish"];
 
 function parseMode(): Mode {
   const value = (process.argv[2] ?? "all").toLowerCase();
@@ -50,6 +51,16 @@ async function main(): Promise<void> {
     } catch (error) {
       fail("research", "Stage failed", error);
       state.errors.push(`research: ${(error as Error).message}`);
+    }
+  }
+
+  if (mode === "all" || mode === "images") {
+    try {
+      const result = await imagesStage();
+      state.counts.images = result.length;
+    } catch (error) {
+      fail("images", "Stage failed", error);
+      state.errors.push(`images: ${(error as Error).message}`);
     }
   }
 

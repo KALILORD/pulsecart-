@@ -18,7 +18,7 @@
   "priceZar": 319.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sb90e86f25ee64d8bb87bcf59bd78b1e7E.jpg"
+    "/products/glass-oil-sprayer-2-in-1-glass-oil-sprayer-dispenser-16oz.webp"
   ],
   "category": "kitchen",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-22T12:43:13.344Z",
-  "updatedAt": "2026-12-01T22:54:00.146Z"
+  "updatedAt": "2026-12-02T13:26:47.565Z"
 }

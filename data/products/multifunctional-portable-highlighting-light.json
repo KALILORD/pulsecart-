@@ -18,7 +18,7 @@
   "priceZar": 319.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S8b7325c0280b4d9c9aba509f45741358D.jpg"
+    "/products/multifunctional-portable-highlighting-light.webp"
   ],
   "category": "home",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-22T12:43:13.344Z",
-  "updatedAt": "2026-12-01T22:54:00.150Z"
+  "updatedAt": "2026-12-02T13:27:00.817Z"
 }

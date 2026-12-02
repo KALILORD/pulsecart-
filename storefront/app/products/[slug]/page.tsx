@@ -12,6 +12,7 @@ import {
 import { ProductBuyBox } from "@/components/ProductBuyBox";
 import { ImportNotice } from "@/components/ImportNotice";
 import { ProductCard } from "@/components/ProductCard";
+import { ProductImage } from "@/components/ProductImage";
 import { ProductGallery } from "@/components/ProductGallery";
 import { categoryLabel } from "@/lib/categories";
 import { getConfig, getProductBySlug, getProductSlugs, getRelatedProducts } from "@/lib/data";
@@ -217,6 +218,21 @@ export default async function ProductPage({ params }: ProductPageProps) {
             </ul>
 
             <ProductBuyBox product={product} />
+
+            {product.aiConceptImage && (
+              <figure className="mt-5 overflow-hidden rounded-2xl border border-ink/10 bg-white p-4">
+                <ProductImage
+                  src={product.aiConceptImage}
+                  alt={`${product.title} — AI-assisted presentation concept`}
+                  className="h-48 w-full rounded-xl object-contain"
+                />
+                <figcaption className="mt-2 text-[11px] leading-relaxed text-slate">
+                  <strong className="text-ink">AI-assisted concept only.</strong> AI was used to
+                  tidy the supplier photo and background. The real product photo is shown first —
+                  colours, parts and packaging may differ from this concept.
+                </figcaption>
+              </figure>
+            )}
 
             <div className="mt-5">
               <ImportNotice />

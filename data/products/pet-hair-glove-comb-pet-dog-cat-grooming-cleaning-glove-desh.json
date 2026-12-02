@@ -17,7 +17,7 @@
   "priceZar": 217.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S21618d797002453991540410e36beb291.png"
+    "/products/pet-hair-glove-comb-pet-dog-cat-grooming-cleaning-glove-desh.webp"
   ],
   "category": "pets",
   "tags": [
@@ -69,5 +69,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-26T14:04:19.984Z",
-  "updatedAt": "2026-12-01T22:54:00.152Z"
+  "updatedAt": "2026-12-02T13:27:04.066Z"
 }

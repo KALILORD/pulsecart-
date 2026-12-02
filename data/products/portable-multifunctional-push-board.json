@@ -18,7 +18,7 @@
   "priceZar": 472.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S3d6196e29b8342ca881f55e095fd526b5.png"
+    "/products/portable-multifunctional-push-board.webp"
   ],
   "category": "fitness",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-19T13:35:10.734Z",
-  "updatedAt": "2026-12-01T22:54:00.153Z"
+  "updatedAt": "2026-12-02T13:27:07.446Z"
 }

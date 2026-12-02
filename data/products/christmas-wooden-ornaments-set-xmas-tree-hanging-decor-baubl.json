@@ -18,7 +18,7 @@
   "priceZar": 256.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sb4d37037de154a9fb651c711385ff2b6o.jpg"
+    "/products/christmas-wooden-ornaments-set-xmas-tree-hanging-decor-baubl.webp"
   ],
   "category": "home",
   "tags": [
@@ -71,5 +71,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-16T12:58:07.610Z",
-  "updatedAt": "2026-12-01T22:54:00.142Z"
+  "updatedAt": "2026-12-02T13:26:41.021Z"
 }

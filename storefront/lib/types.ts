@@ -52,6 +52,8 @@ export interface Product {
   compareAtPriceZar?: number;
   currency: "ZAR";
   images: string[];
+  /** AI-assisted concept image (secondary), labelled in the UI. */
+  aiConceptImage?: string;
   /** Short demo clips (mp4/webm). Add your own real footage only. */
   videos?: string[];
   /** Real reviews collected after delivery. Never populate with invented ones. */

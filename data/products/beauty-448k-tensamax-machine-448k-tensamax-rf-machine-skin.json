@@ -18,7 +18,7 @@
   "priceZar": 10058.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S7a45e246731f4ee5962e5950c7be10f02.jpg"
+    "/products/beauty-448k-tensamax-machine-448k-tensamax-rf-machine-skin.webp"
   ],
   "category": "beauty",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-06T12:17:27.961Z",
-  "updatedAt": "2026-12-01T22:54:00.141Z"
+  "updatedAt": "2026-12-02T13:26:36.732Z"
 }

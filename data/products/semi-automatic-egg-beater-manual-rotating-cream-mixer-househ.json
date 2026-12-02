@@ -18,7 +18,7 @@
   "priceZar": 181.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sd452dcf0906843769663211750202c42Z.jpg"
+    "/products/semi-automatic-egg-beater-manual-rotating-cream-mixer-househ.webp"
   ],
   "category": "home",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-08T11:24:28.608Z",
-  "updatedAt": "2026-12-01T22:54:00.154Z"
+  "updatedAt": "2026-12-02T13:27:12.029Z"
 }

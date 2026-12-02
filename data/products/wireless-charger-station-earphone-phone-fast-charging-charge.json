@@ -17,7 +17,7 @@
   "priceZar": 217.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S04a0ddac60434e69897bd1b4ba0b239bZ.jpg"
+    "/products/wireless-charger-station-earphone-phone-fast-charging-charge.webp"
   ],
   "category": "tech",
   "tags": [
@@ -69,5 +69,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-21T12:50:55.901Z",
-  "updatedAt": "2026-12-01T22:54:00.158Z"
+  "updatedAt": "2026-12-02T13:27:21.759Z"
 }

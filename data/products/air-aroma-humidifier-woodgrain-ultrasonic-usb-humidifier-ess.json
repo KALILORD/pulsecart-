@@ -18,7 +18,7 @@
   "priceZar": 578.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S6a0f49b4f469482db845695f357f199eq.jpg"
+    "/products/air-aroma-humidifier-woodgrain-ultrasonic-usb-humidifier-ess.webp"
   ],
   "category": "home",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-23T15:00:11.363Z",
-  "updatedAt": "2026-12-01T22:54:00.140Z"
+  "updatedAt": "2026-12-02T13:26:34.027Z"
 }

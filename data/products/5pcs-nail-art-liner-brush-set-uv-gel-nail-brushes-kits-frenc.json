@@ -18,7 +18,7 @@
   "priceZar": 184.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S1b70d062fe3e4b4fa0896eb2261bb514E.jpg"
+    "/products/5pcs-nail-art-liner-brush-set-uv-gel-nail-brushes-kits-frenc.webp"
   ],
   "category": "beauty",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-16T12:58:07.610Z",
-  "updatedAt": "2026-12-01T22:54:00.138Z"
+  "updatedAt": "2026-12-02T13:26:28.500Z"
 }

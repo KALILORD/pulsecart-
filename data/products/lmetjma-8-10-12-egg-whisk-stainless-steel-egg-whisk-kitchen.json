@@ -18,7 +18,7 @@
   "priceZar": 184.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sd9aa251900e54dab8bffdbee9f172105n.jpg"
+    "/products/lmetjma-8-10-12-egg-whisk-stainless-steel-egg-whisk-kitchen.webp"
   ],
   "category": "home",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-20T13:16:21.725Z",
-  "updatedAt": "2026-12-01T22:54:00.149Z"
+  "updatedAt": "2026-12-02T13:26:55.231Z"
 }

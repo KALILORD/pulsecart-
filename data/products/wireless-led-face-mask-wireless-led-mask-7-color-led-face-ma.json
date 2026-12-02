@@ -17,7 +17,7 @@
   "priceZar": 215.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sbbf490d618134b7981176b97940ad319v.png"
+    "/products/wireless-led-face-mask-wireless-led-mask-7-color-led-face-ma.webp"
   ],
   "category": "tech",
   "tags": [
@@ -69,5 +69,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-09T13:06:40.218Z",
-  "updatedAt": "2026-12-01T22:54:00.159Z"
+  "updatedAt": "2026-12-02T13:27:22.879Z"
 }

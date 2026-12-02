@@ -17,7 +17,7 @@
   "priceZar": 184.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S96eb3db6a0a941a39cef39a5d8b2aa35p.png"
+    "/products/smartwatch-men-women-wristwatches-smart-watch-message-fitnes.webp"
   ],
   "category": "tech",
   "tags": [
@@ -69,5 +69,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-17T13:40:19.084Z",
-  "updatedAt": "2026-12-01T22:54:00.155Z"
+  "updatedAt": "2026-12-02T13:27:14.994Z"
 }

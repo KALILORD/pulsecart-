@@ -17,7 +17,7 @@
   "priceZar": 233.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S34ed943c38d24e129decc5008a14bcf4U.jpg"
+    "/products/24-key-infrared-remote-controllor-e27-w28-series-led-rgb-lig.webp"
   ],
   "category": "tech",
   "tags": [
@@ -69,5 +69,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-09T13:06:40.218Z",
-  "updatedAt": "2026-12-01T22:54:00.134Z"
+  "updatedAt": "2026-12-02T13:26:16.535Z"
 }

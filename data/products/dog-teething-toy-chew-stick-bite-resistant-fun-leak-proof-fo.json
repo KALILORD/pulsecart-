@@ -18,7 +18,7 @@
   "priceZar": 184.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S5f625c16673848228ab1b688b25b1f21J.jpg"
+    "/products/dog-teething-toy-chew-stick-bite-resistant-fun-leak-proof-fo.webp"
   ],
   "category": "pets",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-30T15:50:00.987Z",
-  "updatedAt": "2026-12-02T12:39:55.301Z"
+  "updatedAt": "2026-12-02T13:26:45.178Z"
 }

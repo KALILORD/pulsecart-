@@ -142,6 +142,8 @@ export interface Product {
   compareAtPriceZar?: number;
   currency: "ZAR";
   images: string[];
+  /** AI-assisted concept image (secondary), clearly labelled in the UI. */
+  aiConceptImage?: string;
   category: string;
   tags: string[];
   trend: ProductTrendRef;

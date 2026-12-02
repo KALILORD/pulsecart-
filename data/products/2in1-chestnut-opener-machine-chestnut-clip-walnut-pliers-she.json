@@ -16,7 +16,7 @@
   "priceZar": 184.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S02bc2f7c60ca46f5a8f83ec54604896fz.jpg"
+    "/products/2in1-chestnut-opener-machine-chestnut-clip-walnut-pliers-she.webp"
   ],
   "category": "lifestyle",
   "tags": [
@@ -68,5 +68,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-20T13:16:21.725Z",
-  "updatedAt": "2026-12-01T22:54:00.134Z"
+  "updatedAt": "2026-12-02T13:26:18.731Z"
 }

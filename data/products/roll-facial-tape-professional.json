@@ -18,7 +18,7 @@
   "priceZar": 184.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S45af5ae85b194d54b979929c77a58788V.jpg"
+    "/products/roll-facial-tape-professional.webp"
   ],
   "category": "beauty",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-14T11:37:58.590Z",
-  "updatedAt": "2026-12-01T22:54:00.154Z"
+  "updatedAt": "2026-12-02T13:27:11.381Z"
 }

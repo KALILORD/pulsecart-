@@ -18,7 +18,7 @@
   "priceZar": 184.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S302491d7d1f8440c8b41fa19dd98d9c9N.jpg"
+    "/products/small-stainless-steel-scissors-for-nails-eyebrow-and-nose-ha.webp"
   ],
   "category": "beauty",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-14T11:37:58.590Z",
-  "updatedAt": "2026-12-01T22:54:00.155Z"
+  "updatedAt": "2026-12-02T13:27:14.082Z"
 }

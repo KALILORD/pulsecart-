@@ -17,7 +17,7 @@
   "priceZar": 288.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S06e05967534e40b39162603749a9912eD.jpg"
+    "/products/vacuum-magnetic-car-phone-holder-multi-angle-adjustable-fold.webp"
   ],
   "category": "tech",
   "tags": [
@@ -69,5 +69,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-15T12:04:33.164Z",
-  "updatedAt": "2026-12-01T22:54:00.158Z"
+  "updatedAt": "2026-12-02T13:27:21.285Z"
 }

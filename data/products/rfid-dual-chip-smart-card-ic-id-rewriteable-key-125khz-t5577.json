@@ -17,7 +17,7 @@
   "priceZar": 215.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sab488eafc82840b88b88787cd32c5863T.jpg"
+    "/products/rfid-dual-chip-smart-card-ic-id-rewriteable-key-125khz-t5577.webp"
   ],
   "category": "tech",
   "tags": [
@@ -64,5 +64,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-12T12:58:58.428Z",
-  "updatedAt": "2026-12-01T22:54:00.154Z"
+  "updatedAt": "2026-12-02T13:27:10.080Z"
 }

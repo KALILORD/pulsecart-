@@ -18,7 +18,7 @@
   "priceZar": 215.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S0afd8f03d34d47299ab278f8d99702ban.jpeg"
+    "/products/450ml-stainless-steel-thermo-water-bottledisplay-temperature.webp"
   ],
   "category": "kitchen",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-09T13:06:40.218Z",
-  "updatedAt": "2026-12-01T22:54:00.137Z"
+  "updatedAt": "2026-12-02T13:26:26.212Z"
 }

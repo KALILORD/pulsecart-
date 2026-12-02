@@ -18,7 +18,7 @@
   "priceZar": 340.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S457f12df05364bbabe872788270ea5e0p.jpg"
+    "/products/1-pc-hand-crank-shredder-butter-cheese-stainless-steel-rotar.webp"
   ],
   "category": "home",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-12-01T22:53:56.677Z",
-  "updatedAt": "2026-12-02T12:39:55.252Z"
+  "updatedAt": "2026-12-02T13:26:11.131Z"
 }

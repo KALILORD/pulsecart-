@@ -18,7 +18,7 @@
   "priceZar": 215.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S027100fd50464af5acfe6bba37308638l.jpg"
+    "/products/2-4pcs-car-hub-ambient-light-bicycle-led-tire-lights-univers.webp"
   ],
   "category": "home",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-17T13:40:19.084Z",
-  "updatedAt": "2026-12-01T22:54:00.132Z"
+  "updatedAt": "2026-12-02T13:26:12.338Z"
 }

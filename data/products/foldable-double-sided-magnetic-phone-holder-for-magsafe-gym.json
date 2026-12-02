@@ -18,7 +18,7 @@
   "priceZar": 321.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sea4c24f9978c4adaae0c423d58a042c4L.jpg"
+    "/products/foldable-double-sided-magnetic-phone-holder-for-magsafe-gym.webp"
   ],
   "category": "tech",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-30T15:50:00.987Z",
-  "updatedAt": "2026-12-02T12:39:55.305Z"
+  "updatedAt": "2026-12-02T13:26:46.434Z"
 }

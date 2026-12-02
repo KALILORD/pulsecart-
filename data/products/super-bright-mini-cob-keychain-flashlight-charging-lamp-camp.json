@@ -18,7 +18,7 @@
   "priceZar": 184.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sdcb0fc5c9d884e8ca1c119c6da86f0fed.jpg"
+    "/products/super-bright-mini-cob-keychain-flashlight-charging-lamp-camp.webp"
   ],
   "category": "home",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-22T12:43:13.344Z",
-  "updatedAt": "2026-12-01T22:54:00.157Z"
+  "updatedAt": "2026-12-02T13:27:17.478Z"
 }

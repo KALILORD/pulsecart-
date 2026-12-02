@@ -18,7 +18,7 @@
   "priceZar": 215.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S5c6d65b6a96348af9c4480a316294e48b.png"
+    "/products/led-glitter-lava-lamp-usb-powered-7-color-changing-for-gamin.webp"
   ],
   "category": "home",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-08T11:24:28.608Z",
-  "updatedAt": "2026-12-01T22:54:00.148Z"
+  "updatedAt": "2026-12-02T13:26:53.258Z"
 }

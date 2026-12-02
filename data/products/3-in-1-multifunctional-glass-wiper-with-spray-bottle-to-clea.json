@@ -18,7 +18,7 @@
   "priceZar": 217.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sac9b8c755fa14d9ab3cda0c466ecf911a.png"
+    "/products/3-in-1-multifunctional-glass-wiper-with-spray-bottle-to-clea.webp"
   ],
   "category": "home",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-24T15:00:54.445Z",
-  "updatedAt": "2026-12-01T22:54:00.136Z"
+  "updatedAt": "2026-12-02T13:26:21.829Z"
 }

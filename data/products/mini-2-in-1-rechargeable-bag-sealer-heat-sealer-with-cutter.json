@@ -18,7 +18,7 @@
   "priceZar": 217.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S845bdec4b4eb4121bde7b80d6069e74aZ.jpg"
+    "/products/mini-2-in-1-rechargeable-bag-sealer-heat-sealer-with-cutter.webp"
   ],
   "category": "fashion",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-26T14:04:19.984Z",
-  "updatedAt": "2026-12-01T22:54:00.149Z"
+  "updatedAt": "2026-12-02T13:26:57.207Z"
 }

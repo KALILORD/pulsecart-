@@ -17,7 +17,7 @@
   "priceZar": 181.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sfd24d6d24a424c568de91f21f6424e04n.jpg"
+    "/products/semiconductor-phone-cooler-fast-cooling-radiator-with-fan-lo.webp"
   ],
   "category": "tech",
   "tags": [
@@ -69,5 +69,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-04T12:20:17.337Z",
-  "updatedAt": "2026-12-01T22:54:00.155Z"
+  "updatedAt": "2026-12-02T13:27:12.949Z"
 }

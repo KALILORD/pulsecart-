@@ -18,7 +18,7 @@
   "priceZar": 243.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S1e0692db85c4447ab2fbb572ba561064a.jpg"
+    "/products/5pcs-pink-makeup-brush-set-soft-synthetic-hair-professional.webp"
   ],
   "category": "beauty",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-10T12:49:12.279Z",
-  "updatedAt": "2026-12-01T22:54:00.138Z"
+  "updatedAt": "2026-12-02T13:26:29.642Z"
 }

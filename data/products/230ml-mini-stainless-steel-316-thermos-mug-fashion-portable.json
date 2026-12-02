@@ -18,7 +18,7 @@
   "priceZar": 217.99,
   "currency": "ZAR",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S28f02c15bdd749faa0cd056c8ff90af9W.jpg"
+    "/products/230ml-mini-stainless-steel-316-thermos-mug-fashion-portable.webp"
   ],
   "category": "kitchen",
   "tags": [
@@ -70,5 +70,5 @@
   },
   "status": "draft",
   "createdAt": "2026-11-25T14:40:37.083Z",
-  "updatedAt": "2026-12-01T22:54:00.134Z"
+  "updatedAt": "2026-12-02T13:26:15.605Z"
 }
