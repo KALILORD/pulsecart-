@@ -28,8 +28,7 @@ const str = (value: string | undefined): string => value?.trim() ?? "";
 export const env = {
   geminiApiKey: str(process.env.GEMINI_API_KEY),
   geminiModel: str(process.env.GEMINI_MODEL) || "gemini-2.5-flash",
-  geminiImageModel:
-    str(process.env.GEMINI_IMAGE_MODEL) || "gemini-2.0-flash-preview-image-generation",
+  geminiImageModel: str(process.env.GEMINI_IMAGE_MODEL) || "gemini-2.5-flash-image",
   aiImagesPerRun: Number(process.env.AI_IMAGES_PER_RUN) || 5,
   groqApiKey: str(process.env.GROQ_API_KEY),
   groqModel: str(process.env.GROQ_MODEL) || "llama-3.3-70b-versatile",
