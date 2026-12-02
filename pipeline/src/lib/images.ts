@@ -72,11 +72,18 @@ export async function processSupplierImage(
  * - Produces a SECONDARY concept image only. Never replaces the real photo.
  * - Requires an API key; returns null when absent or on failure.
  */
+export interface AiConceptResult {
+  buffer: Buffer | null;
+  rateLimited: boolean;
+  error?: string;
+}
+
+/** Generate an AI concept from a supplier photo + product name. */
 export async function generateAiConcept(
   reference: Buffer,
   productName: string,
-): Promise<Buffer | null> {
-  if (!env.geminiApiKey) return null;
+): Promise<AiConceptResult> {
+  if (!env.geminiApiKey) return { buffer: null, rateLimited: false };
 
   const apiKey = env.geminiApiKey;
   const model = env.geminiImageModel;
@@ -113,9 +120,14 @@ export async function generateAiConcept(
       },
     );
 
+    if (response.status === 429) {
+      warn("images", "AI image API rate limited (429) — stopping this run");
+      return { buffer: null, rateLimited: true };
+    }
     if (!response.ok) {
-      warn("images", `AI image API ${response.status}`, (await response.text()).slice(0, 200));
-      return null;
+      const detail = (await response.text()).slice(0, 300);
+      warn("images", `AI image API ${response.status}`, detail);
+      return { buffer: null, rateLimited: false, error: `HTTP ${response.status}` };
     }
 
     const data = (await response.json()) as {
@@ -134,13 +146,15 @@ export async function generateAiConcept(
       .map((part) => part.inlineData?.data ?? part.inline_data?.data)
       .find((value): value is string => typeof value === "string" && value.length > 0);
     if (!encoded) {
-      warn("images", "AI image API returned no image data", JSON.stringify(data).slice(0, 300));
-      return null;
+      const detail = JSON.stringify(data).slice(0, 300);
+      warn("images", "AI image API returned no image data", detail);
+      return { buffer: null, rateLimited: false, error: "no image data" };
     }
-    return Buffer.from(encoded, "base64");
+    return { buffer: Buffer.from(encoded, "base64"), rateLimited: false };
   } catch (error) {
-    warn("images", "AI image error", (error as Error).message);
-    return null;
+    const message = (error as Error).message;
+    warn("images", "AI image error", message);
+    return { buffer: null, rateLimited: false, error: message };
   }
 }
 

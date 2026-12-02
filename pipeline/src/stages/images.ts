@@ -30,6 +30,8 @@ export async function imagesStage(): Promise<Product[]> {
 
   let localised = 0;
   let concepts = 0;
+  let aiAttempts = 0;
+  let rateLimited = false;
   const conceptLimit = env.aiImagesPerRun;
 
   for (const product of list) {
@@ -47,7 +49,12 @@ export async function imagesStage(): Promise<Product[]> {
     }
 
     // 2. AI concept — optional, limited per run, never replaces the real photo.
-    if (env.geminiApiKey && !product.aiConceptImage && concepts < conceptLimit) {
+    if (
+      env.geminiApiKey &&
+      !product.aiConceptImage &&
+      aiAttempts < conceptLimit &&
+      !rateLimited
+    ) {
       const referencePath = product.images[0];
       if (referencePath) {
         try {
@@ -64,15 +71,22 @@ export async function imagesStage(): Promise<Product[]> {
           }
 
           if (reference) {
-            const concept = await generateAiConcept(reference, product.title);
-            if (concept) {
-              const saved = await saveAiConcept(concept, product.slug);
-              if (saved) {
-                product.aiConceptImage = saved.file;
-                concepts += 1;
-                log("images", `concept created for ${product.slug}`, saved.file);
-              }
+          aiAttempts += 1;
+          log("images", `AI concept ${aiAttempts}/${conceptLimit} for ${product.slug}`);
+          const result = await generateAiConcept(reference, product.title);
+          if (result.rateLimited) {
+            rateLimited = true;
+          } else if (result.buffer) {
+            const saved = await saveAiConcept(result.buffer, product.slug);
+            if (saved) {
+              product.aiConceptImage = saved.file;
+              concepts += 1;
+              log("images", `concept created for ${product.slug}`, saved.file);
             }
+          }
+          if (!rateLimited && aiAttempts < conceptLimit) {
+            await new Promise((resolve) => setTimeout(resolve, 2500));
+          }
           }
         } catch (error) {
           warn("images", `concept skipped for ${product.slug}`, (error as Error).message);
