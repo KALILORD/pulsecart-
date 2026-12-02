@@ -130,7 +130,8 @@ export async function researchStage(inputTrends?: Trend[]): Promise<Product[]> {
       config.pipeline.autoPublish &&
       confidenceRank[supplier.confidence] >= confidenceRank[config.pipeline.requireSupplierConfidence] &&
       Boolean(supplier.url) &&
-      supplier.images.length > 0;
+      supplier.images.length > 0 &&
+      !supplier.needsReview;
 
     const copy = initialCopy(trend, title, category.label);
 

@@ -99,6 +99,17 @@ export interface SupplierOffer {
   inStock: boolean;
   confidence: Confidence;
   notes?: string;
+  /** Origin evidence; never a guarantee. */
+  country?: string;
+  origin?: "south-africa" | "overseas" | "unknown";
+  /** True ONLY for a verified South African supplier shipping from South Africa. */
+  local?: boolean;
+  /** Automated checks passed + not flagged. NOT a legal/truth guarantee. */
+  verified?: boolean;
+  /** Human review required before listing. */
+  needsReview?: boolean;
+  /** Short evidence strings for auditing. */
+  evidenceNotes?: string[];
 }
 
 export interface ProductSupplier extends SupplierOffer {
