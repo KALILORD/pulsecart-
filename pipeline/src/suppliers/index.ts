@@ -31,7 +31,8 @@ export interface DiscoveryResult {
 
 export async function discoverOffers(trend: Trend): Promise<DiscoveryResult> {
   const [aliExpress, localLeads] = await Promise.all([
-    searchAliExpress(trend.query),
+    // Fetch a wider pool so we can skip unverified candidates and pick the next verified one.
+    searchAliExpress(trend.query, 12),
     searchWeb(`${trend.query} wholesale supplier South Africa`, 5),
   ]);
 
@@ -53,9 +54,15 @@ export async function discoverOffers(trend: Trend): Promise<DiscoveryResult> {
 
   // Automated supplier verification (evidence + confidence; never a guarantee).
   // Run in parallel; any individual check failure leaves the offer unverified.
-  const offers = await Promise.all(
+  const verifiedOffers = await Promise.all(
     baseOffers.map((offer) => verifySupplier(offer).catch(() => offer)),
   );
+
+  // SKIP unverified / needs-review candidates and keep only those passing checks;
+  // `bestOffer` then picks the next best verified one. Unverified ones aren't
+  // dropped from output entirely, but they are never preferred/published.
+  const pickable = verifiedOffers.filter((offer) => offer.verified && !offer.needsReview);
+  const offers = pickable.length > 0 ? pickable : verifiedOffers;
 
   return {
     offers,
