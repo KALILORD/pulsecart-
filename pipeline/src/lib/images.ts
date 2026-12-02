@@ -121,7 +121,8 @@ export async function generateAiConcept(
     );
 
     if (response.status === 429) {
-      warn("images", "AI image API rate limited (429) — stopping this run");
+      const detail = (await response.text()).slice(0, 500);
+      warn("images", "AI image API rate limited (429) — stopping this run", detail);
       return { buffer: null, rateLimited: true };
     }
     if (!response.ok) {
