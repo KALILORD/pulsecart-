@@ -644,7 +644,7 @@ function OrderSummary({
       <div className="mt-5 space-y-2.5 border-t border-ink/10 pt-4 text-xs leading-relaxed text-slate">
         <p className="flex items-start gap-2">
           <TruckIcon className="mt-0.5 h-4 w-4 shrink-0 text-signal-deep" />
-          Standard delivery in 7–14 working days.
+          Standard delivery: estimated ~10-18 working days after dispatch; not guaranteed.
         </p>
         <p className="flex items-start gap-2">
           <ShieldIcon className="mt-0.5 h-4 w-4 shrink-0 text-signal-deep" />

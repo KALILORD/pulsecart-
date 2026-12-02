@@ -6,7 +6,7 @@
   "description": [
     "\"we buy cars\" is everywhere right now. It is the Warning from WeBuyCars to anyone selling their cars, and a businessman files to liquidate luxury car dealership in South Africa moment everyone is talking about. This is the product at the centre of it.",
     "A practical upgrade for everyday trending — easy to use, easy to store, and priced for South Africa. We check the supplier, the landed cost, and the delivery window before it goes live.",
-    "Delivered nationwide in an estimated 7-14 working days. Backed by our 7-day returns policy."
+    "Estimated delivery; not guaranteed; ships from overseas. Backed by our 7-day returns policy."
   ],
   "bullets": [
     "The product behind the trend",
@@ -65,7 +65,7 @@
       "cars"
     ]
   },
-  "status": "published",
+  "status": "draft",
   "createdAt": "2026-11-30T15:50:00.987Z",
-  "updatedAt": "2026-12-01T22:54:00.157Z"
+  "updatedAt": "2026-12-02T12:39:55.333Z"
 }

@@ -226,7 +226,7 @@ export function CartClient({ brand }: CartClientProps) {
         <div className="mt-6 space-y-3 border-t border-ink/10 pt-5 text-xs leading-relaxed text-slate">
           <p className="flex items-start gap-2">
             <TruckIcon className="mt-0.5 h-4 w-4 shrink-0 text-signal-deep" />
-            {brand.market === "ZA" ? "Delivered nationwide in 7–14 working days." : "Tracked delivery."}
+            {brand.market === "ZA" ? "Delivered nationwide; estimated ~10-18 working days after dispatch, not guaranteed." : "Tracked delivery."}
           </p>
           <p className="flex items-start gap-2">
             <ShieldIcon className="mt-0.5 h-4 w-4 shrink-0 text-signal-deep" />

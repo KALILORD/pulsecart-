@@ -118,7 +118,7 @@ export default function HomePage() {
                 value={allTrends.length >= 40 ? "40+" : String(allTrends.length)}
                 label="Signals scanned"
               />
-              <Stat value="7–14" label="Days to door" />
+              <Stat value="~10-18" label="Est. days to door" />
             </dl>
           </div>
 

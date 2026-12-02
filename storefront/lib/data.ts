@@ -20,7 +20,7 @@ const FALLBACK_CONFIG: SiteConfig = {
     registrationNumber: "TODO",
     address: "Johannesburg, South Africa",
     returnsDays: 7,
-    deliveryEstimate: "7-14 working days",
+    deliveryEstimate: "estimated ~10-18 working days after dispatch; not guaranteed",
   },
 };
 

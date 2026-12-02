@@ -106,18 +106,9 @@ export async function researchStage(inputTrends?: Trend[]): Promise<Product[]> {
     }
 
     const supplier: ProductSupplier = {
-      supplier: chosen.supplier,
-      title: chosen.title,
-      url: chosen.url,
-      images: chosen.images,
-      costZar: chosen.costZar,
-      shippingZar: chosen.shippingZar,
-      deliveryDays: chosen.deliveryDays,
-      rating: chosen.rating,
-      orders: chosen.orders,
-      inStock: chosen.inStock,
-      confidence: chosen.confidence,
-      notes: chosen.notes,
+      ...chosen,
+      // keep honest verification evidence; never assert truth
+      local: false, // only true for a verified SA supplier shipping from SA (none yet)
       checkedAt: now,
     };
 
