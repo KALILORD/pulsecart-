@@ -14,7 +14,7 @@
     "trendGeo": "ZA",
     "dailyProductLimit": 4,
     "minTrendScore": 55,
-    "autoPublish": true,
+    "autoPublish": false,
     "requireSupplierConfidence": "medium",
     "markup": {
       "under200": 2.6,
@@ -35,13 +35,31 @@
     }
   },
   "channels": {
-    "telegram": { "enabled": true },
-    "bluesky": { "enabled": true },
-    "mastodon": { "enabled": true },
-    "pinterest": { "enabled": false, "mode": "manual" },
-    "instagram": { "enabled": false, "mode": "manual" },
-    "tiktok": { "enabled": false, "mode": "manual" },
-    "x": { "enabled": false, "mode": "manual" }
+    "telegram": {
+      "enabled": true
+    },
+    "bluesky": {
+      "enabled": true
+    },
+    "mastodon": {
+      "enabled": true
+    },
+    "pinterest": {
+      "enabled": false,
+      "mode": "manual"
+    },
+    "instagram": {
+      "enabled": false,
+      "mode": "manual"
+    },
+    "tiktok": {
+      "enabled": false,
+      "mode": "manual"
+    },
+    "x": {
+      "enabled": false,
+      "mode": "manual"
+    }
   },
   "legal": {
     "companyName": "PulseCart",
