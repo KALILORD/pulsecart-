@@ -1,0 +1,144 @@
+{
+  "generatedAt": "2026-12-03T04:02:27.863Z",
+  "trend": {
+    "id": "t_c270fc3319",
+    "title": "Stainless Steel Peeler With PP Handle Potato Vegetable Fruit Peeling Tool Kitchen…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 84.01084275689499,
+    "keywords": [
+      "stainless",
+      "steel",
+      "peeler",
+      "handle",
+      "potato",
+      "vegetable",
+      "fruit",
+      "peeling"
+    ],
+    "query": "stainless steel peeler handle",
+    "category": "home",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010285499474:12000051791913544&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "4000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Stainless Steel Peeler With PP Handle Potato Vegetable Fruit Peeling Tool Kitchen…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010285499474:12000051791913544&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "4000 sold",
+        "score": 84.01084275689499
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "2026 New Paring Knife Ergonomic Wood Handle Knife Stainless Steel Vegetable Peeler with Wooden Handle 2-in-1 Fruit Potato Peeler",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012171829633:12000057696746960&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sde87486260544be09ac35d3a9fc3ee4dI.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-03T04:02:31.018Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "1PC Stainless Steel Vegetable Peeler Potato Peeler Multi-function Carrot Grater Fruit Tools Kitchen Accessories Cuisine Pelador",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170024192:12000039685164930&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S7ff0f076d41d403181e14847b3c74203G.jpg"
+      ],
+      "costZar": 23,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-03T04:02:31.035Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "2026 New Paring Knife Ergonomic Wood Handle Knife Stainless Steel Vegetable Peeler with Wooden Handle 2-in-1 Fruit Potato Peeler",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012171829633:12000057696746960&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sde87486260544be09ac35d3a9fc3ee4dI.jpg"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-03T04:02:31.018Z"
+  },
+  "decision": "Saved as draft (high confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

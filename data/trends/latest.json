@@ -1,65 +1,168 @@
 [
   {
-    "id": "t_42ab3d21a5",
-    "title": "Multifunctional 4-in-1 Kitchen Tool Jar Gripper Lid Opener Can Opener Bottle Opener…",
+    "id": "t_b3a5d12d69",
+    "title": "Automatic Diffuser Aromatherapy Machine Air Fragrance Air Freshener Toilet Bathroom…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 84,
+    "score": 85.49528427273833,
     "keywords": [
-      "multifunctional",
-      "kitchen",
-      "tool",
-      "jar",
-      "gripper",
-      "lid",
-      "opener",
-      "opener"
+      "automatic",
+      "diffuser",
+      "aromatherapy",
+      "machine",
+      "air",
+      "fragrance",
+      "air",
+      "freshener"
     ],
-    "query": "multifunctional kitchen tool jar",
-    "category": "kitchen",
-    "url": "https://www.aliexpress.com/item/3256806718138084.html",
-    "traffic": "30000 sold",
+    "query": "automatic diffuser aromatherapy machine",
+    "category": "home",
+    "url": "https://www.aliexpress.com/item/3256807498716941.html",
+    "traffic": "5000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
-        "title": "Multifunctional 4-in-1 Kitchen Tool Jar Gripper Lid Opener Can Opener Bottle Opener…",
-        "url": "https://www.aliexpress.com/item/3256806718138084.html",
-        "traffic": "30000 sold",
-        "score": 84
+        "title": "Automatic Diffuser Aromatherapy Machine Air Fragrance Air Freshener Toilet Bathroom…",
+        "url": "https://www.aliexpress.com/item/3256807498716941.html",
+        "traffic": "5000 sold",
+        "score": 85.49528427273833
       }
     ]
   },
   {
-    "id": "t_fe6d18647a",
-    "title": "Semi Automatic Egg Beater Manual Rotating Cream Mixer Household Baking Tool Kitchen…",
+    "id": "t_c5cad62196",
+    "title": "Wall-mounted Oil Aromatherapy Machine Air Purifying Automatic Diffuser Toilet…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 83.29528427273833,
+    "score": 84.38632997712426,
     "keywords": [
-      "semi",
-      "automatic",
-      "egg",
-      "beater",
-      "manual",
-      "rotating",
-      "cream",
-      "mixer"
+      "wall",
+      "mounted",
+      "oil",
+      "aromatherapy",
+      "machine",
+      "air",
+      "purifying",
+      "automatic"
     ],
-    "query": "semi automatic egg beater",
+    "query": "wall mounted oil aromatherapy",
     "category": "home",
-    "url": "https://www.aliexpress.com/item/3256807158556785.html",
-    "traffic": "5000 sold",
+    "url": "https://www.aliexpress.com/item/3256807209396429.html",
+    "traffic": "3000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
-        "title": "Semi Automatic Egg Beater Manual Rotating Cream Mixer Household Baking Tool Kitchen…",
-        "url": "https://www.aliexpress.com/item/3256807158556785.html",
+        "title": "Wall-mounted Oil Aromatherapy Machine Air Purifying Automatic Diffuser Toilet…",
+        "url": "https://www.aliexpress.com/item/3256807209396429.html",
+        "traffic": "3000 sold",
+        "score": 84.38632997712426
+      }
+    ]
+  },
+  {
+    "id": "t_881e740776",
+    "title": "Portable Fruit Juice Blenders Summer Personal Electric Mini Bottle Home USB 6 Blades…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 84.07145380850564,
+    "keywords": [
+      "portable",
+      "fruit",
+      "juice",
+      "blenders",
+      "summer",
+      "personal",
+      "electric",
+      "mini"
+    ],
+    "query": "portable fruit juice blenders",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010036528204:12000050905691405&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "9000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Portable Fruit Juice Blenders Summer Personal Electric Mini Bottle Home USB 6 Blades…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010036528204:12000050905691405&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "9000 sold",
+        "score": 81.07145380850564
+      },
+      {
+        "source": "aliexpress",
+        "title": "Portable Fruit Juice Blenders Summer Personal Electric Mini Bottle Home USB 6 Blades…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010036528204:12000050905691405&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
         "traffic": "5000 sold",
-        "score": 83.29528427273833
+        "score": 79.79528427273833
+      }
+    ]
+  },
+  {
+    "id": "t_c270fc3319",
+    "title": "Stainless Steel Peeler With PP Handle Potato Vegetable Fruit Peeling Tool Kitchen…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 84.01084275689499,
+    "keywords": [
+      "stainless",
+      "steel",
+      "peeler",
+      "handle",
+      "potato",
+      "vegetable",
+      "fruit",
+      "peeling"
+    ],
+    "query": "stainless steel peeler handle",
+    "category": "home",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010285499474:12000051791913544&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "4000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Stainless Steel Peeler With PP Handle Potato Vegetable Fruit Peeling Tool Kitchen…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010285499474:12000051791913544&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "4000 sold",
+        "score": 84.01084275689499
+      }
+    ]
+  },
+  {
+    "id": "t_e6daf5fc2f",
+    "title": "Smartwatch Men Women Wristwatches Smart Watch Message Fitness Monitor Bracelet Birthday…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 83,
+    "keywords": [
+      "smartwatch",
+      "men",
+      "women",
+      "wristwatches",
+      "smart",
+      "watch",
+      "message",
+      "fitness"
+    ],
+    "query": "smartwatch men women wristwatches",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007517165983:12000041099860102&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "50000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Smartwatch Men Women Wristwatches Smart Watch Message Fitness Monitor Bracelet Birthday…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007517165983:12000041099860102&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "50000 sold",
+        "score": 83
       }
     ]
   },
@@ -82,80 +185,112 @@
     "query": "htmck color led light",
     "category": "home",
     "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006678225060:12000037991616555&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "20000 sold",
+    "traffic": "10000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
         "title": "HTMCK 7 Color LED Light Therapy Face Mask | At-Home Photon Beauty Mask, Skin Renewal…",
         "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006678225060:12000037991616555&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "20000 sold",
+        "traffic": "10000 sold",
         "score": 82.7
       }
     ]
   },
   {
-    "id": "t_9b7b327ee1",
-    "title": "Cloud Prime Electric Facial Pore Cleaner Pimple Adsorbent Rechargeable Blackhead Reduce…",
+    "id": "t_8d54fcbfa9",
+    "title": "Super Bright MINI COB Keychain Flashlight Charging Lamp Camping Lights with Magnet 4…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 82.01084275689499,
+    "score": 81,
     "keywords": [
-      "cloud",
-      "prime",
-      "electric",
-      "facial",
-      "pore",
-      "cleaner",
-      "pimple",
-      "adsorbent"
+      "super",
+      "bright",
+      "mini",
+      "cob",
+      "keychain",
+      "flashlight",
+      "charging",
+      "lamp"
     ],
-    "query": "cloud prime electric facial",
-    "category": "beauty",
-    "url": "https://www.aliexpress.com/item/3256811494611794.html",
-    "traffic": "4000 sold",
+    "query": "super bright mini cob",
+    "category": "home",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007096946645:12000039391477309&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "10000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
-        "title": "Cloud Prime Electric Facial Pore Cleaner Pimple Adsorbent Rechargeable Blackhead Reduce…",
-        "url": "https://www.aliexpress.com/item/3256811494611794.html",
-        "traffic": "4000 sold",
-        "score": 82.01084275689499
+        "title": "Super Bright MINI COB Keychain Flashlight Charging Lamp Camping Lights with Magnet 4…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007096946645:12000039391477309&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "10000 sold",
+        "score": 81
       }
     ]
   },
   {
-    "id": "t_5ddeec4600",
-    "title": "Multi-Purpose Eyebrow Shaver Set Gentle Facial Hair Trimmer Easy Grooming and Shaping…",
+    "id": "t_50337daeed",
+    "title": "Stainless Steel Spades A Winemaker Bottle Opener Playing Cards Bottle Opener Credit Card…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 81.3,
+    "score": 81,
     "keywords": [
-      "multi",
-      "purpose",
-      "eyebrow",
-      "shaver",
-      "set",
-      "gentle",
-      "facial",
-      "hair"
+      "stainless",
+      "steel",
+      "spades",
+      "winemaker",
+      "bottle",
+      "opener",
+      "playing",
+      "cards"
     ],
-    "query": "multi purpose eyebrow shaver",
-    "category": "beauty",
-    "url": "https://www.aliexpress.com/item/3256811824631128.html",
+    "query": "stainless steel spades winemaker",
+    "category": "kitchen",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007454647659:12000040826718446&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
     "traffic": "10000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
-        "title": "Multi-Purpose Eyebrow Shaver Set Gentle Facial Hair Trimmer Easy Grooming and Shaping…",
-        "url": "https://www.aliexpress.com/item/3256811824631128.html",
+        "title": "Stainless Steel Spades A Winemaker Bottle Opener Playing Cards Bottle Opener Credit Card…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007454647659:12000040826718446&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
         "traffic": "10000 sold",
-        "score": 81.3
+        "score": 81
+      }
+    ]
+  },
+  {
+    "id": "t_e405a948b6",
+    "title": "COB LED Strip Light UL Listed COB LED Strip Light 320 480 LEDs/m 16.4ft High Density…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81,
+    "keywords": [
+      "cob",
+      "led",
+      "strip",
+      "light",
+      "listed",
+      "cob",
+      "led",
+      "strip"
+    ],
+    "query": "cob led strip light",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256803092999189.html",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "COB LED Strip Light UL Listed COB LED Strip Light 320 480 LEDs/m 16.4ft High Density…",
+        "url": "https://www.aliexpress.com/item/3256803092999189.html",
+        "traffic": "10000 sold",
+        "score": 81
       }
     ]
   },
@@ -180,7 +315,7 @@
     "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010044196353:12000050930527985&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
     "traffic": "40000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
@@ -192,11 +327,235 @@
     ]
   },
   {
+    "id": "t_c152414a7e",
+    "title": "200/300/500mlOil Spray Plastic Household Kitchen Oil Spray Bottle Or Oil Brush…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81,
+    "keywords": [
+      "500mloil",
+      "spray",
+      "plastic",
+      "household",
+      "kitchen",
+      "oil",
+      "spray",
+      "bottle"
+    ],
+    "query": "500mloil spray plastic household",
+    "category": "kitchen",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007702809063:12000041913196115&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "30000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "200/300/500mlOil Spray Plastic Household Kitchen Oil Spray Bottle Or Oil Brush…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007702809063:12000041913196115&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "30000 sold",
+        "score": 81
+      }
+    ]
+  },
+  {
+    "id": "t_79fac96e74",
+    "title": "Silicone Jaw Exerciser Facial Toner & Jawline Fitness Ball Neck Toning Equipment Facial…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81,
+    "keywords": [
+      "silicone",
+      "jaw",
+      "exerciser",
+      "facial",
+      "toner",
+      "jawline",
+      "fitness",
+      "ball"
+    ],
+    "query": "silicone jaw exerciser facial",
+    "category": "fitness",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007096797809:12000061724657341&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Silicone Jaw Exerciser Facial Toner & Jawline Fitness Ball Neck Toning Equipment Facial…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007096797809:12000061724657341&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "10000 sold",
+        "score": 81
+      }
+    ]
+  },
+  {
+    "id": "t_b8e2e921fb",
+    "title": "New 8M/Roll PE Facial Tape Professional Lift Wrinkles Cosplay Makeup Tape Transparent…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81,
+    "keywords": [
+      "roll",
+      "facial",
+      "tape",
+      "professional",
+      "lift",
+      "wrinkles",
+      "cosplay",
+      "makeup"
+    ],
+    "query": "roll facial tape professional",
+    "category": "beauty",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010572827230:12000052858604882&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "New 8M/Roll PE Facial Tape Professional Lift Wrinkles Cosplay Makeup Tape Transparent…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010572827230:12000052858604882&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "10000 sold",
+        "score": 81
+      }
+    ]
+  },
+  {
+    "id": "t_433b037b90",
+    "title": "USB Rechargeable LED I-Shaped Desk Lamp, Touch Dimming Nightlight, 3 Color Temperature…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.7,
+    "keywords": [
+      "usb",
+      "rechargeable",
+      "led",
+      "shaped",
+      "desk",
+      "lamp",
+      "touch",
+      "dimming"
+    ],
+    "query": "usb rechargeable led shaped",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010572842125:12000052858717418&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "USB Rechargeable LED I-Shaped Desk Lamp, Touch Dimming Nightlight, 3 Color Temperature…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010572842125:12000052858717418&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "10000 sold",
+        "score": 79.7
+      }
+    ]
+  },
+  {
+    "id": "t_c2ae43a9bf",
+    "title": "Stainless Steel Potato Masher Manual Fruit Vegetable Pressure Mud Machine Kitchen…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.49759626309309,
+    "keywords": [
+      "stainless",
+      "steel",
+      "potato",
+      "masher",
+      "manual",
+      "fruit",
+      "vegetable",
+      "pressure"
+    ],
+    "query": "stainless steel potato masher",
+    "category": "home",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005011824692409:12000056693667955&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "869 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Stainless Steel Potato Masher Manual Fruit Vegetable Pressure Mud Machine Kitchen…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005011824692409:12000056693667955&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "869 sold",
+        "score": 79.49759626309309
+      }
+    ]
+  },
+  {
+    "id": "t_b8f91c9747",
+    "title": "Professional No Ultrasonic Facial Skin Scrubber Ion Deep Face Cleaning Peeling…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.49528427273833,
+    "keywords": [
+      "professional",
+      "ultrasonic",
+      "facial",
+      "skin",
+      "scrubber",
+      "ion",
+      "deep",
+      "face"
+    ],
+    "query": "professional ultrasonic facial skin",
+    "category": "beauty",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007038338718:12000039179871964&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "5000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Professional No Ultrasonic Facial Skin Scrubber Ion Deep Face Cleaning Peeling…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007038338718:12000039179871964&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "5000 sold",
+        "score": 79.49528427273833
+      }
+    ]
+  },
+  {
+    "id": "t_f34d85091e",
+    "title": "EMS Face Lifting Massager Anti Wrinkle Facial Massager V-Face Lift Device Face Slimming…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.00217038739659,
+    "keywords": [
+      "ems",
+      "face",
+      "lifting",
+      "massager",
+      "anti",
+      "wrinkle",
+      "facial",
+      "massager"
+    ],
+    "query": "ems face lifting massager",
+    "category": "beauty",
+    "url": "https://www.aliexpress.com/item/3256811467915649.html",
+    "traffic": "1000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "EMS Face Lifting Massager Anti Wrinkle Facial Massager V-Face Lift Device Face Slimming…",
+        "url": "https://www.aliexpress.com/item/3256811467915649.html",
+        "traffic": "1000 sold",
+        "score": 79.00217038739659
+      }
+    ]
+  },
+  {
     "id": "t_cdb1f506ed",
     "title": "Portable Multifunctional Household Cleaning Box, Mini Home Cleaner for Eyeglasses…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 80.6,
+    "score": 79,
     "keywords": [
       "portable",
       "multifunctional",
@@ -212,206 +571,78 @@
     "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006995199617:12000038985531711&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
     "traffic": "10000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
         "title": "Portable Multifunctional Household Cleaning Box, Mini Home Cleaner for Eyeglasses…",
         "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006995199617:12000038985531711&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
         "traffic": "10000 sold",
-        "score": 80.6
+        "score": 79
       }
     ]
   },
   {
-    "id": "t_713ea38520",
-    "title": "Beauty Rejuvenation Machine Wireless LED Mask 7 Color LED Face Mask Photon Skin Firming…",
+    "id": "t_6d092a5c0f",
+    "title": "HONSUN Humidifier for Bedroom, 300ml Essential Oil Diffuser with 7-Color LED Night…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 80.50623544318105,
+    "score": 78.81713996781468,
     "keywords": [
-      "beauty",
-      "rejuvenation",
-      "machine",
-      "wireless",
-      "led",
-      "mask",
-      "color",
-      "led"
-    ],
-    "query": "beauty rejuvenation machine wireless",
-    "category": "beauty",
-    "url": "https://www.aliexpress.com/item/3256809391914691.html",
-    "traffic": "2000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Beauty Rejuvenation Machine Wireless LED Mask 7 Color LED Face Mask Photon Skin Firming…",
-        "url": "https://www.aliexpress.com/item/3256809391914691.html",
-        "traffic": "2000 sold",
-        "score": 80.50623544318105
-      }
-    ]
-  },
-  {
-    "id": "t_c3e6b0a58f",
-    "title": "2/4Pcs Car Hub Ambient Light Bicycle LED Tire Lights Universal Car Neon Lamp Valve Cover…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 80.31084275689498,
-    "keywords": [
-      "4pcs",
-      "car",
-      "hub",
-      "ambient",
-      "light",
-      "bicycle",
-      "led",
-      "tire"
-    ],
-    "query": "4pcs car hub ambient",
-    "category": "home",
-    "url": "https://www.aliexpress.com/item/3256808201076003.html",
-    "traffic": "4000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "2/4Pcs Car Hub Ambient Light Bicycle LED Tire Lights Universal Car Neon Lamp Valve Cover…",
-        "url": "https://www.aliexpress.com/item/3256808201076003.html",
-        "traffic": "4000 sold",
-        "score": 80.31084275689498
-      }
-    ]
-  },
-  {
-    "id": "t_d8b5a87913",
-    "title": "Egg Cooker Automatic Power Off Home 7 Eggs Multi-Functional Steamed Egg Custard Boiled…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 79.49528427273833,
-    "keywords": [
-      "egg",
-      "cooker",
-      "automatic",
-      "power",
-      "off",
-      "home",
-      "eggs",
-      "multi"
-    ],
-    "query": "egg cooker automatic power",
-    "category": "home",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007329937455:12000040291274377&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "5000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Egg Cooker Automatic Power Off Home 7 Eggs Multi-Functional Steamed Egg Custard Boiled…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007329937455:12000040291274377&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "5000 sold",
-        "score": 79.49528427273833
-      }
-    ]
-  },
-  {
-    "id": "t_91fe0b9039",
-    "title": "Remote Control RGB LED Strobe Light Wireless Rechargeable Footwell Lights Exterior…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 79.49528427273833,
-    "keywords": [
-      "remote",
-      "control",
-      "rgb",
-      "led",
-      "strobe",
-      "light",
-      "wireless",
-      "rechargeable"
-    ],
-    "query": "remote control rgb led",
-    "category": "tech",
-    "url": "https://www.aliexpress.com/item/3256811494407968.html",
-    "traffic": "5000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Remote Control RGB LED Strobe Light Wireless Rechargeable Footwell Lights Exterior…",
-        "url": "https://www.aliexpress.com/item/3256811494407968.html",
-        "traffic": "5000 sold",
-        "score": 79.49528427273833
-      }
-    ]
-  },
-  {
-    "id": "t_f92548def4",
-    "title": "Car Air Freshener Essential Oil, Provides a Long-Lasting Fragrance to Your Car, One…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 79.01084275689499,
-    "keywords": [
-      "car",
-      "air",
-      "freshener",
+      "honsun",
+      "humidifier",
+      "bedroom",
+      "300ml",
       "essential",
       "oil",
-      "provides",
-      "long",
-      "lasting"
+      "diffuser",
+      "color"
     ],
-    "query": "car air freshener essential",
-    "category": "auto",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012309921153:12000058039941361&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "4000 sold",
+    "query": "honsun humidifier bedroom 300ml",
+    "category": "home",
+    "url": "https://www.aliexpress.com/item/3256813224432873.html",
+    "traffic": "57 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
-        "title": "Car Air Freshener Essential Oil, Provides a Long-Lasting Fragrance to Your Car, One…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012309921153:12000058039941361&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "4000 sold",
-        "score": 79.01084275689499
+        "title": "HONSUN Humidifier for Bedroom, 300ml Essential Oil Diffuser with 7-Color LED Night…",
+        "url": "https://www.aliexpress.com/item/3256813224432873.html",
+        "traffic": "57 sold",
+        "score": 78.81713996781468
       }
     ]
   },
   {
-    "id": "t_cf5c763a06",
-    "title": "Kitchen Gadgets 3-in-1Hand-cranked Rotating Fruit/Vegetable Peeler Stainless Steel…",
+    "id": "t_593e25665b",
+    "title": "LAXASFIT 2025 New Smart Watch for Men Women Gift Full Touch Screen Sports Fitness Watch…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 78.38632997712426,
+    "score": 78.79528427273833,
     "keywords": [
-      "kitchen",
-      "gadgets",
-      "1hand",
-      "cranked",
-      "rotating",
-      "fruit",
-      "vegetable",
-      "peeler"
+      "laxasfit",
+      "smart",
+      "watch",
+      "men",
+      "women",
+      "gift",
+      "full",
+      "touch"
     ],
-    "query": "kitchen gadgets 1hand cranked",
-    "category": "home",
-    "url": "https://www.aliexpress.com/item/3256808706926265.html",
-    "traffic": "3000 sold",
+    "query": "laxasfit smart watch men",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010285484490:12000051791986180&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "5000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
-        "title": "Kitchen Gadgets 3-in-1Hand-cranked Rotating Fruit/Vegetable Peeler Stainless Steel…",
-        "url": "https://www.aliexpress.com/item/3256808706926265.html",
-        "traffic": "3000 sold",
-        "score": 78.38632997712426
+        "title": "LAXASFIT 2025 New Smart Watch for Men Women Gift Full Touch Screen Sports Fitness Watch…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010285484490:12000051791986180&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "5000 sold",
+        "score": 78.79528427273833
       }
     ]
   },
@@ -436,7 +667,7 @@
     "url": "https://www.aliexpress.com/item/3256809666578613.html",
     "traffic": "3000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
@@ -448,33 +679,97 @@
     ]
   },
   {
-    "id": "t_f438caaca5",
-    "title": "LMETJMA 8\" 10\" 12\" Egg Whisk Stainless Steel Egg Whisk Kitchen Wire Balloon Whisk Milk…",
+    "id": "t_43dc85f386",
+    "title": "Type C Mini Cigarette Lighter Blow-to-Ignite Auto Shut-Off Outdoor Safety USB C Mobile…",
     "source": "aliexpress",
     "geo": "GLOBAL",
     "score": 78,
     "keywords": [
-      "lmetjma",
-      "egg",
-      "whisk",
-      "stainless",
-      "steel",
-      "egg",
-      "whisk",
-      "kitchen"
+      "type",
+      "mini",
+      "cigarette",
+      "lighter",
+      "blow",
+      "ignite",
+      "auto",
+      "shut"
     ],
-    "query": "lmetjma egg whisk stainless",
-    "category": "home",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007038620287:12000039180823022&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "query": "type mini cigarette lighter",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010264280415:12000051712669666&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
     "traffic": "10000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
-        "title": "LMETJMA 8\" 10\" 12\" Egg Whisk Stainless Steel Egg Whisk Kitchen Wire Balloon Whisk Milk…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007038620287:12000039180823022&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "title": "Type C Mini Cigarette Lighter Blow-to-Ignite Auto Shut-Off Outdoor Safety USB C Mobile…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010264280415:12000051712669666&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
         "traffic": "10000 sold",
+        "score": 78
+      }
+    ]
+  },
+  {
+    "id": "t_1979f9f8fe",
+    "title": "Aoifn Food Grades Plastic Microwave Egg Cooker Heat Resistant Kitchen Cooking Mold Egg…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78,
+    "keywords": [
+      "aoifn",
+      "food",
+      "grades",
+      "plastic",
+      "microwave",
+      "egg",
+      "cooker",
+      "heat"
+    ],
+    "query": "aoifn food grades plastic",
+    "category": "kitchen",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013278013105:12000060773619424&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "40000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Aoifn Food Grades Plastic Microwave Egg Cooker Heat Resistant Kitchen Cooking Mold Egg…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013278013105:12000060773619424&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "40000 sold",
+        "score": 78
+      }
+    ]
+  },
+  {
+    "id": "t_21d48906e6",
+    "title": "Mini Spoon Scale Digital Kitchen Scale Electronic LCD Food Scale 0.1-500g Cooking Flour…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78,
+    "keywords": [
+      "mini",
+      "spoon",
+      "scale",
+      "digital",
+      "kitchen",
+      "scale",
+      "electronic",
+      "lcd"
+    ],
+    "query": "mini spoon scale digital",
+    "category": "kitchen",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006127377694:12000035879629548&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "30000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Mini Spoon Scale Digital Kitchen Scale Electronic LCD Food Scale 0.1-500g Cooking Flour…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006127377694:12000035879629548&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "30000 sold",
         "score": 78
       }
     ]
@@ -500,7 +795,7 @@
     "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006863735741:12000038553171179&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
     "traffic": "10000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
@@ -512,98 +807,66 @@
     ]
   },
   {
-    "id": "t_67030064fa",
-    "title": "Perfume Car Perfume, a Car Fragrance Used for Car Interior Accessories, a Long-Term Car…",
+    "id": "t_8b1b4d2c4b",
+    "title": "2In1 Chestnut Opener Machine Chestnut Clip Walnut Pliers Sheath Cutter Nut Cracker…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 78,
+    "score": 77.8943723600137,
     "keywords": [
-      "perfume",
-      "car",
-      "perfume",
-      "car",
-      "fragrance",
-      "used",
-      "car",
-      "interior"
+      "2in1",
+      "chestnut",
+      "opener",
+      "machine",
+      "chestnut",
+      "clip",
+      "walnut",
+      "pliers"
     ],
-    "query": "perfume car perfume car",
-    "category": "auto",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009093173393:12000047885904213&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "30000 sold",
+    "query": "2in1 chestnut opener machine",
+    "category": "lifestyle",
+    "url": "https://www.aliexpress.com/item/3256813182313248.html",
+    "traffic": "600 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
-        "title": "Perfume Car Perfume, a Car Fragrance Used for Car Interior Accessories, a Long-Term Car…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009093173393:12000047885904213&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "30000 sold",
-        "score": 78
+        "title": "2In1 Chestnut Opener Machine Chestnut Clip Walnut Pliers Sheath Cutter Nut Cracker…",
+        "url": "https://www.aliexpress.com/item/3256813182313248.html",
+        "traffic": "600 sold",
+        "score": 77.8943723600137
       }
     ]
   },
   {
-    "id": "t_7f0ee01191",
-    "title": "Car Window Door Emergency Open Key Lost Lock Out Unlock Auto Tools Kit Air Wedge Bag…",
+    "id": "t_4da077575e",
+    "title": "HTMCK Blackhead Cleaner Portable USB Charging Beauty Device with 5 Probes Facial Pore…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 77.9584532451006,
+    "score": 77.70217038739659,
     "keywords": [
-      "car",
-      "window",
-      "door",
-      "emergency",
-      "open",
-      "key",
-      "lost",
-      "lock"
+      "htmck",
+      "blackhead",
+      "cleaner",
+      "portable",
+      "usb",
+      "charging",
+      "beauty",
+      "device"
     ],
-    "query": "car window door emergency",
-    "category": "fashion",
-    "url": "https://www.aliexpress.com/item/3256809655031767.html",
-    "traffic": "618 sold",
+    "query": "htmck blackhead cleaner portable",
+    "category": "beauty",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005011865695285:12000056823351786&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "1000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
-        "title": "Car Window Door Emergency Open Key Lost Lock Out Unlock Auto Tools Kit Air Wedge Bag…",
-        "url": "https://www.aliexpress.com/item/3256809655031767.html",
-        "traffic": "618 sold",
-        "score": 77.9584532451006
-      }
-    ]
-  },
-  {
-    "id": "t_3ea09c2b4b",
-    "title": "Car Air Freshener Bubble Gum Scent Organic Cans Odor Eliminator Essential Long-Lasting…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 77.8,
-    "keywords": [
-      "car",
-      "air",
-      "freshener",
-      "bubble",
-      "gum",
-      "scent",
-      "organic",
-      "cans"
-    ],
-    "query": "car air freshener bubble",
-    "category": "auto",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008001267204:12000043218131866&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "100000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Car Air Freshener Bubble Gum Scent Organic Cans Odor Eliminator Essential Long-Lasting…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008001267204:12000043218131866&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "100000 sold",
-        "score": 77.8
+        "title": "HTMCK Blackhead Cleaner Portable USB Charging Beauty Device with 5 Probes Facial Pore…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005011865695285:12000056823351786&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "1000 sold",
+        "score": 77.70217038739659
       }
     ]
   },
@@ -628,7 +891,7 @@
     "url": "https://www.aliexpress.com/item/3256807066479654.html",
     "traffic": "3000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
@@ -636,38 +899,6 @@
         "url": "https://www.aliexpress.com/item/3256807066479654.html",
         "traffic": "3000 sold",
         "score": 77.68632997712426
-      }
-    ]
-  },
-  {
-    "id": "t_1be501a295",
-    "title": "Pocket Magnetic Phone Holder Multifunctional Foldable Desktop Tripod Horizontal and…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 77.50623544318105,
-    "keywords": [
-      "pocket",
-      "magnetic",
-      "phone",
-      "holder",
-      "multifunctional",
-      "foldable",
-      "desktop",
-      "tripod"
-    ],
-    "query": "pocket magnetic phone holder",
-    "category": "tech",
-    "url": "https://www.aliexpress.com/item/3256810520733335.html",
-    "traffic": "2000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Pocket Magnetic Phone Holder Multifunctional Foldable Desktop Tripod Horizontal and…",
-        "url": "https://www.aliexpress.com/item/3256810520733335.html",
-        "traffic": "2000 sold",
-        "score": 77.50623544318105
       }
     ]
   },
@@ -689,81 +920,177 @@
     ],
     "query": "pieces set food grade",
     "category": "kitchen",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009460544266:12000049174327927&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "url": "https://www.aliexpress.com/item/3256809274229514.html",
     "traffic": "2000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
         "title": "3 Pieces Set Food-Grade Silica Gel Jaw Exerciser with Lanyards Jawline Chew Bite Breaker…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009460544266:12000049174327927&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "url": "https://www.aliexpress.com/item/3256809274229514.html",
         "traffic": "2000 sold",
         "score": 77.50623544318105
       }
     ]
   },
   {
-    "id": "t_f26c2a6957",
-    "title": "1Pair Non-slip Strap Gym Dumbbell Workout Weights Lifting Straps Crossfit Fitness…",
+    "id": "t_558ae339a9",
+    "title": "For Tesla Model Y Juniper 2026 Silicone Phone Mount Model 3 Highland 2017-2026 Also…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 77.22580038825973,
+    "score": 77.50623544318105,
     "keywords": [
-      "1pair",
-      "non",
-      "slip",
-      "strap",
-      "gym",
-      "dumbbell",
-      "workout",
-      "weights"
+      "tesla",
+      "model",
+      "juniper",
+      "silicone",
+      "phone",
+      "mount",
+      "model",
+      "highland"
     ],
-    "query": "1pair non slip strap",
-    "category": "fitness",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010228912195:12000051607072786&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "7000 sold",
+    "query": "tesla model juniper silicone",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010285434660:12000051791805505&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "2000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
-        "title": "1Pair Non-slip Strap Gym Dumbbell Workout Weights Lifting Straps Crossfit Fitness…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010228912195:12000051607072786&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "7000 sold",
-        "score": 77.22580038825973
+        "title": "For Tesla Model Y Juniper 2026 Silicone Phone Mount Model 3 Highland 2017-2026 Also…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010285434660:12000051791805505&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "2000 sold",
+        "score": 77.50623544318105
       }
     ]
   },
   {
-    "id": "t_a5db47436f",
-    "title": "1/12Pcs Paint Pen Paint Markers Waterproof Car Tyre Oil-Based Paint Pen Set Quick Dry…",
+    "id": "t_1a515dc57b",
+    "title": "1/4Pcs Microfiber Pet Bath Towel, Super Absorbent Quick Drying Dog Cleaning Towel…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 77.20623544318106,
+    "score": 77.3,
     "keywords": [
-      "12pcs",
-      "paint",
-      "pen",
-      "paint",
-      "markers",
-      "waterproof",
-      "car",
-      "tyre"
+      "4pcs",
+      "microfiber",
+      "pet",
+      "bath",
+      "towel",
+      "super",
+      "absorbent",
+      "quick"
     ],
-    "query": "12pcs paint pen paint",
-    "category": "auto",
-    "url": "https://www.aliexpress.com/item/3256811381135598.html",
-    "traffic": "2000 sold",
+    "query": "4pcs microfiber pet bath",
+    "category": "pets",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007857103875:12000042560800275&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "10000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
-        "title": "1/12Pcs Paint Pen Paint Markers Waterproof Car Tyre Oil-Based Paint Pen Set Quick Dry…",
-        "url": "https://www.aliexpress.com/item/3256811381135598.html",
-        "traffic": "2000 sold",
-        "score": 77.20623544318106
+        "title": "1/4Pcs Microfiber Pet Bath Towel, Super Absorbent Quick Drying Dog Cleaning Towel…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007857103875:12000042560800275&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "10000 sold",
+        "score": 77.3
+      }
+    ]
+  },
+  {
+    "id": "t_60b848bc5e",
+    "title": "Impulse Sealer Machine Kitchen Food Plastic Manual Sealing 200mm Length Food Vacuum…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 77.19918862933623,
+    "keywords": [
+      "impulse",
+      "sealer",
+      "machine",
+      "kitchen",
+      "food",
+      "plastic",
+      "manual",
+      "sealing"
+    ],
+    "query": "impulse sealer machine kitchen",
+    "category": "kitchen",
+    "url": "https://www.aliexpress.com/item/3256810372100800.html",
+    "traffic": "500 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Impulse Sealer Machine Kitchen Food Plastic Manual Sealing 200mm Length Food Vacuum…",
+        "url": "https://www.aliexpress.com/item/3256810372100800.html",
+        "traffic": "500 sold",
+        "score": 77.19918862933623
+      }
+    ]
+  },
+  {
+    "id": "t_cda7c128b0",
+    "title": "Multi Functional Push Up Board Set, Portable Push Up Bar, Foldable Fitness Equipment for…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 76.88632997712426,
+    "keywords": [
+      "multi",
+      "functional",
+      "push",
+      "board",
+      "set",
+      "portable",
+      "push",
+      "bar"
+    ],
+    "query": "multi functional push board",
+    "category": "fitness",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013255399445:12000060703392039&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "3000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Multi Functional Push Up Board Set, Portable Push Up Bar, Foldable Fitness Equipment for…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013255399445:12000060703392039&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "3000 sold",
+        "score": 76.88632997712426
+      }
+    ]
+  },
+  {
+    "id": "t_2c888b3466",
+    "title": "Car Headrest Hooks Hanger for Bags Seat Back Organizer Holder Clips Auto Fastener Hooks…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 76.81084275689498,
+    "keywords": [
+      "car",
+      "headrest",
+      "hooks",
+      "hanger",
+      "bags",
+      "seat",
+      "back",
+      "organizer"
+    ],
+    "query": "car headrest hooks hanger",
+    "category": "home",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013266208101:12000060703386699&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "4000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Car Headrest Hooks Hanger for Bags Seat Back Organizer Holder Clips Auto Fastener Hooks…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013266208101:12000060703386699&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "4000 sold",
+        "score": 76.81084275689498
       }
     ]
   },
@@ -788,7 +1115,7 @@
     "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007038299304:12000039179601168&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
     "traffic": "20000 sold",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
@@ -801,386 +1128,32 @@
     "event": "stay warm"
   },
   {
-    "id": "t_6b2449ba7c",
-    "title": "Kitchen Gadgets 5 In1 Multifunctional 5 In1 Vegetable Fruit Slicer Multifunctional…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 76.49528427273833,
+    "id": "t_dfd1472263",
+    "title": "These 2026 Viral Beauty Products Are Actually Worth Adding To Cart",
+    "source": "google-news",
+    "geo": "ZA",
+    "score": 58.494886944444445,
     "keywords": [
-      "kitchen",
-      "gadgets",
-      "in1",
-      "multifunctional",
-      "in1",
-      "vegetable",
-      "fruit",
-      "slicer"
-    ],
-    "query": "kitchen gadgets in1 multifunctional",
-    "category": "home",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008748599653:12000046523557990&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "5000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Kitchen Gadgets 5 In1 Multifunctional 5 In1 Vegetable Fruit Slicer Multifunctional…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008748599653:12000046523557990&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "5000 sold",
-        "score": 76.49528427273833
-      }
-    ]
-  },
-  {
-    "id": "t_cbfab0174d",
-    "title": "White Waterproof Cars Wheel Tire Oily Mark Pen Auto Rubber Tyre Paint Pen Cd Metal…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 76.49528427273833,
-    "keywords": [
-      "white",
-      "waterproof",
-      "cars",
-      "wheel",
-      "tire",
-      "oily",
-      "mark",
-      "pen"
-    ],
-    "query": "white waterproof cars wheel",
-    "category": "auto",
-    "url": "https://www.aliexpress.com/item/3256809348703134.html",
-    "traffic": "5000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "White Waterproof Cars Wheel Tire Oily Mark Pen Auto Rubber Tyre Paint Pen Cd Metal…",
-        "url": "https://www.aliexpress.com/item/3256809348703134.html",
-        "traffic": "5000 sold",
-        "score": 76.49528427273833
-      }
-    ]
-  },
-  {
-    "id": "t_62fa154444",
-    "title": "Can Opener Multifunctional Gadgets Manual Lid Remover Kitchen Accessories For Jars…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 76.30623544318105,
-    "keywords": [
-      "opener",
-      "multifunctional",
-      "gadgets",
-      "manual",
-      "lid",
-      "remover",
-      "kitchen",
-      "accessories"
-    ],
-    "query": "opener multifunctional gadgets manual",
-    "category": "home",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170156329:12000039686064907&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "2000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Can Opener Multifunctional Gadgets Manual Lid Remover Kitchen Accessories For Jars…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170156329:12000039686064907&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "2000 sold",
-        "score": 76.30623544318105
-      }
-    ]
-  },
-  {
-    "id": "t_ccb0201c21",
-    "title": "Portable Facial Steamer Nano Ion Mist Facial Sprayer Facial Steamer Nebulizer Beauty…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 76.00217038739659,
-    "keywords": [
-      "portable",
-      "facial",
-      "steamer",
-      "nano",
-      "ion",
-      "mist",
-      "facial",
-      "sprayer"
-    ],
-    "query": "portable facial steamer nano",
-    "category": "beauty",
-    "url": "https://www.aliexpress.com/item/3256810252946218.html",
-    "traffic": "1000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Portable Facial Steamer Nano Ion Mist Facial Sprayer Facial Steamer Nebulizer Beauty…",
-        "url": "https://www.aliexpress.com/item/3256810252946218.html",
-        "traffic": "1000 sold",
-        "score": 76.00217038739659
-      }
-    ]
-  },
-  {
-    "id": "t_6d092a5c0f",
-    "title": "HONSUN Humidifier for Bedroom, 300ml Essential Oil Diffuser with 7-Color LED Night…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 75.70181344747121,
-    "keywords": [
-      "honsun",
-      "humidifier",
-      "bedroom",
-      "300ml",
-      "essential",
-      "oil",
-      "diffuser",
-      "color"
-    ],
-    "query": "honsun humidifier bedroom 300ml",
-    "category": "home",
-    "url": "https://www.aliexpress.com/item/3256813224432873.html",
-    "traffic": "54 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "HONSUN Humidifier for Bedroom, 300ml Essential Oil Diffuser with 7-Color LED Night…",
-        "url": "https://www.aliexpress.com/item/3256813224432873.html",
-        "traffic": "54 sold",
-        "score": 75.70181344747121
-      }
-    ]
-  },
-  {
-    "id": "t_54f53428a0",
-    "title": "Tool Zanse 300pcs Disposable Mascara Wands Eyelash Brush Spoolies for Eye Lash…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 75.60843237741801,
-    "keywords": [
-      "tool",
-      "zanse",
-      "300pcs",
-      "disposable",
-      "mascara",
-      "wands",
-      "eyelash",
-      "brush"
-    ],
-    "query": "tool zanse 300pcs disposable",
-    "category": "beauty",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008159267327:12000044033827782&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "834 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Tool Zanse 300pcs Disposable Mascara Wands Eyelash Brush Spoolies for Eye Lash…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008159267327:12000044033827782&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "834 sold",
-        "score": 75.60843237741801
-      }
-    ]
-  },
-  {
-    "id": "t_6caf1b5cab",
-    "title": "Car Sticker Turbocharged Turbo Metal Alloy 3D Badge Car Modification Accessories Rear…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 75.6,
-    "keywords": [
-      "car",
-      "sticker",
-      "turbocharged",
-      "turbo",
-      "metal",
-      "alloy",
-      "badge",
-      "car"
-    ],
-    "query": "car sticker turbocharged turbo",
-    "category": "auto",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006783158174:12000038282430174&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "10000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Car Sticker Turbocharged Turbo Metal Alloy 3D Badge Car Modification Accessories Rear…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006783158174:12000038282430174&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "10000 sold",
-        "score": 75.6
-      }
-    ]
-  },
-  {
-    "id": "t_85bfb3f388",
-    "title": "Stainless Steel Cuticle Scissors Hypoallergenic Nail & Beauty Grooming Tool for…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 75.4021703873966,
-    "keywords": [
-      "stainless",
-      "steel",
-      "cuticle",
-      "scissors",
-      "hypoallergenic",
-      "nail",
+      "these",
+      "viral",
       "beauty",
-      "grooming"
+      "products",
+      "actually",
+      "worth",
+      "adding",
+      "cart"
     ],
-    "query": "stainless steel cuticle scissors",
+    "query": "these viral beauty products",
     "category": "beauty",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005011587327169:12000055994472658&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "1000 sold",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVZ0dJaTZxM0xRWWNJcWNlXzdhRDNlaE0yYmtzZ0pWOWtNMFZCS2tURXlOOWtxNkswdGhONTF4TkpsODFSbUJKTWFiWEhfZzFxU0xIYkRrRk5MMy1XOXlZcm1tazkxcUJfQlFRVlhHbw?oc=5",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:16.528Z",
     "signals": [
       {
-        "source": "aliexpress",
-        "title": "Stainless Steel Cuticle Scissors Hypoallergenic Nail & Beauty Grooming Tool for…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005011587327169:12000055994472658&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "1000 sold",
-        "score": 75.4021703873966
-      }
-    ]
-  },
-  {
-    "id": "t_ee552edc27",
-    "title": "45000RPM Professional Electric Nail Drill Machine, Portable Rechargeable Nail File for…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 75.14189801719368,
-    "keywords": [
-      "45000rpm",
-      "professional",
-      "electric",
-      "nail",
-      "drill",
-      "machine",
-      "portable",
-      "rechargeable"
-    ],
-    "query": "45000rpm professional electric nail",
-    "category": "beauty",
-    "url": "https://www.aliexpress.com/item/3256813091638858.html",
-    "traffic": "212 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "45000RPM Professional Electric Nail Drill Machine, Portable Rechargeable Nail File for…",
-        "url": "https://www.aliexpress.com/item/3256813091638858.html",
-        "traffic": "212 sold",
-        "score": 75.14189801719368
-      }
-    ]
-  },
-  {
-    "id": "t_2c1151da56",
-    "title": "2026 New Military-grade Smart Watch Men GPS Flashlight 3ATM Waterproof Watch Bluetooth…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 75.14007532111988,
-    "keywords": [
-      "military",
-      "grade",
-      "smart",
-      "watch",
-      "men",
-      "gps",
-      "flashlight",
-      "3atm"
-    ],
-    "query": "military grade smart watch",
-    "category": "tech",
-    "url": "https://www.aliexpress.com/item/3256813027090991.html",
-    "traffic": "672 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "2026 New Military-grade Smart Watch Men GPS Flashlight 3ATM Waterproof Watch Bluetooth…",
-        "url": "https://www.aliexpress.com/item/3256813027090991.html",
-        "traffic": "672 sold",
-        "score": 75.14007532111988
-      }
-    ]
-  },
-  {
-    "id": "t_0ac2a7be9a",
-    "title": "Stainless Steel Garlic Ginger Fruits Root Vegetable Grater Grinder Spoon for Kitchen",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 74.50623544318105,
-    "keywords": [
-      "stainless",
-      "steel",
-      "garlic",
-      "ginger",
-      "fruits",
-      "root",
-      "vegetable",
-      "grater"
-    ],
-    "query": "stainless steel garlic ginger",
-    "category": "home",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012986672506:12000059914391601&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "2000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Stainless Steel Garlic Ginger Fruits Root Vegetable Grater Grinder Spoon for Kitchen",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012986672506:12000059914391601&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "2000 sold",
-        "score": 74.50623544318105
-      }
-    ]
-  },
-  {
-    "id": "t_19e240d4f3",
-    "title": "Pet Accessories Hair Removal Comb Pet Brush for Dogs Cats Dog Comb Pet Hair Removal…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 74.50623544318105,
-    "keywords": [
-      "pet",
-      "accessories",
-      "hair",
-      "removal",
-      "comb",
-      "pet",
-      "brush",
-      "dogs"
-    ],
-    "query": "pet accessories hair removal",
-    "category": "pets",
-    "url": "https://www.aliexpress.com/item/3256808812588402.html",
-    "traffic": "2000 sold",
-    "eligible": true,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Pet Accessories Hair Removal Comb Pet Brush for Dogs Cats Dog Comb Pet Hair Removal…",
-        "url": "https://www.aliexpress.com/item/3256808812588402.html",
-        "traffic": "2000 sold",
-        "score": 74.50623544318105
+        "source": "google-news",
+        "title": "These 2026 Viral Beauty Products Are Actually Worth Adding To Cart",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVZ0dJaTZxM0xRWWNJcWNlXzdhRDNlaE0yYmtzZ0pWOWtNMFZCS2tURXlOOWtxNkswdGhONTF4TkpsODFSbUJKTWFiWEhfZzFxU0xIYkRrRk5MMy1XOXlZcm1tazkxcUJfQlFRVlhHbw?oc=5",
+        "score": 58.494886944444445
       }
     ]
   },
@@ -1189,7 +1162,7 @@
     "title": "CNET’s Gift of the Year: Our Editors Say These Are the Top 15 Tech Gadgets to Shop For",
     "source": "google-news",
     "geo": "ZA",
-    "score": 57.97570810185185,
+    "score": 53.11872953703704,
     "keywords": [
       "cnet",
       "gift",
@@ -1204,13 +1177,43 @@
     "category": "tech",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOV1AzWXp4YmJwWlUxc3Bqclp1Wk1yQ1UwRFFFQ0M3VW1kaXAzR0N4cHJrS0RYMWdnTlg3ak5IOVowaFljcTBhclNRT1QyM3F4azZBR085NVRFYmNuTlE?oc=5",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:46.086Z",
+    "observedAt": "2026-12-03T04:02:17.104Z",
     "signals": [
       {
         "source": "google-news",
         "title": "CNET’s Gift of the Year: Our Editors Say These Are the Top 15 Tech Gadgets to Shop For",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOV1AzWXp4YmJwWlUxc3Bqclp1Wk1yQ1UwRFFFQ0M3VW1kaXAzR0N4cHJrS0RYMWdnTlg3ak5IOVowaFljcTBhclNRT1QyM3F4azZBR085NVRFYmNuTlE?oc=5",
-        "score": 57.97570810185185
+        "score": 53.11872953703704
+      }
+    ]
+  },
+  {
+    "id": "t_06ae284900",
+    "title": "IDC to Take Control of ArcelorMittal South Africa in ZAR11.1 Billion Recapitalization Deal - News and Statistics",
+    "source": "google-news",
+    "geo": "ZA",
+    "score": 52.10905361111111,
+    "keywords": [
+      "idc",
+      "take",
+      "control",
+      "arcelormittal",
+      "south",
+      "africa",
+      "zar11",
+      "billion"
+    ],
+    "query": "idc take control arcelormittal",
+    "category": "lifestyle",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaTFDaENCRWxfei15Y3M1MjRDbGFqUm5RRFVBUGwzc3Y0blBDM3drOUhYdnhnMnJ4Ym5HaTBuZ3ZsVkJHeF9VX25YODhNdWR2ZEhldnNSNHowVHhfV1NZbUEzcG1pa0k4RmZJand4SlFFd0NacDZfX3pTTERSaFpPZms0dGd0TEZUYU1YSTIxX0dwX2dSbDlYbHREbXhFS2VSc0JTOXFMMVlIN0QyYVBPRzM2WHczRjZv?oc=5",
+    "eligible": true,
+    "observedAt": "2026-12-03T04:02:17.412Z",
+    "signals": [
+      {
+        "source": "google-news",
+        "title": "IDC to Take Control of ArcelorMittal South Africa in ZAR11.1 Billion Recapitalization Deal - News and Statistics",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaTFDaENCRWxfei15Y3M1MjRDbGFqUm5RRFVBUGwzc3Y0blBDM3drOUhYdnhnMnJ4Ym5HaTBuZ3ZsVkJHeF9VX25YODhNdWR2ZEhldnNSNHowVHhfV1NZbUEzcG1pa0k4RmZJand4SlFFd0NacDZfX3pTTERSaFpPZms0dGd0TEZUYU1YSTIxX0dwX2dSbDlYbHREbXhFS2VSc0JTOXFMMVlIN0QyYVBPRzM2WHczRjZv?oc=5",
+        "score": 52.10905361111111
       }
     ]
   },
@@ -1219,7 +1222,7 @@
     "title": "Panjang Kee Clarifies Viral Chicken Product Was Supplied By Third Party",
     "source": "google-news",
     "geo": "ZA",
-    "score": 55.20973587962963,
+    "score": 50.352757314814816,
     "keywords": [
       "panjang",
       "kee",
@@ -1234,69 +1237,148 @@
     "category": "lifestyle",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRW9wRm8yd20taVZkeV8yX1NXZVAtQkVMWGh6WExidnlybEdQVVoxYnBuSENfUzRJZ2pYUno5Vkc3c0gxVnc4RmFTSk8zTGZ2a0R4XzVIZTFWbUtIVFVjNk9BejRFdnJRQ1ZMeWFYdExFeENMR0ZfR19GaVUxMVVYMzFhamFkbXVkM0NrRG5hVUVGUEJ1NjVNSzI1X0J2Ni1ES3FaZlJLZEp6UmJ0VGlJWTFsNGNlRUpwN1E?oc=5",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:45.742Z",
+    "observedAt": "2026-12-03T04:02:16.529Z",
     "signals": [
       {
         "source": "google-news",
         "title": "Panjang Kee Clarifies Viral Chicken Product Was Supplied By Third Party",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRW9wRm8yd20taVZkeV8yX1NXZVAtQkVMWGh6WExidnlybEdQVVoxYnBuSENfUzRJZ2pYUno5Vkc3c0gxVnc4RmFTSk8zTGZ2a0R4XzVIZTFWbUtIVFVjNk9BejRFdnJRQ1ZMeWFYdExFeENMR0ZfR19GaVUxMVVYMzFhamFkbXVkM0NrRG5hVUVGUEJ1NjVNSzI1X0J2Ni1ES3FaZlJLZEp6UmJ0VGlJWTFsNGNlRUpwN1E?oc=5",
-        "score": 55.20973587962963
+        "score": 50.352757314814816
       }
     ]
   },
   {
-    "id": "t_1cefb5d083",
-    "title": "Best Christmas tech gifts 2026: expert-picked gadgets at every price",
+    "id": "t_500a887f9a",
+    "title": "7 makeup trends to watch this summer",
     "source": "google-news",
     "geo": "ZA",
-    "score": 50.51737476851852,
+    "score": 48.93081287037037,
     "keywords": [
-      "best",
-      "christmas",
-      "tech",
-      "gifts",
-      "expert",
-      "picked",
-      "gadgets",
-      "every"
+      "makeup",
+      "trends",
+      "watch",
+      "summer"
     ],
-    "query": "christmas decor and gift set",
-    "category": "home",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10eDVlbzg1WnhCNTl1a3RCOHJWQUVsdURuZ2FjalE4TGlWTzF1MUdkWjdVNE1ZVFFkek1qaWJEd05DRHNzX3VJdFB1QUdvQkxvMS1xVHlUa3pRU0Z1U1RuOENUdzhCa2RjUUhvRTFSOFdNb05qa21SMExLN01sZG8?oc=5",
+    "query": "makeup trends watch summer",
+    "category": "beauty",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLXRWLW42ZG45Sm1uV0ZsUDZ1dTVzOTV0RTZ6MTUwU2FOalZDVkN5eFdKajAyNTdtOVR0ajk4b3VUdHo2R05zeTh0d195Mnp0RElucTNlaWpEd3g5cTVsNE01b0RGYllHeFVjUk8tcTdXNFNMcE9lRTlObnhyS0IzanlrS296ZFY0QjI2QzZMNmRHcExuUE14WVdn?oc=5",
     "eligible": true,
-    "observedAt": "2026-12-01T22:53:46.086Z",
+    "observedAt": "2026-12-03T04:02:17.410Z",
     "signals": [
       {
         "source": "google-news",
-        "title": "Best Christmas tech gifts 2026: expert-picked gadgets at every price",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10eDVlbzg1WnhCNTl1a3RCOHJWQUVsdURuZ2FjalE4TGlWTzF1MUdkWjdVNE1ZVFFkek1qaWJEd05DRHNzX3VJdFB1QUdvQkxvMS1xVHlUa3pRU0Z1U1RuOENUdzhCa2RjUUhvRTFSOFdNb05qa21SMExLN01sZG8?oc=5",
-        "score": 50.51737476851852
+        "title": "7 makeup trends to watch this summer",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLXRWLW42ZG45Sm1uV0ZsUDZ1dTVzOTV0RTZ6MTUwU2FOalZDVkN5eFdKajAyNTdtOVR0ajk4b3VUdHo2R05zeTh0d195Mnp0RElucTNlaWpEd3g5cTVsNE01b0RGYllHeFVjUk8tcTdXNFNMcE9lRTlObnhyS0IzanlrS296ZFY0QjI2QzZMNmRHcExuUE14WVdn?oc=5",
+        "score": 48.93081287037037
       }
-    ],
-    "event": "make it feel like Christmas"
+    ]
   },
   {
-    "id": "t_5c1d404773",
-    "title": "lotto powerball results",
+    "id": "t_e112b0c816",
+    "title": "fc barcelona vs atlético madrid standings",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 86,
+    "keywords": [
+      "barcelona",
+      "atletico",
+      "madrid",
+      "standings"
+    ],
+    "query": "fc barcelona vs atlético madrid standings",
+    "event": "Barcelona v Atletico Madrid | Match Highlights | LaLiga EA Sports Matchday 23",
+    "category": "lifestyle",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "10000+",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:15.927Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "fc barcelona vs atlético madrid standings",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "10000+",
+        "score": 86
+      }
+    ]
+  },
+  {
+    "id": "t_4fd6059518",
+    "title": "brentford f.c. vs arsenal f.c. standings",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 86,
+    "keywords": [
+      "brentford",
+      "arsenal",
+      "standings"
+    ],
+    "query": "brentford f.c. vs arsenal f.c. standings",
+    "event": "Brentford 1-1 Arsenal: Dango Ouattara's late equaliser cuts Gunners' lead at the top of the Premier League table",
+    "category": "lifestyle",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "10000+",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:15.927Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "brentford f.c. vs arsenal f.c. standings",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "10000+",
+        "score": 86
+      }
+    ]
+  },
+  {
+    "id": "t_d0d3becc71",
+    "title": "manchester united f.c. standings",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 82,
+    "keywords": [
+      "manchester",
+      "united",
+      "standings"
+    ],
+    "query": "manchester united f.c. standings",
+    "event": "Newcastle 2-1 Man Utd: Mauricio Pochettino loses third league game as Harvey Barnes strikes twice",
+    "category": "lifestyle",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "1000+",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:15.927Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "manchester united f.c. standings",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "1000+",
+        "score": 82
+      }
+    ]
+  },
+  {
+    "id": "t_37589f50db",
+    "title": "todays weather",
     "source": "google-trends",
     "geo": "ZA",
     "score": 80.79588001734407,
     "keywords": [
-      "lotto",
-      "powerball",
-      "results"
+      "todays",
+      "weather"
     ],
-    "query": "lotto powerball results",
-    "event": "PowerBall & PowerBall Xtra results: Tuesday, December 1, 2026 | South Africa",
+    "query": "todays weather",
+    "event": "THURSDAY WEATHER: A warning for severe thunderstorms in five provinces and a high fire danger in four",
     "category": "lifestyle",
     "url": "https://trends.google.com/trending/rss?geo=ZA",
     "traffic": "500+",
     "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.902Z",
+    "observedAt": "2026-12-03T04:02:15.927Z",
     "signals": [
       {
         "source": "google-trends",
-        "title": "lotto powerball results",
+        "title": "todays weather",
         "url": "https://trends.google.com/trending/rss?geo=ZA",
         "traffic": "500+",
         "score": 80.79588001734407
@@ -1304,276 +1386,29 @@
     ]
   },
   {
-    "id": "t_536e7f9a86",
-    "title": "fc cartagena vs elche",
+    "id": "t_8a1f24aa76",
+    "title": "santos vs botafogo",
     "source": "google-trends",
     "geo": "ZA",
     "score": 80.79588001734407,
     "keywords": [
-      "cartagena",
-      "elche"
+      "santos",
+      "botafogo"
     ],
-    "query": "fc cartagena vs elche",
-    "event": "Kevín Lomónaco es titular en la visita de Elche a Cartagena por Copa del Rey",
+    "query": "santos vs botafogo",
+    "event": "O Rubro-Negro recebeu o troféu nesta quarta-feira (2), no Maracanã, após empatar por 0 a 0 com a Chapecoense, pela última rodada da competição. O atacante Bruno Henrique foi o responsável por erguer a taça e celebrar o décimo título brasileiro da histó",
     "category": "lifestyle",
     "url": "https://trends.google.com/trending/rss?geo=ZA",
     "traffic": "500+",
     "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.902Z",
+    "observedAt": "2026-12-03T04:02:15.927Z",
     "signals": [
       {
         "source": "google-trends",
-        "title": "fc cartagena vs elche",
+        "title": "santos vs botafogo",
         "url": "https://trends.google.com/trending/rss?geo=ZA",
         "traffic": "500+",
         "score": 80.79588001734407
-      }
-    ]
-  },
-  {
-    "id": "t_d00eb4db3e",
-    "title": "Garlic Stripper Tube Peeling Garlic Peeling Silicone Garlic Peeler Peel Easy Useful Easy…",
-    "source": "aliexpress",
-    "geo": "GLOBAL",
-    "score": 79.50623544318105,
-    "keywords": [
-      "garlic",
-      "stripper",
-      "tube",
-      "peeling",
-      "garlic",
-      "peeling",
-      "silicone",
-      "garlic"
-    ],
-    "query": "garlic stripper tube peeling",
-    "category": "lifestyle",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006995386847:12000038985969701&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "2000 sold",
-    "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.707Z",
-    "signals": [
-      {
-        "source": "aliexpress",
-        "title": "Garlic Stripper Tube Peeling Garlic Peeling Silicone Garlic Peeler Peel Easy Useful Easy…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006995386847:12000038985969701&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "2000 sold",
-        "score": 79.50623544318105
-      }
-    ]
-  },
-  {
-    "id": "t_7545d69d71",
-    "title": "athletic bilbao",
-    "source": "google-trends",
-    "geo": "ZA",
-    "score": 79.20411998265593,
-    "keywords": [
-      "athletic",
-      "bilbao"
-    ],
-    "query": "athletic bilbao",
-    "event": "Terzic leaves Yuri Berchiche out of Athletic's 23-man Copa squad for Numancia",
-    "category": "lifestyle",
-    "url": "https://trends.google.com/trending/rss?geo=ZA",
-    "traffic": "200+",
-    "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.902Z",
-    "signals": [
-      {
-        "source": "google-trends",
-        "title": "athletic bilbao",
-        "url": "https://trends.google.com/trending/rss?geo=ZA",
-        "traffic": "200+",
-        "score": 79.20411998265593
-      }
-    ]
-  },
-  {
-    "id": "t_078398c438",
-    "title": "europa vs rayo",
-    "source": "google-trends",
-    "geo": "ZA",
-    "score": 79.20411998265593,
-    "keywords": [
-      "europa",
-      "rayo"
-    ],
-    "query": "europa vs rayo",
-    "event": "CE Europa vs. Rayo Vallecano - Game Highlights",
-    "category": "lifestyle",
-    "url": "https://trends.google.com/trending/rss?geo=ZA",
-    "traffic": "200+",
-    "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.902Z",
-    "signals": [
-      {
-        "source": "google-trends",
-        "title": "europa vs rayo",
-        "url": "https://trends.google.com/trending/rss?geo=ZA",
-        "traffic": "200+",
-        "score": 79.20411998265593
-      }
-    ]
-  },
-  {
-    "id": "t_74ba0f2312",
-    "title": "larne fc",
-    "source": "google-trends",
-    "geo": "ZA",
-    "score": 79.20411998265593,
-    "keywords": [
-      "larne"
-    ],
-    "query": "larne fc",
-    "event": "Pitch inspection called ahead of Premiership clash",
-    "category": "lifestyle",
-    "url": "https://trends.google.com/trending/rss?geo=ZA",
-    "traffic": "200+",
-    "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.902Z",
-    "signals": [
-      {
-        "source": "google-trends",
-        "title": "larne fc",
-        "url": "https://trends.google.com/trending/rss?geo=ZA",
-        "traffic": "200+",
-        "score": 79.20411998265593
-      }
-    ]
-  },
-  {
-    "id": "t_ae7951651f",
-    "title": "mönchengladbach vs darmstadt",
-    "source": "google-trends",
-    "geo": "ZA",
-    "score": 79.20411998265593,
-    "keywords": [
-      "monchengladbach",
-      "darmstadt"
-    ],
-    "query": "mönchengladbach vs darmstadt",
-    "event": "Bolin feiert Comeback bei Gladbach",
-    "category": "lifestyle",
-    "url": "https://trends.google.com/trending/rss?geo=ZA",
-    "traffic": "200+",
-    "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.902Z",
-    "signals": [
-      {
-        "source": "google-trends",
-        "title": "mönchengladbach vs darmstadt",
-        "url": "https://trends.google.com/trending/rss?geo=ZA",
-        "traffic": "200+",
-        "score": 79.20411998265593
-      }
-    ]
-  },
-  {
-    "id": "t_2896cae86c",
-    "title": "reading fc",
-    "source": "google-trends",
-    "geo": "ZA",
-    "score": 78,
-    "keywords": [
-      "reading"
-    ],
-    "query": "reading fc",
-    "event": "Reading vs Doncaster Rovers: League One stats & head-to-head",
-    "category": "lifestyle",
-    "url": "https://trends.google.com/trending/rss?geo=ZA",
-    "traffic": "100+",
-    "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.902Z",
-    "signals": [
-      {
-        "source": "google-trends",
-        "title": "reading fc",
-        "url": "https://trends.google.com/trending/rss?geo=ZA",
-        "traffic": "100+",
-        "score": 78
-      }
-    ]
-  },
-  {
-    "id": "t_dd118b96e2",
-    "title": "michael olise",
-    "source": "google-trends",
-    "geo": "ZA",
-    "score": 78,
-    "keywords": [
-      "michael",
-      "olise"
-    ],
-    "query": "michael olise",
-    "event": "Bayern Munich 6-1 Hertha Berlin: Aleksandar Pavlovic scores hat-trick as hosts progress in DFB-Pokal",
-    "category": "lifestyle",
-    "url": "https://trends.google.com/trending/rss?geo=ZA",
-    "traffic": "100+",
-    "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.902Z",
-    "signals": [
-      {
-        "source": "google-trends",
-        "title": "michael olise",
-        "url": "https://trends.google.com/trending/rss?geo=ZA",
-        "traffic": "100+",
-        "score": 78
-      }
-    ]
-  },
-  {
-    "id": "t_c4e03c0cf0",
-    "title": "dream league soccer 2027",
-    "source": "google-trends",
-    "geo": "ZA",
-    "score": 78,
-    "keywords": [
-      "dream",
-      "league",
-      "soccer"
-    ],
-    "query": "dream league soccer 2027",
-    "event": "First Touch Games Reveals Official DLS 27 Player Ratings for the Top 25 Players",
-    "category": "lifestyle",
-    "url": "https://trends.google.com/trending/rss?geo=ZA",
-    "traffic": "100+",
-    "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.902Z",
-    "signals": [
-      {
-        "source": "google-trends",
-        "title": "dream league soccer 2027",
-        "url": "https://trends.google.com/trending/rss?geo=ZA",
-        "traffic": "100+",
-        "score": 78
-      }
-    ]
-  },
-  {
-    "id": "t_da40b73c15",
-    "title": "najwa petersen",
-    "source": "google-trends",
-    "geo": "ZA",
-    "score": 78,
-    "keywords": [
-      "najwa",
-      "petersen"
-    ],
-    "query": "najwa petersen",
-    "event": "Najwa Petersen granted parole nearly 18 years after orchestrating Taliep’s murder",
-    "category": "lifestyle",
-    "url": "https://trends.google.com/trending/rss?geo=ZA",
-    "traffic": "100+",
-    "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.902Z",
-    "signals": [
-      {
-        "source": "google-trends",
-        "title": "najwa petersen",
-        "url": "https://trends.google.com/trending/rss?geo=ZA",
-        "traffic": "100+",
-        "score": 78
       }
     ]
   },
@@ -1582,7 +1417,7 @@
     "title": "1PC Stainless Steel Vegetable Peeler Potato Peeler Multi-function Carrot Grater Fruit…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 78,
+    "score": 80.5,
     "keywords": [
       "1pc",
       "stainless",
@@ -1595,49 +1430,400 @@
     ],
     "query": "1pc stainless steel vegetable",
     "category": "lifestyle",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170024192:12000039685164928&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "30000 sold",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170024192:12000039685164930&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "10000 sold",
     "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
         "title": "1PC Stainless Steel Vegetable Peeler Potato Peeler Multi-function Carrot Grater Fruit…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170024192:12000039685164928&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170024192:12000039685164930&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "10000 sold",
+        "score": 77.5
+      },
+      {
+        "source": "aliexpress",
+        "title": "1PC Stainless Steel Vegetable Peeler Potato Peeler Multi-function Carrot Grater Fruit…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170024192:12000039685164930&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
         "traffic": "30000 sold",
+        "score": 77.5
+      }
+    ]
+  },
+  {
+    "id": "t_b75e849165",
+    "title": "grant dates for december 2026",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 79.20411998265593,
+    "keywords": [
+      "grant",
+      "dates",
+      "december"
+    ],
+    "query": "grant dates for december 2026",
+    "event": "SASSA December 2026 payment dates: When grants will be paid",
+    "category": "lifestyle",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "200+",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:15.927Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "grant dates for december 2026",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "200+",
+        "score": 79.20411998265593
+      }
+    ]
+  },
+  {
+    "id": "t_c3d80ad3a5",
+    "title": "76ers vs nuggets",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 79.20411998265593,
+    "keywords": [
+      "76ers",
+      "nuggets"
+    ],
+    "query": "76ers vs nuggets",
+    "event": "Licensable picture: NBA: Denver Nuggets at Philadelphia 76ers",
+    "category": "lifestyle",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "200+",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:15.927Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "76ers vs nuggets",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "200+",
+        "score": 79.20411998265593
+      }
+    ]
+  },
+  {
+    "id": "t_5198f52a59",
+    "title": "test",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 79.20411998265593,
+    "keywords": [
+      "test"
+    ],
+    "query": "test",
+    "event": "EXCLUSIVE: China tested new space weapon in orbit in October, sources say",
+    "category": "lifestyle",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "200+",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:15.927Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "test",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "200+",
+        "score": 79.20411998265593
+      }
+    ]
+  },
+  {
+    "id": "t_f43ae27961",
+    "title": "chi mcbride",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 79.20411998265593,
+    "keywords": [
+      "chi",
+      "mcbride"
+    ],
+    "query": "chi mcbride",
+    "event": "'Hawaii Five-0' Actor Chi McBride Dead at 65",
+    "category": "lifestyle",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "200+",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:15.927Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "chi mcbride",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "200+",
+        "score": 79.20411998265593
+      }
+    ]
+  },
+  {
+    "id": "t_6571b38c36",
+    "title": "Vegetable Slicer Grater Cabbage Grater Slicer Cutter Shredders For Various Ingredient…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78.00217038739659,
+    "keywords": [
+      "vegetable",
+      "slicer",
+      "grater",
+      "cabbage",
+      "grater",
+      "slicer",
+      "cutter",
+      "shredders"
+    ],
+    "query": "vegetable slicer grater cabbage",
+    "category": "lifestyle",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005011942742776:12000057095192316&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "1000 sold",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:15.443Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Vegetable Slicer Grater Cabbage Grater Slicer Cutter Shredders For Various Ingredient…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005011942742776:12000057095192316&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "1000 sold",
+        "score": 78.00217038739659
+      }
+    ]
+  },
+  {
+    "id": "t_d48c39df50",
+    "title": "pelicans vs lakers",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 78,
+    "keywords": [
+      "pelicans",
+      "lakers"
+    ],
+    "query": "pelicans vs lakers",
+    "event": "Luka Dončić drops first triple-double of the season to lead Lakers past Pelicans, avoid losing skid",
+    "category": "lifestyle",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "100+",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:15.927Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "pelicans vs lakers",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "100+",
         "score": 78
       }
     ]
   },
   {
-    "id": "t_f2ef9e3f9d",
-    "title": "2-in-1 Multifunctional Garlic Press for Pressing Mash Garlic and Sliced Garlic Vegetable…",
+    "id": "t_fc8e601234",
+    "title": "Type-C Mobile Cigarette Lighter Air Blowing Cigarette Lighter Outdoor Safety Portable…",
     "source": "aliexpress",
     "geo": "GLOBAL",
-    "score": 77.20623544318106,
+    "score": 78,
     "keywords": [
-      "multifunctional",
-      "garlic",
-      "press",
-      "pressing",
-      "mash",
-      "garlic",
-      "sliced",
-      "garlic"
+      "type",
+      "mobile",
+      "cigarette",
+      "lighter",
+      "air",
+      "blowing",
+      "cigarette",
+      "lighter"
     ],
-    "query": "multifunctional garlic press pressing",
+    "query": "type mobile cigarette lighter",
     "category": "lifestyle",
-    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007987798521:12000043169412780&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-    "traffic": "2000 sold",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009391964566:12000048959922493&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "10000 sold",
     "eligible": false,
-    "observedAt": "2026-12-01T22:53:44.707Z",
+    "observedAt": "2026-12-03T04:02:15.443Z",
     "signals": [
       {
         "source": "aliexpress",
-        "title": "2-in-1 Multifunctional Garlic Press for Pressing Mash Garlic and Sliced Garlic Vegetable…",
-        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007987798521:12000043169412780&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
-        "traffic": "2000 sold",
-        "score": 77.20623544318106
+        "title": "Type-C Mobile Cigarette Lighter Air Blowing Cigarette Lighter Outdoor Safety Portable…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009391964566:12000048959922493&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "10000 sold",
+        "score": 78
+      }
+    ]
+  },
+  {
+    "id": "t_c0da7c92cd",
+    "title": "SharkNinja and Stanley leaders share best practices for going viral and winning fans",
+    "source": "google-news",
+    "geo": "ZA",
+    "score": 57.99372953703704,
+    "keywords": [
+      "sharkninja",
+      "stanley",
+      "leaders",
+      "share",
+      "best",
+      "practices",
+      "going",
+      "viral"
+    ],
+    "query": "sharkninja stanley leaders share",
+    "category": "lifestyle",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzFvYkx0ZTRlZkRWZnZYbTI3al9GUUxHdjhrSzN0QnJiMmVodU5JRGJkSU85elNnR0REa055SlJCTVQ2ZVRVXzY2VllkUU5HT1NQd0luV09taGhUdl9WVm9DN0c1LWJPV2ItYzBFY3BlYmg5QWpZVGhEckgyYmF0ZG1HaGk4NF90NlBiOHZZOA?oc=5",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:16.529Z",
+    "signals": [
+      {
+        "source": "google-news",
+        "title": "SharkNinja and Stanley leaders share best practices for going viral and winning fans",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzFvYkx0ZTRlZkRWZnZYbTI3al9GUUxHdjhrSzN0QnJiMmVodU5JRGJkSU85elNnR0REa055SlJCTVQ2ZVRVXzY2VllkUU5HT1NQd0luV09taGhUdl9WVm9DN0c1LWJPV2ItYzBFY3BlYmg5QWpZVGhEckgyYmF0ZG1HaGk4NF90NlBiOHZZOA?oc=5",
+        "score": 57.99372953703704
+      }
+    ]
+  },
+  {
+    "id": "t_50a2de323b",
+    "title": "Federal THC crackdown targets Florida smoke shops; what to know before Dec. 11 ban",
+    "source": "google-news",
+    "geo": "ZA",
+    "score": 55.732525833333334,
+    "keywords": [
+      "federal",
+      "thc",
+      "crackdown",
+      "targets",
+      "florida",
+      "smoke",
+      "shops",
+      "know"
+    ],
+    "query": "federal thc crackdown targets",
+    "category": "lifestyle",
+    "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQSEVoNE9hQ01BNC1iWEtnQ0VyUWlVVTNwQklwc3haR3pMczB3dmc1ZjVBRWx6bmJfUzc5TEdzd2lRY3FrZndEa3hwS0g2VTdncndtY1g5UFpOQVRZTk9aNGthNUxrZWthYVYwTVBPcHlTaVF1TVp1ck1IT3pPUTZoZWlpSnlOREhqT2RJUzhaUjEzZGlNZXZpLTBCekE4T215Rkg0QlhreWpBZDM2eW1IUDVmdHBBaTViSldhYmRtdEJXUm9YNU1NVE4wTGZXcVdNWjBGX0tWaXIzUjRhM3RUR01jNERwSl8yS094ZTgyamFqUlFIWHB6N1J4Mkp0eWlnRzFLa0YzZXpwZFhCazl6eTlCU3Z5clI4X3h1RUdDSEVUTmYzNVJ0YzFNUC00cFRhSXR6NzZFQXVaQngxSTRmSGtVX29LT20wT1BLb0IzT2xhZXhsSEhCR0VjWHd1TDhxbzJVVGVMMnpOVVV5VHkwMGh3eE0zUnAxYk16ZWpMSjBaQ0VCRHo0?oc=5",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:17.412Z",
+    "signals": [
+      {
+        "source": "google-news",
+        "title": "Federal THC crackdown targets Florida smoke shops; what to know before Dec. 11 ban",
+        "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQSEVoNE9hQ01BNC1iWEtnQ0VyUWlVVTNwQklwc3haR3pMczB3dmc1ZjVBRWx6bmJfUzc5TEdzd2lRY3FrZndEa3hwS0g2VTdncndtY1g5UFpOQVRZTk9aNGthNUxrZWthYVYwTVBPcHlTaVF1TVp1ck1IT3pPUTZoZWlpSnlOREhqT2RJUzhaUjEzZGlNZXZpLTBCekE4T215Rkg0QlhreWpBZDM2eW1IUDVmdHBBaTViSldhYmRtdEJXUm9YNU1NVE4wTGZXcVdNWjBGX0tWaXIzUjRhM3RUR01jNERwSl8yS094ZTgyamFqUlFIWHB6N1J4Mkp0eWlnRzFLa0YzZXpwZFhCazl6eTlCU3Z5clI4X3h1RUdDSEVUTmYzNVJ0YzFNUC00cFRhSXR6NzZFQXVaQngxSTRmSGtVX29LT20wT1BLb0IzT2xhZXhsSEhCR0VjWHd1TDhxbzJVVGVMMnpOVVV5VHkwMGh3eE0zUnAxYk16ZWpMSjBaQ0VCRHo0?oc=5",
+        "score": 55.732525833333334
+      }
+    ]
+  },
+  {
+    "id": "t_9a76b2dfd2",
+    "title": "The worrying trend behind South Africa’s changing work hours",
+    "source": "google-news",
+    "geo": "ZA",
+    "score": 54.91368324074074,
+    "keywords": [
+      "worrying",
+      "trend",
+      "behind",
+      "south",
+      "africa",
+      "changing",
+      "work",
+      "hours"
+    ],
+    "query": "worrying trend behind south",
+    "category": "lifestyle",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVVRnVUtza0t5Vi15VzZXVXh3eURULWpBQVlpVTlldllGc2Z4Z1E1dE00YS1MT19xRTRYS1BNRzdMTzNnSkRhQk5Ud0w1Nm02c01zd093UTQ4ZmFrdVozZkJiT0xVVTF0YkxTdUx2VHNLWloxTGwxM2dYaDVWdWR1TEo5bmRuVmJRTDRYcGwxWmtoZFhCMDZrS2pPNkdHNUs2ZEE?oc=5",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:17.412Z",
+    "signals": [
+      {
+        "source": "google-news",
+        "title": "The worrying trend behind South Africa’s changing work hours",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVVRnVUtza0t5Vi15VzZXVXh3eURULWpBQVlpVTlldllGc2Z4Z1E1dE00YS1MT19xRTRYS1BNRzdMTzNnSkRhQk5Ud0w1Nm02c01zd093UTQ4ZmFrdVozZkJiT0xVVTF0YkxTdUx2VHNLWloxTGwxM2dYaDVWdWR1TEo5bmRuVmJRTDRYcGwxWmtoZFhCMDZrS2pPNkdHNUs2ZEE?oc=5",
+        "score": 54.91368324074074
+      }
+    ]
+  },
+  {
+    "id": "t_08e2d79aea",
+    "title": "From Eldorado Park barbershop to Game: Legends Barber’s big retail move",
+    "source": "google-news",
+    "geo": "ZA",
+    "score": 53.72678509259259,
+    "keywords": [
+      "eldorado",
+      "park",
+      "barbershop",
+      "game",
+      "legends",
+      "barber",
+      "big",
+      "retail"
+    ],
+    "query": "eldorado park barbershop game",
+    "category": "lifestyle",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1VmaEdscUlSa0Jya200bjRpc3BrQXdhVzZtWFJDMWNRLVZ3c042RWFlbGk3VXQxNFZLREZjWndrMTRmNW5DakNjWnhNeThQa01ZdzVxMnhqSkVzZFpDYVYyUUlJM2ZNNW5wMnU2WkVoTGo4NkwzaXVuU1NNNHlBb2x5NDZ4RXg0azExWXVGOHJNS01yVC1XMk1ybjlpNmZVM2RoTmxsc01Yd1dsYmplckM4ZUQ?oc=5",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:17.411Z",
+    "signals": [
+      {
+        "source": "google-news",
+        "title": "From Eldorado Park barbershop to Game: Legends Barber’s big retail move",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1VmaEdscUlSa0Jya200bjRpc3BrQXdhVzZtWFJDMWNRLVZ3c042RWFlbGk3VXQxNFZLREZjWndrMTRmNW5DakNjWnhNeThQa01ZdzVxMnhqSkVzZFpDYVYyUUlJM2ZNNW5wMnU2WkVoTGo4NkwzaXVuU1NNNHlBb2x5NDZ4RXg0azExWXVGOHJNS01yVC1XMk1ybjlpNmZVM2RoTmxsc01Yd1dsYmplckM4ZUQ?oc=5",
+        "score": 53.72678509259259
+      }
+    ]
+  },
+  {
+    "id": "t_2c3ec8fcba",
+    "title": "Titanium Metal Market Size, Share, Trends Report 2027-2035",
+    "source": "google-news",
+    "geo": "ZA",
+    "score": 53.63183138888889,
+    "keywords": [
+      "titanium",
+      "metal",
+      "market",
+      "size",
+      "share",
+      "trends",
+      "report"
+    ],
+    "query": "titanium metal market size",
+    "category": "lifestyle",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRGVXMFIwSTdKZ1ZXdHpmdmVkZWZxWk9WYlpaVnNranhVNldhVW81ZVZyd1U4TGpCRVFVLXc3Xzhub0U5T01xc2lGaGlZOHZwa2Z5LWp2eVhXbUNvVl9vRy02RC1VM3p0dVV5YUNQbG1vMnBmd2c4MUN6UEFSMDZIWGV6cFg3Qms?oc=5",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:17.412Z",
+    "signals": [
+      {
+        "source": "google-news",
+        "title": "Titanium Metal Market Size, Share, Trends Report 2027-2035",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRGVXMFIwSTdKZ1ZXdHpmdmVkZWZxWk9WYlpaVnNranhVNldhVW81ZVZyd1U4TGpCRVFVLXc3Xzhub0U5T01xc2lGaGlZOHZwa2Z5LWp2eVhXbUNvVl9vRy02RC1VM3p0dVV5YUNQbG1vMnBmd2c4MUN6UEFSMDZIWGV6cFg3Qms?oc=5",
+        "score": 53.63183138888889
+      }
+    ]
+  },
+  {
+    "id": "t_43087295d6",
+    "title": "Clover S.A. unveils multiple new products across portfolio",
+    "source": "google-news",
+    "geo": "ZA",
+    "score": 53.5217387962963,
+    "keywords": [
+      "clover",
+      "unveils",
+      "multiple",
+      "products",
+      "across",
+      "portfolio"
+    ],
+    "query": "clover unveils multiple products",
+    "category": "lifestyle",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGxBdEVVQTJ6MGFuTjJ0NUlfcjBfblhya0FEUFFEY1hXZFYxS1ZieURta09wQi1UdVozcTZ2OFBvWHN4eFZiSWVTbHVVSTROYU1zR1VRcEVfNlhnRUZyeHRENk1zY2xYRWdJekdKX3NFWUxCNkF1bzVBVjVVVmgzOEdael9vN25nNzZ3UHRES1NTbHlZR1p4SlM0OEFoT1E?oc=5",
+    "eligible": false,
+    "observedAt": "2026-12-03T04:02:17.411Z",
+    "signals": [
+      {
+        "source": "google-news",
+        "title": "Clover S.A. unveils multiple new products across portfolio",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGxBdEVVQTJ6MGFuTjJ0NUlfcjBfblhya0FEUFFEY1hXZFYxS1ZieURta09wQi1UdVozcTZ2OFBvWHN4eFZiSWVTbHVVSTROYU1zR1VRcEVfNlhnRUZyeHRENk1zY2xYRWdJekdKX3NFWUxCNkF1bzVBVjVVVmgzOEdael9vN25nNzZ3UHRES1NTbHlZR1p4SlM0OEFoT1E?oc=5",
+        "score": 53.5217387962963
       }
     ]
   }
