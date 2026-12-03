@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AccountButton } from "./AccountButton";
 import { CartButton } from "./CartButton";
 import { Logo } from "./Logo";
 
@@ -45,6 +46,7 @@ export function Header() {
           <Link href="/shop/" className="btn-primary hidden h-11 px-5 py-0 sm:inline-flex">
             Shop the drop
           </Link>
+          <AccountButton />
           <CartButton />
         </div>
       </div>
@@ -62,6 +64,12 @@ export function Header() {
             {item.label}
           </Link>
         ))}
+        <Link
+          href="/account/"
+          className="whitespace-nowrap text-xs font-semibold uppercase tracking-[0.12em] text-slate transition hover:text-ink"
+        >
+          Account
+        </Link>
       </nav>
     </header>
   );

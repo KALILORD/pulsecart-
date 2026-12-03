@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import { AuthProvider } from "@/components/AuthProvider";
 import { CartProvider } from "@/components/CartProvider";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -89,11 +90,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
-        <CartProvider>
-          <Header />
-          <main id="main">{children}</main>
-          <Footer brand={site.brand} legal={site.legal} />
-        </CartProvider>
+        <AuthProvider>
+          <CartProvider>
+            <Header />
+            <main id="main">{children}</main>
+            <Footer brand={site.brand} legal={site.legal} />
+          </CartProvider>
+        </AuthProvider>
       </body>
     </html>
   );

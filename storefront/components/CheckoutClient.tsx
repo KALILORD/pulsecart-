@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useState, type FormEvent } from "react";
+import { useAuth } from "@/components/AuthProvider";
 import { useCart } from "@/components/CartProvider";
 import {
   ArrowRightIcon,
@@ -76,6 +77,7 @@ function validate(form: FormState): Errors {
 }
 
 export function CheckoutClient({ brand, legal }: CheckoutClientProps) {
+  const { user, profile } = useAuth();
   const { items, hydrated, subtotal, count } = useCart();
   const [form, setForm] = useState<FormState>(INITIAL_STATE);
   const [errors, setErrors] = useState<Errors>({});
@@ -83,6 +85,17 @@ export function CheckoutClient({ brand, legal }: CheckoutClientProps) {
     "idle" | "processing" | "success" | "error"
   >("idle");
   const [paymentError, setPaymentError] = useState<string | null>(null);
+
+  // Signed-in shoppers get their saved details filled in automatically.
+  useEffect(() => {
+    if (!user) return;
+    setForm((current) => ({
+      ...current,
+      name: current.name || profile?.full_name || "",
+      email: current.email || user.email || "",
+      phone: current.phone || profile?.phone || "",
+    }));
+  }, [user, profile]);
 
   const shipping = shippingFor(subtotal);
   const total = subtotal + shipping;
@@ -126,8 +139,9 @@ export function CheckoutClient({ brand, legal }: CheckoutClientProps) {
         notes: form.notes.trim() || undefined,
       },
       payment: form.payment,
+      userId: user?.id,
     };
-  }, [form, items, orderLines, shipping, subtotal, total]);
+  }, [form, items, orderLines, shipping, subtotal, total, user?.id]);
 
   function update<K extends keyof FormState>(key: K, value: FormState[K]) {
     setForm((current) => ({ ...current, [key]: value }));

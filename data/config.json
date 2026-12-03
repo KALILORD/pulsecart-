@@ -15,7 +15,7 @@
     "trendGeo": "ZA",
     "dailyProductLimit": 4,
     "minTrendScore": 55,
-    "autoPublish": false,
+    "autoPublish": true,
     "requireSupplierConfidence": "medium",
     "markup": {
       "under200": 2.6,
