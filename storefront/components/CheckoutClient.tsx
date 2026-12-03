@@ -163,9 +163,13 @@ export function CheckoutClient({ brand, legal }: CheckoutClientProps) {
 
       if (result.paymentUrl) {
         window.location.href = result.paymentUrl;
-      } else {
-        setPaymentStatus("success");
+        return;
       }
+
+      // Never show "paid" without a confirmed redirect to a payment gateway.
+      throw new Error(
+        "The payment provider did not return a secure payment page. No payment was taken. Please email us to order.",
+      );
     } catch (error) {
       setPaymentStatus("error");
       setPaymentError(

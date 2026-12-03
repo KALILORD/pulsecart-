@@ -105,15 +105,13 @@ export async function onRequestPost(context: PagesContext) {
       );
     }
 
-    // --- No gateway configured (dev only) ---
+    // --- No gateway configured: never claim payment succeeded ---
     return json(
       {
-        success: true,
-        orderId: `pc_${Date.now()}`,
-        message:
-          "Order received. No gateway configured — add OZOW_* variables to enable payments.",
+        error:
+          "Payments are not configured yet. Please contact us directly to order.",
       },
-      200,
+      503,
     );
   } catch (error) {
     return json(
