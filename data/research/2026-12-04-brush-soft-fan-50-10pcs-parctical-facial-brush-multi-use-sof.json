@@ -1,0 +1,109 @@
+{
+  "generatedAt": "2026-12-04T05:23:41.086Z",
+  "trend": {
+    "id": "t_538702fcae",
+    "title": "Makeup Brush Set Soft Fluffy Professiona Cosmetic Foundation Powder Eyeshadow Kabuki…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 84,
+    "keywords": [
+      "makeup",
+      "brush",
+      "set",
+      "soft",
+      "fluffy",
+      "professiona",
+      "cosmetic",
+      "foundation"
+    ],
+    "query": "makeup brush set soft",
+    "category": "beauty",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012986748239:12000059958732665&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "70000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-04T05:23:29.331Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Makeup Brush Set Soft Fluffy Professiona Cosmetic Foundation Powder Eyeshadow Kabuki…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012986748239:12000059958732665&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "70000 sold",
+        "score": 84
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Brush Soft Fan 50/10pcs Parctical Facial Brush Multi Use Soft Fan Makyup Brushes Portable DIY Mask Brush Acid Applicator for Girls Beauty Tools",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010479569211:12000052542508185&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sdec554bab6444249afd50401d61109ddF.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-04T05:23:55.430Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Brush Soft Fan 50/10pcs Parctical Facial Brush Multi Use Soft Fan Makyup Brushes Portable DIY Mask Brush Acid Applicator for Girls Beauty Tools",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010479569211:12000052542508185&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sdec554bab6444249afd50401d61109ddF.jpg"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-04T05:23:55.430Z"
+  },
+  "decision": "Published automatically (high confidence, landed R71).",
+  "localLeads": []
+}
