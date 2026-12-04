@@ -82,8 +82,8 @@ export default function TermsPage() {
 
           <h2>5. Payment</h2>
           <p>
-            We accept payment by card or instant EFT through our secure payment gateway (Ozow,
-            PayFast or Paystack, depending on availability). We do not collect or store full card
+            We accept payment by card or instant EFT through our secure payment gateway (Yoco,
+            Ozow, PayFast or Paystack, depending on availability). We do not collect or store full card
             numbers. Payment providers may apply their own terms and security checks. Use the order
             reference shown at checkout so we can match your payment.
           </p>
