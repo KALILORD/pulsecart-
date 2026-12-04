@@ -119,15 +119,7 @@ export async function onRequestPost(context: PagesContext) {
 
     const env = context.env as unknown as Env;
 
-    // --- 1. Yoco (fastest to approve; sole traders can use a personal bank account) ---
-    if (env.YOCO_SECRET_KEY) {
-      const response = await createYocoPayment(context, payload, env.YOCO_SECRET_KEY);
-      const data = (await response.clone().json().catch(() => ({}))) as { orderId?: string };
-      if (data.orderId) void saveOrder(env, payload, data.orderId, "yoco");
-      return response;
-    }
-
-    // --- 2. Ozow (instant EFT) ---
+    // --- 1. Ozow (instant EFT, no setup fee) ---
     if (env.OZOW_SITE_CODE && env.OZOW_API_KEY && env.OZOW_PRIVATE_KEY) {
       const response = await createOzowPayment(context, payload, {
         siteCode: env.OZOW_SITE_CODE,
@@ -142,7 +134,7 @@ export async function onRequestPost(context: PagesContext) {
       return response;
     }
 
-    // --- 3. PayFast (fallback) ---
+    // --- 2. PayFast (fallback) ---
     if (env.PAYFAST_MERCHANT_ID && env.PAYFAST_MERCHANT_KEY) {
       const response = await createPayFastPayment(context, payload, {
         merchantId: env.PAYFAST_MERCHANT_ID,
@@ -157,7 +149,7 @@ export async function onRequestPost(context: PagesContext) {
       return response;
     }
 
-    // --- 4. Paystack (fallback) ---
+    // --- 3. Paystack (fallback) ---
     if (env.PAYSTACK_SECRET_KEY) {
       const response = await createPaystackPayment(
         context,
@@ -168,6 +160,14 @@ export async function onRequestPost(context: PagesContext) {
         orderId?: string;
       };
       if (data.orderId) void saveOrder(env, payload, data.orderId, "paystack");
+      return response;
+    }
+
+    // --- 4. Yoco (optional; has a once-off signup fee, so never the free default) ---
+    if (env.YOCO_SECRET_KEY) {
+      const response = await createYocoPayment(context, payload, env.YOCO_SECRET_KEY);
+      const data = (await response.clone().json().catch(() => ({}))) as { orderId?: string };
+      if (data.orderId) void saveOrder(env, payload, data.orderId, "yoco");
       return response;
     }
 
