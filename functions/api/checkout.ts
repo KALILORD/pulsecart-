@@ -119,22 +119,7 @@ export async function onRequestPost(context: PagesContext) {
 
     const env = context.env as unknown as Env;
 
-    // --- 1. PayFast (free to join, registration open, sole trader accepted) ---
-    if (env.PAYFAST_MERCHANT_ID && env.PAYFAST_MERCHANT_KEY) {
-      const response = await createPayFastPayment(context, payload, {
-        merchantId: env.PAYFAST_MERCHANT_ID,
-        merchantKey: env.PAYFAST_MERCHANT_KEY,
-        passphrase: env.PAYFAST_PASSPHRASE,
-        sandbox: env.PAYFAST_SANDBOX === "true",
-      });
-      const data = (await response.clone().json().catch(() => ({}))) as {
-        orderId?: string;
-      };
-      if (data.orderId) void saveOrder(env, payload, data.orderId, "payfast");
-      return response;
-    }
-
-    // --- 2. Ozow (instant EFT; onboarding currently closed) ---
+    // --- 1. Ozow (instant EFT, no setup fee) ---
     if (env.OZOW_SITE_CODE && env.OZOW_API_KEY && env.OZOW_PRIVATE_KEY) {
       const response = await createOzowPayment(context, payload, {
         siteCode: env.OZOW_SITE_CODE,
@@ -149,7 +134,22 @@ export async function onRequestPost(context: PagesContext) {
       return response;
     }
 
-    // --- 3. Paystack (pending review) ---
+    // --- 2. PayFast (fallback) ---
+    if (env.PAYFAST_MERCHANT_ID && env.PAYFAST_MERCHANT_KEY) {
+      const response = await createPayFastPayment(context, payload, {
+        merchantId: env.PAYFAST_MERCHANT_ID,
+        merchantKey: env.PAYFAST_MERCHANT_KEY,
+        passphrase: env.PAYFAST_PASSPHRASE,
+        sandbox: env.PAYFAST_SANDBOX === "true",
+      });
+      const data = (await response.clone().json().catch(() => ({}))) as {
+        orderId?: string;
+      };
+      if (data.orderId) void saveOrder(env, payload, data.orderId, "payfast");
+      return response;
+    }
+
+    // --- 3. Paystack (fallback) ---
     if (env.PAYSTACK_SECRET_KEY) {
       const response = await createPaystackPayment(
         context,
