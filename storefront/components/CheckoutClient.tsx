@@ -467,7 +467,7 @@ export function CheckoutClient({ brand, legal }: CheckoutClientProps) {
               active={form.payment === "eft"}
               onSelect={() => update("payment", "eft")}
               title="Instant EFT"
-              body="Pay by bank transfer at checkout through Ozow."
+              body="Pay by bank transfer at checkout through the available gateway."
             />
           </div>
 

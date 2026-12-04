@@ -223,7 +223,7 @@ ones; Pinterest, Instagram, TikTok and X are intentionally manual and disabled i
   redirects to the configured payment gateway. No card details are collected on the site.
 - **Trust pages** — about, contact, shipping & returns, privacy (POPIA + PAIA), terms, 404.
 
-Checkout uses a server-side gateway handoff (Ozow, PayFast, Paystack, then optional Yoco). Keys
+Checkout uses a server-side gateway handoff (iKhokha, Ozow, PayFast, Paystack, then optional Yoco). Keys
 stay in Cloudflare environment variables; WhatsApp and email are support channels only, never an
 order handoff. Until gateway keys are configured the checkout returns a clear error and takes no
 payment.
@@ -278,7 +278,7 @@ you want the content stage to manage it.
 | Trend data | Google Trends, Google News RSS, Reddit API, AliExpress pages | Free |
 | Social posting | Telegram Bot API, Bluesky, Mastodon | Free |
 | AI copy | Gemini / Groq / OpenRouter free tiers | Optional |
-| Payments | Ozow / PayFast / Paystack gateway (server-side); Yoco optional (once-off signup fee) | Transaction fees only |
+| Payments | iKhokha / Ozow / Paystack gateway (server-side); PayFast blocked by supplier docs; Yoco optional (once-off fee) | Transaction fees only |
 
 Costs only appear if you choose to add a custom domain, paid ads or a payment gateway's transaction
 fees. The storefront and pipeline themselves can run at R0.

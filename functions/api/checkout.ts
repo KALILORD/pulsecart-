@@ -28,19 +28,22 @@ interface OrderPayload {
 }
 
 interface Env {
-  // Ozow (primary — instant EFT, no card needed)
+  // Ozow (free; online onboarding currently closed)
   OZOW_SITE_CODE?: string;
   OZOW_API_KEY?: string;
   OZOW_PRIVATE_KEY?: string;
   OZOW_IS_TEST?: string;
-  // PayFast (fallback)
+  // PayFast (blocked: requires supplier invoices / proof of inventory)
   PAYFAST_MERCHANT_ID?: string;
   PAYFAST_MERCHANT_KEY?: string;
   PAYFAST_PASSPHRASE?: string;
   PAYFAST_SANDBOX?: string;
   // Paystack (fallback)
   PAYSTACK_SECRET_KEY?: string;
-  // Yoco (fastest onboarding for sole traders — card checkout)
+  // iKhokha iK Pay Gateway (free to install, no monthly fee, sole proprietor OK)
+  IK_APP_ID?: string;
+  IK_APP_KEY?: string;
+  // Yoco (optional; once-off signup fee for online-only merchants)
   YOCO_SECRET_KEY?: string;
   // Supabase (server-side only; service key NEVER goes to the browser)
   SUPABASE_URL?: string;
@@ -119,7 +122,20 @@ export async function onRequestPost(context: PagesContext) {
 
     const env = context.env as unknown as Env;
 
-    // --- 1. Ozow (instant EFT, no setup fee) ---
+    // --- 1. iKhokha iK Pay (free to join, no stock-proof requirement) ---
+    if (env.IK_APP_ID && env.IK_APP_KEY) {
+      const response = await createIkhokhaPayment(
+        context,
+        payload,
+        env.IK_APP_ID,
+        env.IK_APP_KEY,
+      );
+      const data = (await response.clone().json().catch(() => ({}))) as { orderId?: string };
+      if (data.orderId) void saveOrder(env, payload, data.orderId, "ikhokha");
+      return response;
+    }
+
+    // --- 2. Ozow (free, but onboarding currently closed) ---
     if (env.OZOW_SITE_CODE && env.OZOW_API_KEY && env.OZOW_PRIVATE_KEY) {
       const response = await createOzowPayment(context, payload, {
         siteCode: env.OZOW_SITE_CODE,
@@ -134,7 +150,7 @@ export async function onRequestPost(context: PagesContext) {
       return response;
     }
 
-    // --- 2. PayFast (fallback) ---
+    // --- 3. PayFast (blocked: supplier invoices / inventory proof required) ---
     if (env.PAYFAST_MERCHANT_ID && env.PAYFAST_MERCHANT_KEY) {
       const response = await createPayFastPayment(context, payload, {
         merchantId: env.PAYFAST_MERCHANT_ID,
@@ -149,7 +165,7 @@ export async function onRequestPost(context: PagesContext) {
       return response;
     }
 
-    // --- 3. Paystack (fallback) ---
+    // --- 4. Paystack (pending review) ---
     if (env.PAYSTACK_SECRET_KEY) {
       const response = await createPaystackPayment(
         context,
@@ -163,7 +179,7 @@ export async function onRequestPost(context: PagesContext) {
       return response;
     }
 
-    // --- 4. Yoco (optional; has a once-off signup fee, so never the free default) ---
+    // --- 5. Yoco (optional; has a once-off signup fee, so never the free default) ---
     if (env.YOCO_SECRET_KEY) {
       const response = await createYocoPayment(context, payload, env.YOCO_SECRET_KEY);
       const data = (await response.clone().json().catch(() => ({}))) as { orderId?: string };
@@ -188,7 +204,107 @@ export async function onRequestPost(context: PagesContext) {
 }
 
 /* -------------------------------------------------------------------------- */
-/*  Yoco (fastest onboarding — card checkout)                                  */
+/*  iKhokha iK Pay Gateway (free to join, no stock-proof requirement)          */
+/* -------------------------------------------------------------------------- */
+
+/**
+ * iK Pay signs `path + JSON body` with HMAC-SHA256, escaping backslashes,
+ * quotes, apostrophes and nulls before hashing. The signature is lowercase hex.
+ */
+function escapeIkhokhaPayload(value: string): string {
+  let result = "";
+  for (const char of value) {
+    if (char === "\\" || char === '"' || char === "'") result += `\\${char}`;
+    else if (char === "\u0000") result += "\\0";
+    else result += char;
+  }
+  return result;
+}
+
+async function ikhokhaSignature(body: string, secret: string): Promise<string> {
+  const path = "/public-api/v1/api/payment";
+  const key = await crypto.subtle.importKey(
+    "raw",
+    new TextEncoder().encode(secret),
+    { name: "HMAC", hash: "SHA-256" },
+    false,
+    ["sign"],
+  );
+  const signature = await crypto.subtle.sign(
+    "HMAC",
+    key,
+    new TextEncoder().encode(escapeIkhokhaPayload(path + body)),
+  );
+  return Array.from(new Uint8Array(signature))
+    .map((byte) => byte.toString(16).padStart(2, "0"))
+    .join("");
+}
+
+async function createIkhokhaPayment(
+  context: PagesContext,
+  payload: OrderPayload,
+  appId: string,
+  appKey: string,
+) {
+  const origin = new URL(context.request.url).origin;
+  const reference = `pc_${Date.now()}`;
+  const endpoint = "https://api.ikhokha.com/public-api/v1/api/payment";
+
+  const body = JSON.stringify({
+    entityID: appId,
+    externalEntityID: reference,
+    amount: Math.round(payload.total * 100),
+    currency: "ZAR",
+    requesterUrl: origin,
+    description: `PulseCart order ${reference}`,
+    paymentReference: reference,
+    mode: "live",
+    externalTransactionID: reference,
+    urls: {
+      callbackUrl: `${origin}/api/ikhokha/notify`,
+      successPageUrl: `${origin}/checkout/success`,
+      failurePageUrl: `${origin}/checkout/error`,
+      cancelUrl: `${origin}/checkout/cancel`,
+    },
+  });
+
+  const response = await fetch(endpoint, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "IK-APPID": appId,
+      "IK-SIGN": await ikhokhaSignature(body, appKey),
+    },
+    body,
+  });
+
+  const data = (await response.json().catch(() => ({}))) as {
+    responseCode?: string;
+    message?: string;
+    paylinkUrl?: string;
+    paylinkID?: string;
+  };
+
+  if (!response.ok || !data.paylinkUrl) {
+    return json(
+      { error: data.message || "iKhokha payment link creation failed." },
+      400,
+    );
+  }
+
+  return json(
+    {
+      success: true,
+      paymentUrl: data.paylinkUrl,
+      orderId: data.paylinkID ?? reference,
+      gateway: "ikhokha",
+    },
+    200,
+  );
+}
+
+/* -------------------------------------------------------------------------- */
+/*  Yoco (optional; has a once-off signup fee)                                 */
 /* -------------------------------------------------------------------------- */
 
 async function createYocoPayment(
