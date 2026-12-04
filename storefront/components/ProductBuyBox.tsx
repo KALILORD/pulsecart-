@@ -41,8 +41,8 @@ export function ProductBuyBox({ product }: ProductBuyBoxProps) {
       </div>
 
       <p className="mt-3 text-center text-[11px] leading-relaxed text-slate sm:text-left">
-        Add to cart, then checkout to place your order. We will confirm stock and send payment
-        instructions.
+        Add to cart, then check out. Payment is completed on our secure gateway — WhatsApp is
+        support only.
       </p>
     </div>
   );

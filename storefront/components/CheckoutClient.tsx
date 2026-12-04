@@ -182,7 +182,7 @@ export function CheckoutClient({ brand, legal }: CheckoutClientProps) {
 
       // Never show "paid" without a confirmed redirect to a payment gateway.
       throw new Error(
-        "The payment provider did not return a secure payment page. No payment was taken. Please email us to order.",
+        "The payment provider did not return a secure payment page. No payment was taken. Please try again or contact support.",
       );
     } catch (error) {
       setPaymentStatus("error");
@@ -225,8 +225,8 @@ export function CheckoutClient({ brand, legal }: CheckoutClientProps) {
           </span>
           <h2 className="mt-6 font-display text-3xl font-bold">Order placed.</h2>
           <p className="mt-3 max-w-lg text-sm leading-relaxed text-slate">
-            Your order has been submitted. We will confirm stock and send payment instructions
-            to {form.email}. Check your inbox (and spam folder) for the secure payment link.
+            Your order has been submitted to our secure payment gateway. You will be redirected
+            to complete payment; a confirmation goes to {form.email}.
           </p>
 
           <div className="mt-6 rounded-2xl border border-ink/10 bg-paper p-5">
@@ -256,8 +256,8 @@ export function CheckoutClient({ brand, legal }: CheckoutClientProps) {
           </div>
 
           <p className="mt-4 text-[11px] leading-relaxed text-slate">
-            No payment has been taken yet. We will confirm stock before sending your payment
-            link.
+            Payment is handled by our gateway, never in a WhatsApp or email thread. WhatsApp is
+            for support only.
           </p>
         </div>
 
@@ -452,22 +452,22 @@ export function CheckoutClient({ brand, legal }: CheckoutClientProps) {
         <section className="rounded-2xl border border-ink/10 bg-white p-6 sm:p-7">
           <h2 className="font-display text-xl font-bold">3. Payment</h2>
           <p className="mt-1 text-sm text-slate">
-            No card details are collected here. We confirm stock first, then send a secure payment
-            link.
+            No card details are collected on this site. You will be redirected to our payment
+            gateway to pay securely by card or instant EFT.
           </p>
 
           <div className="mt-5 grid gap-3 sm:grid-cols-2">
             <PaymentOption
               active={form.payment === "card"}
               onSelect={() => update("payment", "card")}
-              title="Card payment link"
-              body="Visa, Mastercard and instant EFT via a secure link."
+              title="Card"
+              body="Visa and Mastercard through the secure gateway."
             />
             <PaymentOption
               active={form.payment === "eft"}
               onSelect={() => update("payment", "eft")}
-              title="EFT / bank transfer"
-              body="We send banking details with your order reference."
+              title="Instant EFT"
+              body="Pay by bank transfer at checkout through Ozow."
             />
           </div>
 
@@ -488,7 +488,7 @@ export function CheckoutClient({ brand, legal }: CheckoutClientProps) {
               <Link href="/privacy/" className="font-semibold text-ink underline underline-offset-2">
                 privacy policy
               </Link>
-              . I understand this is an order request, not a completed purchase.
+              . I understand payment is completed on the secure gateway page.
             </span>
           </label>
           {errors.consent && <p className="mt-2 text-xs font-semibold text-signal-deep">{errors.consent}</p>}
@@ -670,7 +670,7 @@ function OrderSummary({
         </p>
         <p className="flex items-start gap-2">
           <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-signal-deep" />
-          Stock confirmed before payment.
+          Stock re-checked before dispatch.
         </p>
       </div>
     </aside>

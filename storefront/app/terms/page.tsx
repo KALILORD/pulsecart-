@@ -69,8 +69,8 @@ export default function TermsPage() {
 
           <h2>4. Orders and acceptance</h2>
           <p>
-            Submitting the checkout form creates an order request. The order is accepted when we
-            confirm stock and send you payment instructions. We may decline an order if the product
+            Submitting the checkout form creates an order at the secure payment gateway. The sale
+            is complete once the gateway confirms payment. We may decline or refund an order if the product
             is unavailable, the delivery address is outside our courier network, the order looks
             fraudulent, or there has been a pricing or description error.
           </p>
@@ -82,9 +82,10 @@ export default function TermsPage() {
 
           <h2>5. Payment</h2>
           <p>
-            We accept payment by secure card link or EFT, as confirmed on your order thread. We do
-            not store full card numbers. Payment providers may apply their own terms and security
-            checks. Please use the order reference we give you so we can match your payment.
+            We accept payment by card or instant EFT through our secure payment gateway (Ozow,
+            PayFast or Paystack, depending on availability). We do not collect or store full card
+            numbers. Payment providers may apply their own terms and security checks. Use the order
+            reference shown at checkout so we can match your payment.
           </p>
           <p>
             We do not charge a surcharge for card payments. Bank fees charged by your own bank are

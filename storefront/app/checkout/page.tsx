@@ -34,8 +34,8 @@ export default function CheckoutPage() {
             <p className="eyebrow text-signal-deep">Last step</p>
             <h1 className="mt-3 text-4xl font-bold sm:text-5xl">Checkout.</h1>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-slate">
-              Tell us where it is going. We will check stock, confirm the total and send a secure
-              payment link — no card details needed here.
+              Tell us where it is going, then complete payment on our secure gateway. No card
+              details are collected on this site.
             </p>
           </div>
         </div>

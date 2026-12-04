@@ -2,16 +2,16 @@
 
 ## The idea
 
-**PulseCart** is a trend-driven store. It watches what South Africa is talking about
-today, finds the product behind the conversation, and puts it on a clean, fast storefront
-before the wave peaks.
+**PulseCart** is a problem-solving store. It scans what is useful, cheap and seasonally
+relevant in South Africa, checks the real supplier, and puts a handful of honest finds on
+a clean, fast storefront.
 
 - **Name:** Pulse (the signal) + Cart (the purchase). Short, ownable, not geo-locked.
-- **Tagline:** *What's trending. Delivered.*
-- **Voice:** Sharp, confident, a little playful. Never spammy. We explain *why* something
-  is trending, not just that it is.
-- **Promise:** Curated, not crowded. A handful of trend picks at a time, each with a real
-  reason to exist.
+- **Tagline:** *What actually works. Delivered.*
+- **Voice:** Sharp, practical, a little playful. Never spammy. We explain *why* something
+  earns a place in the drop, not just that it is popular.
+- **Promise:** Curated, not crowded. A handful of picks at a time, each with a real reason
+  to exist.
 
 ## Visual identity
 
@@ -37,7 +37,7 @@ Files: `storefront/public/logo.svg`, `storefront/public/icon.svg`.
 
 ## Content rules
 
-1. Lead with the trend, then the product.
+1. Lead with the problem or angle, then the product.
 2. One clear reason to buy in the first line.
 3. Always show the landed ZAR price and delivery estimate.
 4. Never invent stock, reviews, or scarcity. If it is a draft, it stays a draft.

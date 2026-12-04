@@ -1,0 +1,72 @@
+{
+  "id": "p_soft_fan_facial_brush_pack",
+  "slug": "soft-fan-facial-brush-pack",
+  "title": "Soft Fan Facial Brush Pack",
+  "tagline": "A soft-bristle refresh for everyday skincare.",
+  "description": [
+    "A compact pack of soft fan-shaped brushes for applying masks, spreading serum and dusting off powder without dragging at your skin.",
+    "They fit in a bathroom drawer or a travel bag, and the soft bristles make them a simple, low-cost addition to a morning routine.",
+    "Ships from an overseas supplier to South Africa in an estimated 10–18 working days after dispatch, not guaranteed. Import fees and duties may apply. 7-day returns on unused items."
+  ],
+  "bullets": [
+    "Soft fan bristles for gentle product application",
+    "Handy for masks, serums and powder touch-ups",
+    "Compact enough for a gym bag or carry-on",
+    "Easy to rinse and air-dry between uses",
+    "A cheap, practical skincare add-on"
+  ],
+  "priceZar": 199.99,
+  "currency": "ZAR",
+  "images": [
+    "/products/5pcs-pink-makeup-brush-set-soft-synthetic-hair-professional.webp"
+  ],
+  "category": "beauty",
+  "tags": [
+    "Beauty & Wellness",
+    "facial brushes",
+    "soft bristles",
+    "cheap find",
+    "skincare",
+    "practical",
+    "South Africa"
+  ],
+  "trend": {
+    "id": "t_demo_soft_fan_brushes",
+    "title": "Soft facial brush tools for daily skincare",
+    "source": "manual",
+    "score": 80
+  },
+  "supplier": {
+    "supplier": "AliExpress",
+    "title": "Soft synthetic facial and makeup brush pack with travel case",
+    "url": "https://www.aliexpress.com/item/3256811494165653.html",
+    "images": [
+      "/products/5pcs-pink-makeup-brush-set-soft-synthetic-hair-professional.webp"
+    ],
+    "costZar": 62,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Launch catalogue item. Local image is a representative soft-brush pack photo; re-check the exact fan shape and stock before dispatch.",
+    "checkedAt": "2026-12-04T05:01:00.000Z"
+  },
+  "seo": {
+    "title": "Soft Fan Facial Brush Pack | PulseCart",
+    "description": "A compact pack of soft facial brushes for masks, serums and everyday touch-ups. Ships from overseas to South Africa in an estimated 10–18 working days.",
+    "keywords": [
+      "facial brush",
+      "fan brush",
+      "soft bristles",
+      "cheap beauty finds",
+      "South Africa"
+    ]
+  },
+  "status": "published",
+  "demo": true,
+  "createdAt": "2026-12-04T05:01:00.000Z",
+  "updatedAt": "2026-12-04T05:01:00.000Z"
+}

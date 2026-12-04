@@ -52,20 +52,26 @@ function initialCopy(trend: Trend, title: string, categoryLabel: string): Pick<P
     : `It is the product behind a trend that is climbing right now.`;
 
   return {
-    tagline: `The ${categoryLabel.toLowerCase()} pick everyone is asking about.`,
+    tagline: `A practical ${categoryLabel.toLowerCase()} pick with a real reason to exist.`,
     description: [
-      `"${trend.title}" is everywhere right now. ${reason} This is the product at the centre of it.`,
-      `A practical upgrade for everyday ${categoryLabel.toLowerCase()} — easy to use, easy to store, and priced for South Africa. We check the supplier, the landed cost, and the delivery window before it goes live.`,
-      `Delivered nationwide in an estimated ${config.legal.deliveryEstimate}. Backed by our ${config.legal.returnsDays}-day returns policy.`,
+      `"${trend.title}" is a signal worth checking. ${reason} Here is the product behind it.`,
+      `A useful upgrade for everyday ${categoryLabel.toLowerCase()} — easy to use, easy to store, and priced for South Africa. We check the supplier, the landed cost, and the delivery window before it goes live.`,
+      `Ships from an overseas supplier to South Africa in an estimated ${config.legal.deliveryEstimate}. Import fees and duties may apply. ${config.legal.returnsDays}-day returns on unused items.`,
     ],
     bullets: category.bullets,
     seo: {
       title: `${title} | ${config.brand.name}`,
       description: truncate(
-        `${title} — trending in South Africa. ${config.brand.tagline} Delivered nationwide.`,
+        `${title} — a practical find for South Africa. ${config.brand.tagline} Ships overseas; import fees may apply.`,
         155,
       ),
-      keywords: [title, categoryLabel, "South Africa", "trending", ...trend.keywords.slice(0, 4)],
+      keywords: [
+        title,
+        categoryLabel,
+        "South Africa",
+        "practical find",
+        ...trend.keywords.slice(0, 4),
+      ],
     },
   };
 }

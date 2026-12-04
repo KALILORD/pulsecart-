@@ -5,9 +5,9 @@ import type { Product, SiteConfig, Trend } from "./types";
 const FALLBACK_CONFIG: SiteConfig = {
   brand: {
     name: "PulseCart",
-    tagline: "What's trending. Delivered.",
+    tagline: "What actually works. Delivered.",
     description:
-      "South Africa's trend-driven store. We watch what the internet is talking about, find the products behind the hype, and deliver them to your door.",
+      "South Africa's problem-solving store. We scan for useful, affordable and seasonal finds, check the real supplier, and deliver overseas goods to your door in an estimated 10–18 working days. Import fees may apply.",
     domain: "https://pulsecart.pages.dev",
     email: "pulsecart101@gmail.com",
     whatsapp: "27657296635",

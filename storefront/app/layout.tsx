@@ -31,10 +31,11 @@ export function generateMetadata(): Metadata {
     },
     description: site.brand.description,
     keywords: [
-      "trending products South Africa",
+      "problem-solving products South Africa",
+      "cheap useful gadgets South Africa",
+      "seasonal finds South Africa",
       "online shopping South Africa",
       "PulseCart",
-      "viral products",
       "ZAR",
     ],
     applicationName: site.brand.name,

@@ -1,6 +1,6 @@
 # PulseCart
 
-**What's trending. Delivered.**
+**What actually works. Delivered.**
 
 PulseCart is a zero-cost, mostly automated dropshipping storefront for South Africa. A scheduled
 pipeline watches live trend signals, researches real supplier listings, writes the product copy and
@@ -215,17 +215,18 @@ ones; Pinterest, Instagram, TikTok and X are intentionally manual and disabled i
 
 - **Home** — editorial hero, live trend radar, current edit, how it works, category grid.
 - **Shop** — client-side category filters, search and sorting over the static catalogue.
-- **Product** — gallery, quantity picker, WhatsApp order handoff, delivery/returns accordions,
+- **Product** — gallery, quantity picker, secure cart handoff, delivery/returns accordions,
   related products, Product + Breadcrumb JSON-LD.
 - **Trend radar** — the live signals behind the edit, with scores and source mix.
 - **Cart** — localStorage cart, quantity controls, free-delivery progress, order summary.
-- **Checkout** — validated delivery form that composes a WhatsApp order message, with an email
-  fallback. No card details are collected on the site.
+- **Checkout** — validated delivery form that posts to the `/api/checkout` Pages Function and
+  redirects to the configured payment gateway. No card details are collected on the site.
 - **Trust pages** — about, contact, shipping & returns, privacy (POPIA + PAIA), terms, 404.
 
-Checkout is intentionally manual for launch: the customer sends the order, you confirm stock, then
-send a secure payment link. PayFast or Paystack can be added later without changing the catalogue
-format.
+Checkout uses a server-side gateway handoff (Ozow preferred, PayFast and Paystack supported). Keys
+stay in Cloudflare environment variables; WhatsApp and email are support channels only, never an
+order handoff. Until gateway keys are configured the checkout returns a clear error and takes no
+payment.
 
 ### Product record shape
 
@@ -277,7 +278,7 @@ you want the content stage to manage it.
 | Trend data | Google Trends, Google News RSS, Reddit API, AliExpress pages | Free |
 | Social posting | Telegram Bot API, Bluesky, Mastodon | Free |
 | AI copy | Gemini / Groq / OpenRouter free tiers | Optional |
-| Payments | WhatsApp order + secure payment link | Free to start |
+| Payments | Ozow / PayFast / Paystack gateway (server-side) | Transaction fees only |
 
 Costs only appear if you choose to add a custom domain, paid ads or a payment gateway's transaction
 fees. The storefront and pipeline themselves can run at R0.

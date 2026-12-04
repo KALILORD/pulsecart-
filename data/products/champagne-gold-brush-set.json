@@ -1,0 +1,71 @@
+{
+  "id": "p_champagne_gold_brush_set",
+  "slug": "champagne-gold-brush-set",
+  "title": "10-Piece Champagne Gold Brush Set",
+  "tagline": "A full kit that costs less than a takeaway.",
+  "description": [
+    "Ten soft brushes for foundation, powder, blush and eyes — a practical answer to a drawer full of mismatched tools.",
+    "The metallic champagne-style handles look sharp on a dressing table and the synthetic bristles are easy to wash between uses. It is the kind of cheap find that actually gets used.",
+    "Ships from an overseas supplier to South Africa in an estimated 10–18 working days after dispatch, not guaranteed. Import fees and duties may apply. 7-day returns on unused items."
+  ],
+  "bullets": [
+    "Ten brushes covering face and eye application",
+    "Soft synthetic bristles that rinse clean quickly",
+    "Metallic champagne-style handles",
+    "A sensible price for a full starter kit",
+    "Makes a useful gift that will not gather dust"
+  ],
+  "priceZar": 289.99,
+  "currency": "ZAR",
+  "images": [
+    "/products/8pcs-makeup-brush-kit-soft-synthetic-hair-make-up-brushes.webp"
+  ],
+  "category": "beauty",
+  "tags": [
+    "Beauty & Wellness",
+    "makeup brushes",
+    "champagne gold",
+    "cheap find",
+    "gift",
+    "practical",
+    "South Africa"
+  ],
+  "trend": {
+    "id": "t_demo_champagne_brushes",
+    "title": "Affordable multi-piece makeup brush sets",
+    "source": "manual",
+    "score": 88
+  },
+  "supplier": {
+    "supplier": "AliExpress",
+    "title": "Multi-piece soft synthetic makeup brush set with metallic handles",
+    "url": "https://www.aliexpress.com/item/3256811494165653.html",
+    "images": [
+      "/products/8pcs-makeup-brush-kit-soft-synthetic-hair-make-up-brushes.webp"
+    ],
+    "costZar": 95,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Launch catalogue item. Local image is a representative brush-set photo; re-check exact colour, count and stock before dispatch.",
+    "checkedAt": "2026-12-04T05:00:00.000Z"
+  },
+  "seo": {
+    "title": "10-Piece Champagne Gold Brush Set | PulseCart",
+    "description": "A ten-piece soft makeup brush set with metallic champagne-style handles. Ships from overseas to South Africa in an estimated 10–18 working days.",
+    "keywords": [
+      "makeup brush set",
+      "champagne gold brushes",
+      "cheap beauty finds",
+      "South Africa"
+    ]
+  },
+  "status": "published",
+  "demo": true,
+  "createdAt": "2026-12-04T05:00:00.000Z",
+  "updatedAt": "2026-12-04T05:00:00.000Z"
+}
