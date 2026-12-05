@@ -1,0 +1,144 @@
+{
+  "generatedAt": "2026-12-05T13:31:18.513Z",
+  "trend": {
+    "id": "t_cca05348ba",
+    "title": "Electric Automatic Red Wine Opener Set Multifunction Wine Stopper, Wine Pourer, Electric…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 82.910842756895,
+    "keywords": [
+      "electric",
+      "automatic",
+      "red",
+      "wine",
+      "opener",
+      "set",
+      "multifunction",
+      "wine"
+    ],
+    "query": "electric automatic red wine",
+    "category": "lifestyle",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013265978387:12000060650477732&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "4000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-05T13:31:07.437Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Electric Automatic Red Wine Opener Set Multifunction Wine Stopper, Wine Pourer, Electric…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013265978387:12000060650477732&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "4000 sold",
+        "score": 82.910842756895
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Electric Automatic Red Wine Opener Set Multifunction Wine Stopper, Wine Pourer, Electric Bottle Opener Gift Set for ins Style",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170902703:12000039692298008&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S9e26983fc30040e497a02839fb10d79dh.jpg"
+      ],
+      "costZar": 58,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-05T13:31:30.944Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Electric Automatic Red Wine Opener Set Multifunction Wine Stopper, Wine Pourer, Electric Bottle Opener Gift Set for ins Style",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013265978387:12000060650477732&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S697c6824e58d4c2f8ed4b9178cc104b62.jpg"
+      ],
+      "costZar": 114,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-05T13:31:30.886Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Electric Automatic Red Wine Opener Set Multifunction Wine Stopper, Wine Pourer, Electric Bottle Opener Gift Set for ins Style",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170902703:12000039692298008&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S9e26983fc30040e497a02839fb10d79dh.jpg"
+    ],
+    "costZar": 58,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-05T13:31:30.944Z"
+  },
+  "decision": "Published automatically (high confidence, landed R123).",
+  "localLeads": []
+}

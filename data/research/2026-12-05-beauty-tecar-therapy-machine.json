@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-05T13:31:18.513Z",
+  "trend": {
+    "id": "t_0a826e5f86",
+    "title": "Beauty Tecar Therapy Machine 448KHZ INDIBA Upgraded Version Technological Advancements…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 82.8,
+    "keywords": [
+      "beauty",
+      "tecar",
+      "therapy",
+      "machine",
+      "448khz",
+      "indiba",
+      "upgraded",
+      "version"
+    ],
+    "query": "beauty tecar therapy machine",
+    "category": "beauty",
+    "url": "https://www.aliexpress.com/item/3256811980526866.html",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-05T13:31:07.437Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Beauty Tecar Therapy Machine 448KHZ INDIBA Upgraded Version Technological Advancements…",
+        "url": "https://www.aliexpress.com/item/3256811980526866.html",
+        "traffic": "10000 sold",
+        "score": 82.8
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "beauty tecar therapy machine",
+    "url": "",
+    "images": [],
+    "costZar": 220,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
