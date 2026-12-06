@@ -1,0 +1,138 @@
+{
+  "generatedAt": "2026-12-06T13:44:52.659Z",
+  "trend": {
+    "id": "t_0bbb1bddda",
+    "title": "price",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 81.20411998265593,
+    "keywords": [
+      "price"
+    ],
+    "query": "price",
+    "event": "Huge turn for petrol prices in South Africa",
+    "category": "lifestyle",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "200+",
+    "eligible": true,
+    "observedAt": "2026-12-06T13:44:41.595Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "price",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "200+",
+        "score": 81.20411998265593
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "100/500Pcs Jewelry Price Tags Gold Silver White Merchandise Cloth Pricing Price Label Jewelry Accessories Wholesale",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008144705994:12000043981067797&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sa8e666a73dd34489b678fe4136756680K.jpg"
+      ],
+      "costZar": 21,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-06T13:44:59.184Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "50pcs Earring Cards Packaging 2.5x3.5cm Ear Studs Display Card Cardboard Blank Kraft Paper Price Tag",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007010472026:12000039049950691&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/H2c22e9cdd1294d5f97f8c0b05e709b15H.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-06T13:44:59.761Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "50pcs Earring Cards Packaging 2.5x3.5cm Ear Studs Display Card Cardboard Blank Kraft Paper Price Tag",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007010472026:12000039049950691&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/H2c22e9cdd1294d5f97f8c0b05e709b15H.jpg"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-06T13:44:59.761Z"
+  },
+  "decision": "Published automatically (high confidence, landed R71).",
+  "localLeads": []
+}
