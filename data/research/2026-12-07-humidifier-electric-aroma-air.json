@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-07T15:49:22.953Z",
+  "trend": {
+    "id": "t_5cb53ac0c1",
+    "title": "Humidifier Electric Aroma Air Diffuser Wood Ultrasonic Air Humidifier Essential Oil…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 82.00217038739659,
+    "keywords": [
+      "humidifier",
+      "electric",
+      "aroma",
+      "air",
+      "diffuser",
+      "wood",
+      "ultrasonic",
+      "air"
+    ],
+    "query": "humidifier electric aroma air",
+    "category": "home",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009412672232:12000049019060826&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "1000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-07T15:49:10.168Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Humidifier Electric Aroma Air Diffuser Wood Ultrasonic Air Humidifier Essential Oil…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009412672232:12000049019060826&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "1000 sold",
+        "score": 79.00217038739659
+      },
+      {
+        "source": "aliexpress",
+        "title": "Humidifier Electric Air Aroma Diffuser Wood Ultrasonic Air Humidifier Essential Oil…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007061357157:12000039273476527&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "2000 sold",
+        "score": 78.70623544318106
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "humidifier electric aroma air",
+    "url": "",
+    "images": [],
+    "costZar": 230,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

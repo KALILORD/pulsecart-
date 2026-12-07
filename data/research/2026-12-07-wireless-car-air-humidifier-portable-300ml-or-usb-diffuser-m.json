@@ -1,0 +1,144 @@
+{
+  "generatedAt": "2026-12-07T15:49:22.953Z",
+  "trend": {
+    "id": "t_d040c488d3",
+    "title": "NEW Diffuser Aromatherapy Machine,Wireless Wall Hanging Portable Automatic Fragrance…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 84,
+    "keywords": [
+      "diffuser",
+      "aromatherapy",
+      "machine",
+      "wireless",
+      "wall",
+      "hanging",
+      "portable",
+      "automatic"
+    ],
+    "query": "diffuser aromatherapy machine wireless",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256809413167016.html",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-07T15:49:10.168Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "NEW Diffuser Aromatherapy Machine,Wireless Wall Hanging Portable Automatic Fragrance…",
+        "url": "https://www.aliexpress.com/item/3256809413167016.html",
+        "traffic": "10000 sold",
+        "score": 84
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Wireless Car Air Humidifier Portable 300ML or USB Diffuser Mist Maker for Home Bedroom with RGB LED Colorful Lights",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007129137967:12000039500618076&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sabaa01dca5b94a7bb6359cab60aef09dr.jpg"
+      ],
+      "costZar": 59,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-07T15:49:39.215Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Diffuser Aromatherapy Essential Oil 180ML Mini Air Humidifier USB Electric Aroma Diffuser Essential Oil Purifier Aromatherapy Mist Maker Lights For Car Home Bedroom",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007527811142:12000041164357498&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S110db4df6d3a4cd6892ede566abdbcbd0.jpg"
+      ],
+      "costZar": 83,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-07T15:49:39.405Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Wireless Car Air Humidifier Portable 300ML or USB Diffuser Mist Maker for Home Bedroom with RGB LED Colorful Lights",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007129137967:12000039500618076&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sabaa01dca5b94a7bb6359cab60aef09dr.jpg"
+    ],
+    "costZar": 59,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-07T15:49:39.215Z"
+  },
+  "decision": "Published automatically (high confidence, landed R124).",
+  "localLeads": []
+}
