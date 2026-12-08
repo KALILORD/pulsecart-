@@ -1,0 +1,113 @@
+{
+  "generatedAt": "2026-12-08T15:43:49.358Z",
+  "trend": {
+    "id": "t_1679585472",
+    "title": "Long Handle Silicone Milk Bottle Brush - Kitchen Cleaning Tool for Glass Cup Scrubber…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 87,
+    "keywords": [
+      "long",
+      "handle",
+      "silicone",
+      "milk",
+      "bottle",
+      "brush",
+      "kitchen",
+      "cleaning"
+    ],
+    "query": "Long Handle Silicone Milk Bottle Brush",
+    "category": "kitchen",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006727739450:12000038107760675&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "50000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-08T15:43:36.850Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Long Handle Silicone Milk Bottle Brush - Kitchen Cleaning Tool for Glass Cup Scrubber…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006727739450:12000038107760675&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "50000 sold",
+        "score": 87
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Integrated Baby Silicone Bottle Brush Water Cup Long Handle Silicone Cleaning Brush Vacuum Flask Silicone Brush",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007096973581:12000039392049067&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S12cd6e161ddc440b99e3a5054bf6f2ebL.jpg"
+      ],
+      "costZar": 23,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [
+        "llm: Listing text contains a mixture of multiple unrelated products from a bundle deals page"
+      ],
+      "reviewedAt": "2026-12-08T15:43:53.133Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Integrated Baby Silicone Bottle Brush Water Cup Long Handle Silicone Cleaning Brush Vacuum Flask Silicone Brush",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007096973581:12000039392049067&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S12cd6e161ddc440b99e3a5054bf6f2ebL.jpg"
+    ],
+    "costZar": 23,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [
+      "llm: Listing text contains a mixture of multiple unrelated products from a bundle deals page"
+    ],
+    "reviewedAt": "2026-12-08T15:43:53.133Z"
+  },
+  "decision": "Published automatically (high confidence, landed R88).",
+  "localLeads": []
+}

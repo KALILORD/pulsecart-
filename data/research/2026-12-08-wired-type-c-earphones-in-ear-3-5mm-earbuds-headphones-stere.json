@@ -1,0 +1,144 @@
+{
+  "generatedAt": "2026-12-08T15:43:49.358Z",
+  "trend": {
+    "id": "t_bc179e3357",
+    "title": "Type-C Wired In-ear Earbuds, Stereo Headphones, Portable Lightweight Listening Earphones…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 84,
+    "keywords": [
+      "type",
+      "wired",
+      "ear",
+      "earbuds",
+      "stereo",
+      "headphones",
+      "portable",
+      "lightweight"
+    ],
+    "query": "type wired ear earbuds",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009508972020:12000049319255167&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "20000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-08T15:43:36.850Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Type-C Wired In-ear Earbuds, Stereo Headphones, Portable Lightweight Listening Earphones…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009508972020:12000049319255167&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "20000 sold",
+        "score": 84
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Wired Type‑C Earphones, In‑Ear 3.5mm Earbuds Headphones, Stereo Headset Audio Accessories for Android Smartphones",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010044123297:12000050930402099&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S88142e2c614f4dc490a9eec7e25f815dX.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-08T15:44:19.671Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Wired Earbuds Headphones KZ EDCX In-Ear Wired Earphone Monitor HiFi Music Headphones Sport Noise Reduction Game Bass DJ Outdoor Earbuds Dynamic Headset",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009329945078:12000048775054561&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sba5210a58c7d486aa2bf13bf110b51732.jpg"
+      ],
+      "costZar": 87,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-08T15:44:19.790Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Wired Type‑C Earphones, In‑Ear 3.5mm Earbuds Headphones, Stereo Headset Audio Accessories for Android Smartphones",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010044123297:12000050930402099&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S88142e2c614f4dc490a9eec7e25f815dX.jpg"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-08T15:44:19.671Z"
+  },
+  "decision": "Published automatically (high confidence, landed R71).",
+  "localLeads": []
+}
