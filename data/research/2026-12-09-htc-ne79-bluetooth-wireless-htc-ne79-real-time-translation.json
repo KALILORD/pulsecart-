@@ -1,0 +1,109 @@
+{
+  "generatedAt": "2026-12-09T18:06:35.154Z",
+  "trend": {
+    "id": "t_42ec4c5a74",
+    "title": "HTC NE79 TWS Bluetooth 6.0 Earbuds AI Translation 135 Languages ENC Noise Cancelling…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 82.5,
+    "keywords": [
+      "htc",
+      "ne79",
+      "tws",
+      "bluetooth",
+      "earbuds",
+      "translation",
+      "languages",
+      "enc"
+    ],
+    "query": "htc ne79 tws bluetooth",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012594430190:12000058800516782&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "40000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-09T18:06:23.717Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "HTC NE79 TWS Bluetooth 6.0 Earbuds AI Translation 135 Languages ENC Noise Cancelling…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012594430190:12000058800516782&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "40000 sold",
+        "score": 82.5
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "HTC NE79 Bluetooth Wireless HTC NE79 Real Time Translation Earphone Bluetooth HiFi Music HD Call Noise Reduction Wireless Earbud LED Display With Mic",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012477742341:12000058494934396&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S74dd570fb6024815a2be78247219f66fh.jpg"
+      ],
+      "costZar": 205,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-09T18:06:39.661Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "HTC NE79 Bluetooth Wireless HTC NE79 Real Time Translation Earphone Bluetooth HiFi Music HD Call Noise Reduction Wireless Earbud LED Display With Mic",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012477742341:12000058494934396&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S74dd570fb6024815a2be78247219f66fh.jpg"
+    ],
+    "costZar": 205,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-09T18:06:39.661Z"
+  },
+  "decision": "Published automatically (high confidence, landed R270).",
+  "localLeads": []
+}
