@@ -1,0 +1,514 @@
+{
+  "generatedAt": "2026-12-10T19:56:13.115Z",
+  "trend": {
+    "id": "t_1666bc9cee",
+    "title": "13 PCS Makeup Brushes Set Eye Shadow Foundation Women Cosmetic Brush Eyeshadow Blush…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 84,
+    "keywords": [
+      "pcs",
+      "makeup",
+      "brushes",
+      "set",
+      "eye",
+      "shadow",
+      "foundation",
+      "women"
+    ],
+    "query": "pcs makeup brushes set",
+    "category": "beauty",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005005356228751:12000032728422601&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "30000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-10T19:55:59.997Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "13 PCS Makeup Brushes Set Eye Shadow Foundation Women Cosmetic Brush Eyeshadow Blush…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005005356228751:12000032728422601&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "30000 sold",
+        "score": 84
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "10 Pcs Travel Makeup Brush Set Mini Makeup Brushes Travel Size Small",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010530158090:12000052713490543&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S604faa7bad9b4b3f977d8f1255749049Y.jpg"
+      ],
+      "costZar": 23,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed"
+      ],
+      "reviewedAt": "2026-12-10T19:56:23.318Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "13 PCS Makeup Brushes Set Eye Shadow Foundation Women Cosmetic Brush Eyeshadow Blush Beauty Soft Make Up Tools Bag",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007306700251:12000062158574009&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S30e7f72e2c954ba2a120b44e81c62476s.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed",
+        "llm: Listing text contains a broad catalog of multiple unrelated items instead of a specific 13 PCS makeup brush set",
+        "llm: Explicit claim of 13 pieces in the title is not supported by the provided text content"
+      ],
+      "reviewedAt": "2026-12-10T19:56:22.687Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "5pcs Wizard Wand Brushes 5 PCS Makeup Brush Set for Women",
+      "url": "https://www.aliexpress.com/item/3256808553632553.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sad7ebf38b927438fa984880c316e2d0fq.jpg"
+      ],
+      "costZar": 194,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "llm: Listing text is missing, so claims in the title cannot be verified."
+      ],
+      "reviewedAt": "2026-12-10T19:56:21.346Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Makeup Brush Cleaner Electric Makeup Brush Cleaner Machine",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007391910851:12000040560095233&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S0a128dc32bed414c8a81cd93aafe2408q.jpg"
+      ],
+      "costZar": 104,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed"
+      ],
+      "reviewedAt": "2026-12-10T19:56:28.827Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Gift Bag Of 24 pcs Makeup Brush Sets Professional Cosmetics Brushes Eyebrow Powder Foundation Shadows Pinceaux Make Up Tools",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007168895249:12000039681525687&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sd44236e1b87043a492a48f958d601cb1T.jpg"
+      ],
+      "costZar": 58,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed"
+      ],
+      "reviewedAt": "2026-12-10T19:56:23.442Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Professional 10‑Pcs Makeup Brushes Set for Women,Girls,Beginner&Pros",
+      "url": "https://www.aliexpress.com/item/3256813586739513.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sbb4d93a41de54b51b79e1d8a33681924o.jpg"
+      ],
+      "costZar": 175,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "low",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": false,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing not reachable or fetch blocked",
+        "no declared origin found; country not guaranteed",
+        "llm: Listing text is missing, so title claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-10T19:56:24.071Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "RonShadow 8 Pcs Makeup Brush Set Gift Box, Powder Blush Eyeshadow Blending Brushes for Face Cosmetic",
+      "url": "https://www.aliexpress.com/item/3256813514319911.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sfdb75ad934fe4ad391ee98f6cf8fd348P.jpg"
+      ],
+      "costZar": 77,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "low",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": false,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing not reachable or fetch blocked",
+        "no declared origin found; country not guaranteed",
+        "llm: Listing text not retrieved",
+        "llm: Cannot verify if product matches title claims"
+      ],
+      "reviewedAt": "2026-12-10T19:56:19.991Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "PCS Makeup Brushes Set 14 PCS Makeup Brushes Professional Make Up Brushes Premium Synthetic Powder Concealers Brushes Travel Makeup Brush Set",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012492343888:12000058519911218&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S6c694b7fca4d4dc9bbf7227c510e7ac1C.png"
+      ],
+      "costZar": 75,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed",
+        "llm: Listing contains multiple unrelated products and bundled promotional text."
+      ],
+      "reviewedAt": "2026-12-10T19:56:16.467Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Makeup Brush Kit Soft 8pcs Synthetic Hair Make Up Brushes Foundation Blush Eyeshadow Cosmetic Makeup Tools",
+      "url": "https://www.aliexpress.com/item/3256810420306295.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S7706462f231249acb73f076cbce46a476.jpg"
+      ],
+      "costZar": 226,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed",
+        "llm: Listing text is missing, unable to verify title claims.",
+        "llm: Title claims 'Soft', 'Synthetic Hair', and specific brush types not supported by listing text."
+      ],
+      "reviewedAt": "2026-12-10T19:56:20.597Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "13 PCS Full Set Soft Makeup Brush Kit with Powder, Blush, Foundation, Eyeshadow Brushes",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013393526107:12000061041198926&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S8371771983f34975a9c8dd01b9a301b7y.jpg"
+      ],
+      "costZar": 40,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed",
+        "llm: Listing text consists of an unrelated aggregated page and does not contain the specific 13 PCS makeup brush kit described in the title."
+      ],
+      "reviewedAt": "2026-12-10T19:56:23.400Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "14 pcs Makeup Brushes Sets Soft Goat Hair Blusher Sculpting Highlight Make Up Brush Set maquiagem",
+      "url": "https://www.aliexpress.com/item/3256808786178510.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Scf2885a0b19f43c1bb5a748c1089db35b.jpg"
+      ],
+      "costZar": 41,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed",
+        "llm: Listing text is missing, preventing verification of title claims.",
+        "llm: Title claims soft goat hair and 14 pcs, but text was not retrieved."
+      ],
+      "reviewedAt": "2026-12-10T19:56:21.600Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Makeup Brush Set 33-Piece Complete Makeup Brush Set Professional Tools for Combination Skin, Ultimate Beginner to Pro Kit, Perfect Christmas Gift",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012580606191:12000059171906896&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3c152b4849c6423da4a66ce34fdeae333.png"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed"
+      ],
+      "reviewedAt": "2026-12-10T19:56:18.543Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "13 PCS Makeup Brushes Set Eye Shadow Foundation Women Cosmetic Brush Eyeshadow Blush Beauty Soft Make Up Tools Bag",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007306700251:12000062158574009&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S30e7f72e2c954ba2a120b44e81c62476s.jpg"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "unknown",
+    "local": false,
+    "verified": false,
+    "needsReview": true,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "no declared origin found; country not guaranteed",
+      "llm: Listing text contains a broad catalog of multiple unrelated items instead of a specific 13 PCS makeup brush set",
+      "llm: Explicit claim of 13 pieces in the title is not supported by the provided text content"
+    ],
+    "reviewedAt": "2026-12-10T19:56:22.687Z"
+  },
+  "decision": "Saved as draft (high confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

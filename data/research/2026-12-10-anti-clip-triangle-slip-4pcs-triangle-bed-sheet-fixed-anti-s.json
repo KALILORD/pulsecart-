@@ -1,0 +1,538 @@
+{
+  "generatedAt": "2026-12-10T19:56:13.115Z",
+  "trend": {
+    "id": "t_fcace75f69",
+    "title": "2/1Pcs Anti-Scald Clips Hot Dish Plate Gripper Kitchen Non-slip Bowls Clamp Holder for…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 83.51572135204769,
+    "keywords": [
+      "1pcs",
+      "anti",
+      "scald",
+      "clips",
+      "hot",
+      "dish",
+      "plate",
+      "gripper"
+    ],
+    "query": "1pcs anti scald clips",
+    "category": "home",
+    "url": "https://www.aliexpress.com/item/3256810386352062.html",
+    "traffic": "8000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-10T19:55:59.997Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "2/1Pcs Anti-Scald Clips Hot Dish Plate Gripper Kitchen Non-slip Bowls Clamp Holder for…",
+        "url": "https://www.aliexpress.com/item/3256810386352062.html",
+        "traffic": "8000 sold",
+        "score": 80.51572135204769
+      },
+      {
+        "source": "aliexpress",
+        "title": "2/1Pcs Anti-Scald Clips Hot Dish Plate Gripper Kitchen Non-slip Bowls Clamp Holder for…",
+        "url": "https://www.aliexpress.com/item/3256810386352062.html",
+        "traffic": "8000 sold",
+        "score": 80.51572135204769
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "1P Anti Scald Bowl Clip Non Slip Hot Dish Plate Holder Stainless Steel Pot Gripper Kitchen Clamp For Cooking Baking Serving Tool",
+      "url": "https://www.aliexpress.com/item/3256810099054169.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S336aaa0d0d2444cebbc9d027a6c7dd35c.png"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "low",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed",
+        "safety/quality claims present in listing; NOT independently verified",
+        "llm: Listing text not retrieved",
+        "llm: Anti scald and non slip claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-10T19:56:34.638Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "1set Silicone Pot Holder Grip Macaron Shape Heat Resistant Magnetic Cute Kitchen Gadget Anti Scald Hot Pan Clip Oven Rack Puller",
+      "url": "https://www.aliexpress.com/item/3256813501978766.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sf91ab622e8fe453c8e863dbf6b946624C.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "low",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed",
+        "safety/quality claims present in listing; NOT independently verified",
+        "llm: Listing text is missing",
+        "llm: Cannot verify explicit claims from title",
+        "llm: Safety claims present in title"
+      ],
+      "reviewedAt": "2026-12-10T19:56:34.717Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "2/1Pcs Anti-Scald Clips Hot Dish Plate Gripper Kitchen Non-slip Bowls Clamp Holder for Frying Pans Air Fryer Steamers Oven",
+      "url": "https://www.aliexpress.com/item/3256810386352062.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S4b0a0f10d3224127bf36f5db1f204dcdq.jpeg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "low",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed",
+        "safety/quality claims present in listing; NOT independently verified",
+        "llm: Listing text not retrieved to support title claims",
+        "llm: Title contains safety claim 'Anti-Scald'"
+      ],
+      "reviewedAt": "2026-12-10T19:56:31.420Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Anti Clip Triangle slip 4PCS Triangle Bed Sheet Fixed anti Slip Buckle Adjustable Bed Sheet Clip",
+      "url": "https://www.aliexpress.com/item/3256812790340052.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S30a00a49ec7443d48399f95e2e41791ae.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed",
+        "llm: Listing text is missing, making it impossible to verify title claims.",
+        "llm: Title contains functional claims that cannot be cross-referenced."
+      ],
+      "reviewedAt": "2026-12-10T19:56:31.508Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Plate Clamp Stainless Steel Clamp Lifter Gripper Anti Scald Clip Kitchen Supplies Plate Bowl Dish Pot Holder Bowl Clamp",
+      "url": "https://www.aliexpress.com/item/3256813522751341.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S60f95805153e46a083b6b567f8bdb801F.jpg"
+      ],
+      "costZar": 51,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed"
+      ],
+      "reviewedAt": "2026-12-10T19:56:30.783Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Hot Dish Plate Clip Ergonomic Heat Resistant Multi Purpose Anti Scalding Dish Plate Safe Plastic for Kitchen",
+      "url": "https://www.aliexpress.com/item/3256811957560002.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S5780b35f32f7415f82dcc0bab5e59520X.jpg"
+      ],
+      "costZar": 72,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed"
+      ],
+      "reviewedAt": "2026-12-10T19:56:30.791Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Non-Slip Anti Scalding Clip Heat-Resistant Multifunctional Hot Bowl Gripper Bottle Opener Gripper Design",
+      "url": "https://www.aliexpress.com/item/3256811579217448.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S6f54a20edb2e4430951f7649106138218.jpg"
+      ],
+      "costZar": 73,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "low",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed",
+        "safety/quality claims present in listing; NOT independently verified",
+        "llm: Listing text is missing",
+        "llm: Anti-scalding and heat-resistant claims cannot be verified without listing text"
+      ],
+      "reviewedAt": "2026-12-10T19:56:31.833Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Clip Side Kit YUEYANG A0019886381 Side Panel Clip Kit Fixing Clip for Mercedes-Benz 190 W201 190E 190D W124 S124 Fixing Clip Panel Clamp",
+      "url": "https://www.aliexpress.com/item/3256809851824091.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sc23617302bd54f4f99a44e82d2ca1df7d.jpg"
+      ],
+      "costZar": 123,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed",
+        "llm: Listing text not retrieved to support title claims"
+      ],
+      "reviewedAt": "2026-12-10T19:56:34.817Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "1pcs Anti-scalding Clip Hot Bowl Holder Dish Clamp Pot Pan Gripper Clip Air Fryer Dish Plate Retriever Tongs Kitchen Supplies",
+      "url": "https://www.aliexpress.com/item/3256813443442601.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sc41759edc1244506be5b8f55362679d8b.jpg"
+      ],
+      "costZar": 66,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed"
+      ],
+      "reviewedAt": "2026-12-10T19:56:30.759Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Plate Clamp Stainless Steel Clamp Lifter Gripper Anti Scald Clip Kitchen Supplies Plate Bowl Dish Pot Holder Bowl Clamp",
+      "url": "https://www.aliexpress.com/item/3256806929090828.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S252023416c1d4303a25522b6bec5276d7.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "low",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed",
+        "safety/quality claims present in listing; NOT independently verified",
+        "llm: Listing text not retrieved to verify product claims",
+        "llm: Safety claim present in title (Anti Scald Clip) without supporting text"
+      ],
+      "reviewedAt": "2026-12-10T19:56:32.367Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "2-in-1 Anti-Scald Kitchen Tongs Bowl Clip Hot Pan Gripper Air Fryer Food Lifter Anti‑Scald Kitchen Gadget for Hot Bowl Plate Coo",
+      "url": "https://www.aliexpress.com/item/3256813538115488.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Scc1df4b151114b1e9dd0e4ae8768b8e5Y.jpg"
+      ],
+      "costZar": 166,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "low",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed",
+        "safety/quality claims present in listing; NOT independently verified",
+        "llm: Listing text is missing",
+        "llm: Cannot verify anti-scald and safety claims without listing text"
+      ],
+      "reviewedAt": "2026-12-10T19:56:40.997Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Clip Ford F-150 YUEYANG W708771S300 Radiator Guard Fastener Positioner Clip Cowl Grille Retainer Clips For Ford Expedition F-150 W708771-S300",
+      "url": "https://www.aliexpress.com/item/3256809105937307.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S5730c6b3aaea4dcf84719d0a75d4b1393.jpg"
+      ],
+      "costZar": 123,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "no declared origin found; country not guaranteed"
+      ],
+      "reviewedAt": "2026-12-10T19:56:30.827Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Anti Clip Triangle slip 4PCS Triangle Bed Sheet Fixed anti Slip Buckle Adjustable Bed Sheet Clip",
+    "url": "https://www.aliexpress.com/item/3256812790340052.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S30a00a49ec7443d48399f95e2e41791ae.jpg"
+    ],
+    "costZar": 19,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "unknown",
+    "local": false,
+    "verified": false,
+    "needsReview": true,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "no declared origin found; country not guaranteed",
+      "llm: Listing text is missing, making it impossible to verify title claims.",
+      "llm: Title contains functional claims that cannot be cross-referenced."
+    ],
+    "reviewedAt": "2026-12-10T19:56:31.508Z"
+  },
+  "decision": "Saved as draft (high confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
