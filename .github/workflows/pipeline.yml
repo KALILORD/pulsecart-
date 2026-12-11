@@ -74,12 +74,15 @@ jobs:
           git config user.name "pulsecart-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if [ -z "$(git status --porcelain data)" ]; then
-            echo "No data changes to commit."
+          if [ -z "$(git status --porcelain data storefront/public/products)" ]; then
+            echo "No data or product image changes to commit."
             exit 0
           fi
 
-          git add data
+          # Product photos are written into storefront/public/products by the
+          # images stage. They must be committed or the storefront ships with
+          # product records pointing at files that do not exist.
+          git add data storefront/public/products
           git commit -m "chore(data): pipeline run $(date -u +%Y-%m-%d)"
           git push
 
