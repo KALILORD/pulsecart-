@@ -1,0 +1,144 @@
+{
+  "generatedAt": "2026-12-11T21:06:51.701Z",
+  "trend": {
+    "id": "t_79ad4fcea7",
+    "title": "Bluetooth 5.0 Earphones Sports Sleeping Headband Elastic Wireless Headphones Music Eye…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 84.38632997712426,
+    "keywords": [
+      "bluetooth",
+      "earphones",
+      "sports",
+      "sleeping",
+      "headband",
+      "elastic",
+      "wireless",
+      "headphones"
+    ],
+    "query": "bluetooth earphones sports sleeping",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009054877593:12000047736106468&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "3000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-11T21:06:39.802Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Bluetooth 5.0 Earphones Sports Sleeping Headband Elastic Wireless Headphones Music Eye…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009054877593:12000047736106468&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "3000 sold",
+        "score": 84.38632997712426
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "TWS New Bluetooth Earplug In-ear Wireless Sleep Headphone Round Portable Touch Power Digital Display Long Battery Life Earphones",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012235837614:12000057861732026&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sde8f508cb09f458b98fa516733f3406a7.png"
+      ],
+      "costZar": 41,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-11T21:06:57.801Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "HTC NE76 Bluetooth Earphones, AI Translator Earbuds Mini Invisible Sleep Earbuds Soft Wireless Headphones Orange",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012374506428:12000058223912807&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S4c5d4a9c4d964b3c9d2bb91b8db9f878H.jpg"
+      ],
+      "costZar": 175,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-11T21:06:58.060Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "TWS New Bluetooth Earplug In-ear Wireless Sleep Headphone Round Portable Touch Power Digital Display Long Battery Life Earphones",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012235837614:12000057861732026&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sde8f508cb09f458b98fa516733f3406a7.png"
+    ],
+    "costZar": 41,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-11T21:06:57.801Z"
+  },
+  "decision": "Published automatically (high confidence, landed R106).",
+  "localLeads": []
+}

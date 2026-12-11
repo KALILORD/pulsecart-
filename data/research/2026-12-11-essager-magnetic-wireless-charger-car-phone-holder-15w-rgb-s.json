@@ -1,0 +1,144 @@
+{
+  "generatedAt": "2026-12-11T21:06:51.701Z",
+  "trend": {
+    "id": "t_1d656d9d56",
+    "title": "Magnetic Car Wireless Charger Air Vent GPS Phone Holder Stand For Magsafe iPhone 17 16…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 85.89111813383047,
+    "keywords": [
+      "magnetic",
+      "car",
+      "wireless",
+      "charger",
+      "air",
+      "vent",
+      "gps",
+      "phone"
+    ],
+    "query": "magnetic car wireless charger",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256811874921964.html",
+    "traffic": "6000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-11T21:06:39.802Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Magnetic Car Wireless Charger Air Vent GPS Phone Holder Stand For Magsafe iPhone 17 16…",
+        "url": "https://www.aliexpress.com/item/3256811874921964.html",
+        "traffic": "6000 sold",
+        "score": 85.89111813383047
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Essager Magnetic Wireless Charger Car Phone Holder 15W RGB Seven Color Light Fast Charging Mount Stand For IPhone15 14 13Android",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007097351039:12000039392015377&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sb8dfbcac0f9a46d4b2a83fdee28b425dQ.jpg"
+      ],
+      "costZar": 148,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-11T21:06:54.870Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Magnetic Car Wireless Charger Stand Magnet Car Mount Fast Charging Station Phone Holder Bracket For Macsfae iPhone 15 14 13 12",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006647530097:12000037979240209&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sed730d839cf44b7cb336c711fa0f8d25e.jpg"
+      ],
+      "costZar": 253,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-11T21:06:55.450Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Essager Magnetic Wireless Charger Car Phone Holder 15W RGB Seven Color Light Fast Charging Mount Stand For IPhone15 14 13Android",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007097351039:12000039392015377&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sb8dfbcac0f9a46d4b2a83fdee28b425dQ.jpg"
+    ],
+    "costZar": 148,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-11T21:06:54.870Z"
+  },
+  "decision": "Published automatically (high confidence, landed R213).",
+  "localLeads": []
+}

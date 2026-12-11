@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-11T21:06:51.701Z",
+  "trend": {
+    "id": "t_3a89479170",
+    "title": "360 Rotation Waterproof and Anti-fog Mobile Phone Case for Bathroom Shower Phone Holder…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81,
+    "keywords": [
+      "rotation",
+      "waterproof",
+      "anti",
+      "fog",
+      "mobile",
+      "phone",
+      "case",
+      "bathroom"
+    ],
+    "query": "rotation waterproof anti fog",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256811594903024.html",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-11T21:06:39.802Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "360 Rotation Waterproof and Anti-fog Mobile Phone Case for Bathroom Shower Phone Holder…",
+        "url": "https://www.aliexpress.com/item/3256811594903024.html",
+        "traffic": "10000 sold",
+        "score": 81
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "rotation waterproof anti fog",
+    "url": "",
+    "images": [],
+    "costZar": 255,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
