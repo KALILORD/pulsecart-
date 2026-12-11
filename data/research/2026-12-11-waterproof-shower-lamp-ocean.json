@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-11T11:51:36.052Z",
+  "trend": {
+    "id": "t_0cb0cab20e",
+    "title": "Waterproof Shower Lamp with Ocean Wave Projector for Bathroom, Cordless Rechargeable…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78.08940948366997,
+    "keywords": [
+      "waterproof",
+      "shower",
+      "lamp",
+      "ocean",
+      "wave",
+      "projector",
+      "bathroom",
+      "cordless"
+    ],
+    "query": "waterproof shower lamp ocean",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256812533777086.html",
+    "traffic": "286 sold",
+    "eligible": true,
+    "observedAt": "2026-12-10T19:55:59.997Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Waterproof Shower Lamp with Ocean Wave Projector for Bathroom, Cordless Rechargeable…",
+        "url": "https://www.aliexpress.com/item/3256812533777086.html",
+        "traffic": "286 sold",
+        "score": 78.08940948366997
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "waterproof shower lamp ocean",
+    "url": "",
+    "images": [],
+    "costZar": 255,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

@@ -15,8 +15,10 @@ Pages.
 - **Database:** JSON files in [`data/`](data), committed by CI
 - **Advertising:** organic auto-posting to Telegram, Bluesky and Mastodon
 
-> The three launch products are curated demo entries built from real marketplace listings. New
-> products are only published when supplier confidence and margin pass the configured gate.
+> The launch products are curated demo entries built from real marketplace listings. New products
+> are published automatically each day only when a supplier has a real listing URL, image, price
+> and marketplace search evidence. Direct listing fetches can hit anti-bot pages; in that case
+> confidence is capped at medium and the evidence notes say so. This is evidence, not a guarantee.
 
 ---
 

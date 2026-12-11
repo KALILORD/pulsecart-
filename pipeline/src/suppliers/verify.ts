@@ -132,11 +132,29 @@ export async function verifySupplier(offer: SupplierOffer): Promise<VerifiedSupp
     notes.push("no supplier URL");
   }
 
+  // Structured marketplace search results (title, URL, price, image, sold count)
+  // are useful evidence even when a direct listing fetch hits an anti-bot page.
+  // This is still evidence, never a guarantee of stock, identity or origin.
+  const fromStructuredSearch =
+    /aliexpress\.com\/item\//i.test(offer.url) && offer.images.length > 0 && offer.costZar > 0;
+  const listingFetchBlocked =
+    Boolean(offer.url) && (!evidence.listingReachable || !evidence.notBlocked);
+
   // 2. Origin detection — reads the supplier's CLAIM, not independent proof.
   const country = detectCountry(`${offer.title} ${listingText}`);
   evidence.declaredOrigin = country;
-  const origin = toOrigin(country);
-  if (!country) notes.push("no declared origin found; country not guaranteed");
+  let origin = toOrigin(country);
+  if (!country && fromStructuredSearch) origin = "overseas";
+  if (!country) {
+    notes.push(
+      fromStructuredSearch
+        ? "overseas marketplace listing; manufacturing country not independently verified"
+        : "no declared origin found; country not guaranteed",
+    );
+  }
+  if (listingFetchBlocked && fromStructuredSearch) {
+    notes.push("direct listing fetch blocked; verification based on public search-result data");
+  }
 
   // 3. Optional LLM sanity review of claims (no invented facts; conservative).
   let llmReview: LlmSupplierReview | null = null;
@@ -160,17 +178,26 @@ Listing text: ${listingText || "(not retrieved)"}`,
   }
 
   // 4. Confidence — conservative.
-  const confidence = recomputeConfidence(offer, evidence, llmReview);
+  const confidence = recomputeConfidence(
+    offer,
+    evidence,
+    llmReview,
+    listingFetchBlocked && fromStructuredSearch,
+  );
 
   // 5. needsReview — never auto-"verified" a safety/legal claim.
+  const searchEvidenceUsable =
+    fromStructuredSearch &&
+    !llmReview?.safetyClaimsPresent &&
+    llmReview?.claimsSupported !== false;
+
   const needsReview =
-    !evidence.listingReachable ||
-    !evidence.notBlocked ||
+    (listingFetchBlocked && !searchEvidenceUsable) ||
     !evidence.hasProductData ||
     !evidence.hasImage ||
     !evidence.inStock ||
     confidence === "low" ||
-    !country ||
+    (!country && !fromStructuredSearch) ||
     Boolean(llmReview?.safetyClaimsPresent) ||
     Boolean(llmReview && llmReview.claimsSupported === false);
 
@@ -197,7 +224,12 @@ function recomputeConfidence(
   offer: SupplierOffer,
   evidence: VerificationEvidence,
   llmReview: LlmSupplierReview | null,
+  searchOnlyEvidence = false,
 ): Confidence {
+  // Search-result evidence is useful but weaker than a fetched listing.
+  // Never label it "high" confidence on its own.
+  if (searchOnlyEvidence) return "medium";
+
   let score = 0;
   if (offer.url) score += 1;
   if (evidence.listingReachable) score += 1;

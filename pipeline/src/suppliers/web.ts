@@ -202,8 +202,13 @@ export function cleanSupplierTitle(value: string): string {
       .replace(/wholesale/gi, "")
       .replace(/factory\s*price/gi, "")
       .replace(/high\s*quality/gi, "")
+      .replace(/non-?toxic/gi, "")
+      .replace(/safety|certified|medical|durable|premium/gi, "")
       .replace(/20(2[4-9]|3[0-9])/g, "")
       .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, "")
+      .replace(/,\s*,/g, ",")
+      .replace(/\b(a|an|the)\s+,/gi, "$1")
+      .replace(/^[\s,]+|[\s,]+$/g, "")
       .replace(/\s{2,}/g, " ")
       .trim(),
   );

@@ -56,7 +56,7 @@ function initialCopy(trend: Trend, title: string, categoryLabel: string): Pick<P
     description: [
       `"${trend.title}" is a signal worth checking. ${reason} Here is the product behind it.`,
       `A useful upgrade for everyday ${categoryLabel.toLowerCase()} — easy to use, easy to store, and priced for South Africa. We check the supplier, the landed cost, and the delivery window before it goes live.`,
-      `Ships from an overseas supplier to South Africa in an estimated ${config.legal.deliveryEstimate}. Import fees and duties may apply. ${config.legal.returnsDays}-day returns on unused items.`,
+      `Ships from an overseas supplier to South Africa. ${config.legal.deliveryEstimate.charAt(0).toUpperCase()}${config.legal.deliveryEstimate.slice(1)}. Import fees and duties may apply. ${config.legal.returnsDays}-day returns on unused items.`,
     ],
     bullets: category.bullets,
     seo: {
@@ -143,7 +143,13 @@ export async function researchStage(inputTrends?: Trend[]): Promise<Product[]> {
       currency: "ZAR",
       images: supplier.images,
       category: category.id,
-      tags: [category.label, ...trend.keywords.slice(0, 4), "South Africa", "trending"],
+      tags: Array.from(
+        new Set([category.label, ...trend.keywords.slice(0, 4), "South Africa"]),
+      ).filter(
+        (tag) =>
+          !/^(trending|viral|tiktok)$/i.test(tag) &&
+          !/toxic|safe|certified|medical|durable|quality/i.test(tag),
+      ),
       trend: {
         id: trend.id,
         title: trend.title,
@@ -176,7 +182,7 @@ export async function researchStage(inputTrends?: Trend[]): Promise<Product[]> {
 
     log(
       "research",
-      `Draft "${title}" → R${product.priceZar}`,
+      `${product.status === "published" ? "Published" : "Draft"} "${title}" → R${product.priceZar}`,
       `${supplier.supplier} · cost R${supplier.costZar} + R${supplier.shippingZar} · ${supplier.confidence}`,
     );
   }

@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-11T11:51:36.052Z",
+  "trend": {
+    "id": "t_033bf0a635",
+    "title": "HOT Electric Milk Frother + Egg Beater Wireless Type-C Charging 3 Speeds Mini Handheld…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78,
+    "keywords": [
+      "hot",
+      "electric",
+      "milk",
+      "frother",
+      "egg",
+      "beater",
+      "wireless",
+      "type"
+    ],
+    "query": "hot electric milk frother",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256807464852431.html",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-10T19:55:59.997Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "HOT Electric Milk Frother + Egg Beater Wireless Type-C Charging 3 Speeds Mini Handheld…",
+        "url": "https://www.aliexpress.com/item/3256807464852431.html",
+        "traffic": "10000 sold",
+        "score": 78
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "hot electric milk frother",
+    "url": "",
+    "images": [],
+    "costZar": 255,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

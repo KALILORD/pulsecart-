@@ -19,9 +19,9 @@ import { getConfig, getFeaturedProduct, getProducts, getTrendRadar } from "@/lib
 import { formatZar, trendSourceLabel } from "@/lib/format";
 
 export const metadata: Metadata = {
-  title: "PulseCart — What's trending. Delivered.",
+  title: "PulseCart — What actually works. Delivered.",
   description:
-    "South Africa's trend-driven store. We spot what the internet is talking about, find the product behind it, and deliver it to your door.",
+    "South Africa's problem-solving store. We scan for useful, affordable and seasonal finds, check the real supplier, and deliver overseas goods to your door in an estimated 10–18 working days. Import fees may apply.",
   alternates: { canonical: "/" },
 };
 

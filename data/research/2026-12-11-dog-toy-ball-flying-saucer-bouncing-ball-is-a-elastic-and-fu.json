@@ -1,0 +1,520 @@
+{
+  "generatedAt": "2026-12-11T11:51:36.052Z",
+  "trend": {
+    "id": "t_b06b3df78b",
+    "title": "Dog Toy Ball, Nontoxic Bite Resistant Toy Ball for Pet Dogs Puppy Cat, Dog Pet Food…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78.7,
+    "keywords": [
+      "dog",
+      "toy",
+      "ball",
+      "nontoxic",
+      "bite",
+      "resistant",
+      "toy",
+      "ball"
+    ],
+    "query": "dog toy ball nontoxic",
+    "category": "pets",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170804768:12000039691601991&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "20000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-10T19:55:59.997Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Dog Toy Ball, Nontoxic Bite Resistant Toy Ball for Pet Dogs Puppy Cat, Dog Pet Food…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170804768:12000039691601991&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "20000 sold",
+        "score": 78.7
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Flying Saucer Bouncing Ball Durable Elastic Fun Dog Toy for Outdoor Exercise Activities Pet Interactive Play Safe Non Toxic",
+      "url": "https://www.aliexpress.com/item/1005013744395887.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S9c11be4c1f8448748e434fb5bb6c3dc2g.jpg"
+      ],
+      "costZar": 216,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-11T11:51:38.074Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Dog TPR Glow Ball 3 Color Flashing Elastic Teeth Cleaning Anti Choke Training Interactive Pet Toy Safe Chew Resistant Non Toxic",
+      "url": "https://www.aliexpress.com/item/1005010572851118.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S54a235229611479980133d2ae2231b07V.jpg"
+      ],
+      "costZar": 54,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-11T11:51:38.115Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Dog Toy Ball Nontoxic Bite Resistant Toy Ball for Small Dogs Interactive Elasticity Puppy Chew Toy Tooth Cleaning Rubber Food",
+      "url": "https://www.aliexpress.com/item/1005012667180273.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sdd38e83c11f54471bb07e1569d84490fR.jpg"
+      ],
+      "costZar": 53,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-11T11:51:38.116Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Dog Toy Ball Flying Saucer Bouncing Ball Is A Durable, Elastic and Fun Dog Pet Toy Suitable for Outdoor Activities and Exercise",
+      "url": "https://www.aliexpress.com/item/1005013254285687.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S378dbeb2c77d4800a2717d319705373fD.jpg"
+      ],
+      "costZar": 166,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-11T11:51:38.117Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Dog Toy Ball Interactive Elasticity Puppy Chew Toy Nontoxic Bite Resistant Dog Pet Food Treat Feeder Chew Tooth Cleaning Ball",
+      "url": "https://www.aliexpress.com/item/1005007724994603.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S1648dd50738a49d0b7001691f938dd9fH.jpg"
+      ],
+      "costZar": 160,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-11T11:51:38.115Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Pet Dog Squeaky Toys Ball Puppy Chew Toys Sound Pure Natural Non-toxic Rubber Outdoor Play Small Big Dog Funny Elasticity Ball",
+      "url": "https://www.aliexpress.com/item/1005010487385294.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Hc4e74e174bd9420b8846073880801301A.jpg"
+      ],
+      "costZar": 74,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-11T11:51:38.115Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Durable Dog Chew Toys Dog Squeaker for Aggressive Teeth Cleaning Non Toxic TPR Dog Toys Molar Bite Rubber Chew Ball Accessories",
+      "url": "https://www.aliexpress.com/item/1005004501075468.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S9304900c2bb944069584f5be64e5bd5eP.jpg"
+      ],
+      "costZar": 161,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-11T11:51:38.117Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Dog Toy Ball Flying Saucer Bouncing Ball Is A Durable, Elastic and Fun Dog Pet Toy Suitable for Outdoor Activities and Exercise",
+      "url": "https://www.aliexpress.com/item/1005008556211971.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S9734d624999c47fe967650095280e565o.png"
+      ],
+      "costZar": 26,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-11T11:51:38.117Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Interactive Dog Squeak Ball With Funny Expressions Soft Non-Toxic Latex Chew Toy Teeth Grinding Playtime Gift For Dogs",
+      "url": "https://www.aliexpress.com/item/1005012700167354.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S0f520545e6824b23a35e388f9cf57f67c.jpg"
+      ],
+      "costZar": 64,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-11T11:51:38.105Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Latex Squeaky Dog Chew Toy Non-Toxic Interactive Ball for Small Big Dogs Teeth Cleaning Fun Football Soccer Volleyball Pet Toys",
+      "url": "https://www.aliexpress.com/item/1005012426007764.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S62045d7c6e3e4afa9721bf66039a6a14X.jpg"
+      ],
+      "costZar": 161,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-11T11:51:38.488Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Interactive Dog Squeak Ball With Funny Expressions Soft Non-Toxic Latex Chew Toy Teeth Grinding Playtime Gift For Dogs",
+      "url": "https://www.aliexpress.com/item/1005012864403936.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sded04f5ed3774886aada51d41bed5637S.jpg"
+      ],
+      "costZar": 61,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-11T11:51:38.125Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Dog Toy Ball Flying Saucer Bouncing Ball Is A Durable, Elastic and Fun Dog Pet Toy Suitable for Outdoor Activities and Exercise",
+      "url": "https://www.aliexpress.com/item/1005013658226703.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sa1c1fbed5cb4496aa2e11845b83b4f7fn.jpg"
+      ],
+      "costZar": 35,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-11T11:51:38.116Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Dog Toy Ball Flying Saucer Bouncing Ball Is A Durable, Elastic and Fun Dog Pet Toy Suitable for Outdoor Activities and Exercise",
+    "url": "https://www.aliexpress.com/item/1005008556211971.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S9734d624999c47fe967650095280e565o.png"
+    ],
+    "costZar": 26,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-11T11:51:38.117Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R91).",
+  "localLeads": []
+}
