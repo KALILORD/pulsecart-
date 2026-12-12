@@ -1,0 +1,187 @@
+{
+  "generatedAt": "2026-12-12T19:53:17.584Z",
+  "trend": {
+    "id": "t_925a99b334",
+    "title": "Gadget Cool Sleep Mask Bluetooth 5.3 Sleep Mask Headphones, Wireless Music Sleeping Eye…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 82.52149919673393,
+    "keywords": [
+      "gadget",
+      "cool",
+      "sleep",
+      "mask",
+      "bluetooth",
+      "sleep",
+      "mask",
+      "headphones"
+    ],
+    "query": "gadget cool sleep mask",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012730388812:12000059163329917&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "304 sold",
+    "eligible": true,
+    "observedAt": "2026-12-12T19:53:05.342Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Gadget Cool Sleep Mask Bluetooth 5.3 Sleep Mask Headphones, Wireless Music Sleeping Eye…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012730388812:12000059163329917&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "304 sold",
+        "score": 82.52149919673393
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Eye Mask for Sleeping 3D Contoured Cup Blindfold Concave Molded Night Sleep Mask Block Out Light with Women Men",
+      "url": "https://www.aliexpress.com/item/3256811494890730.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Scbd916b59af84e2cbad30e288cc2692fL.jpg"
+      ],
+      "costZar": 75,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-12T19:53:22.456Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Sleep Mask 3D Sleep Eye Mask +1 Pairs Earplugs Blackout Light And Noise Reduce For Travel Napping Yoga Blindfold Sleeping Aid Slaapmasker",
+      "url": "https://www.aliexpress.com/item/3256813605949344.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S6d556000755a4d1587e10dab046f7b5br.jpg"
+      ],
+      "costZar": 96,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-12T19:53:22.513Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Sleep Mask 3D Sleep Mask Sleep Block Out Light Skin-friendly,breathable Eye Mask Built-in gravity beads to help you relax and fall asleep",
+      "url": "https://www.aliexpress.com/item/3256813418951783.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S03ebd6a693b84a008c6f3e3c9e15b511i.jpg"
+      ],
+      "costZar": 243,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-12T19:53:22.398Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Eye Mask for Sleeping 3D Contoured Cup Blindfold Concave Molded Night Sleep Mask Block Out Light with Women Men",
+    "url": "https://www.aliexpress.com/item/3256811494890730.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Scbd916b59af84e2cbad30e288cc2692fL.jpg"
+    ],
+    "costZar": 75,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-12T19:53:22.456Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R140).",
+  "localLeads": []
+}
