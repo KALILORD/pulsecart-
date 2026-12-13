@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-13T19:17:09.353Z",
+  "trend": {
+    "id": "t_3f5829f5e4",
+    "title": "200/300/500ml Oil Spray Bottle BBQ Cooking Olive Oil Sprayer Plastic Baking Oil Spray…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81,
+    "keywords": [
+      "500ml",
+      "oil",
+      "spray",
+      "bottle",
+      "bbq",
+      "cooking",
+      "olive",
+      "oil"
+    ],
+    "query": "500ml oil spray bottle",
+    "category": "kitchen",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006879297714:12000038602032693&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "100000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-13T19:16:57.658Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "200/300/500ml Oil Spray Bottle BBQ Cooking Olive Oil Sprayer Plastic Baking Oil Spray…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006879297714:12000038602032693&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "100000 sold",
+        "score": 81
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "500ml oil spray bottle",
+    "url": "",
+    "images": [],
+    "costZar": 260,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
