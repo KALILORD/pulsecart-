@@ -1,0 +1,533 @@
+{
+  "generatedAt": "2026-12-14T21:16:28.588Z",
+  "trend": {
+    "id": "t_6a3556c8df",
+    "title": "Creative Silicone Phone Stand - Flexible Foldable Transformable Desk Tablet Laptop…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 84,
+    "keywords": [
+      "creative",
+      "silicone",
+      "phone",
+      "stand",
+      "flexible",
+      "foldable",
+      "transformable",
+      "desk"
+    ],
+    "query": "Creative Silicone Phone Stand",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012474801773:12000058472237803&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-14T21:16:14.801Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Creative Silicone Phone Stand - Flexible Foldable Transformable Desk Tablet Laptop…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012474801773:12000058472237803&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "10000 sold",
+        "score": 84
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Creative Silicone Phone Stand - Flexible Foldable Transformable Desk Tablet Laptop Holder Travel Accessory",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012474801773:12000058472237803&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S70bf1459ade547e1a0c701c33d631981s.png"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed",
+        "llm: Listing text contains a mixed feed of unrelated products."
+      ],
+      "reviewedAt": "2026-12-14T21:16:32.343Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "360 Rotatable Silicone Pull Type Phone Holder for Bike Motorcycle, Safe Mount for All Smartphones Cycling Stand",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007170755863:12000039691988616&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S9d082541bcb84ad6b6095bcecdb487c32.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed",
+        "safety/quality claims present in listing; NOT independently verified",
+        "llm: Safety claim 'Safe Mount' is present but unverified in text."
+      ],
+      "reviewedAt": "2026-12-14T21:16:38.531Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "MagSafe Phone Grip Dual-Fold Silicone Loop Stand for iPhone Dual-Fold Hinge Times Phone Ring Holder Kickstand Silicone Loop",
+      "url": "https://www.aliexpress.com/item/3256812924618054.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S2437cbf20f3b418a82123ef7264fb1abD.jpg"
+      ],
+      "costZar": 76,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Title claims cannot be substantiated without listing text"
+      ],
+      "reviewedAt": "2026-12-14T21:16:34.216Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Silicone Double Sided Suction Cup Phone Holder Universal Strong Grip Hands-Free Mount Portable Selfie Stand Bracket for Mirror",
+      "url": "https://www.aliexpress.com/item/3256810162512193.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S0d007c8ed81b44fdbc0d05d4f922864f5.jpg"
+      ],
+      "costZar": 42,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so title claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-14T21:16:39.026Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Silicone Suction Phone Holder with 48 Sticky Pads, Reusable Anti-Slip Universal Phone Stand",
+      "url": "https://www.aliexpress.com/item/3256813297653096.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S2f5330976df34670b9cc7abfad2b9fdbL.png"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so title claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-14T21:16:33.885Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Creative Silicone Phone Stand - Flexible Folding Convertible Stand for Tablets, Laptops, Phone Stand Holder Travel Accessories",
+      "url": "https://www.aliexpress.com/item/3256812484029687.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S5ce1e68923b348be976f8093cd8f0a83Q.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so title claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-14T21:16:34.403Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Phone Stand Coca-Cola Co-branded Universal Adjustable Phone Holder Cute Shape Desktop Cell Phone Stand",
+      "url": "https://www.aliexpress.com/item/3256813546131956.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S49b2aeaef4604eb085d58e064021a9c1g.jpg"
+      ],
+      "costZar": 621,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Coca-Cola co-branding and universal adjustable features unverified"
+      ],
+      "reviewedAt": "2026-12-14T21:16:35.240Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Multi-Angle Silicone Phone Stand Multi-Functional Universal Adjustable Phone Stand Creative Non-Slip Base Foldable Phone Stand",
+      "url": "https://www.aliexpress.com/item/3256812885896983.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sed029a93bc64482d83a673684f18e4dfZ.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to support title claims"
+      ],
+      "reviewedAt": "2026-12-14T21:16:38.839Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Foldable Distort Phone Bracket Silicone Desktop Holder Portable Adjustable Polymorph Stand for Phone Tablet Laptop",
+      "url": "https://www.aliexpress.com/item/3256812978961730.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sef9b7faab82b465ebc3e6d82363e64fds.png"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved",
+        "llm: Cannot verify product features against title claims"
+      ],
+      "reviewedAt": "2026-12-14T21:16:33.502Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Universal Bicycle Mobile Phone Holder 360 Rotating Silicone Bike GPS Clip Mount Baby Stroller Stand Motorcycle Handlebar Bracket",
+      "url": "https://www.aliexpress.com/item/3256812860348825.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S562c6eea556e46b5af9b06aaeb1f5fd8X.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so title claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-14T21:16:34.657Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Phone Stand Coca-Cola T14 Coke Can Lid Shape Phone Holder, Portable Adjustable Desktop Cell Phone Stand Universal Smartphone Mount",
+      "url": "https://www.aliexpress.com/item/3256813563869653.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S34eeb21761144b8689abeee29c59999f3.jpg"
+      ],
+      "costZar": 879,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to support title claims",
+        "llm: Universal and portable claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-14T21:16:34.769Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Ultra Long Foldable Silicone Phone Stand with Adjustable Suction Cup Base Anti-Slip Mobile Bracket for All Device Shapes",
+      "url": "https://www.aliexpress.com/item/3256813274256476.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S669b9a03bcb1476d8e6d43d1c3880c93W.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Cannot verify ultra long, foldable, and suction cup features"
+      ],
+      "reviewedAt": "2026-12-14T21:16:34.424Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Creative Silicone Phone Stand - Flexible Foldable Transformable Desk Tablet Laptop Holder Travel Accessory",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012474801773:12000058472237803&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S70bf1459ade547e1a0c701c33d631981s.png"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "unknown",
+    "local": false,
+    "verified": false,
+    "needsReview": true,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "no declared origin found; country not guaranteed",
+      "llm: Listing text contains a mixed feed of unrelated products."
+    ],
+    "reviewedAt": "2026-12-14T21:16:32.343Z"
+  },
+  "decision": "Saved as draft (high confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

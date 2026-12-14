@@ -1,0 +1,187 @@
+{
+  "generatedAt": "2026-12-14T21:16:28.588Z",
+  "trend": {
+    "id": "t_961ffecbf8",
+    "title": "Painless Eyebrow Shaver Set for Beginners, Curved Razor & Scissors with Comb, Easy Use…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81.38632997712426,
+    "keywords": [
+      "painless",
+      "eyebrow",
+      "shaver",
+      "set",
+      "beginners",
+      "curved",
+      "razor",
+      "scissors"
+    ],
+    "query": "painless eyebrow shaver set",
+    "category": "lifestyle",
+    "url": "https://www.aliexpress.com/item/3256811841835067.html",
+    "traffic": "3000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-14T21:16:14.801Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Painless Eyebrow Shaver Set for Beginners, Curved Razor & Scissors with Comb, Easy Use…",
+        "url": "https://www.aliexpress.com/item/3256811841835067.html",
+        "traffic": "3000 sold",
+        "score": 81.38632997712426
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "4 in 1 Eyebrow Trimmer Set for Beginners Safe Curved Razor Scissors Comb Grooming Kit Portable Brow Shaper",
+      "url": "https://www.aliexpress.com/item/3256813428939507.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S5f4e823771a748a69350227995bb82e2M.jpg"
+      ],
+      "costZar": 133,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-14T21:16:40.564Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Painless Eyebrow 2026 New Electric Facial Hair Remover for Women Painless Eyebrow Trimmer Upper Lip Chin Bikini Portable Hair Removal Device",
+      "url": "https://www.aliexpress.com/item/3256810270278258.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sbe761bc7259541bda3fa74866efb7b7eE.jpg"
+      ],
+      "costZar": 90,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-14T21:16:40.551Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Beauty Face Eye Shaper Shaver Stainless Steel Blades Makeup Tools 3Pcs/Set Pink Folding Eyebrow Trimmer Armpit Hair Razor",
+      "url": "https://www.aliexpress.com/item/3256811736765602.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sbd7ec63e33e44d61a744f825b18e6a2bG.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-14T21:16:40.638Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Beauty Face Eye Shaper Shaver Stainless Steel Blades Makeup Tools 3Pcs/Set Pink Folding Eyebrow Trimmer Armpit Hair Razor",
+    "url": "https://www.aliexpress.com/item/3256811736765602.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sbd7ec63e33e44d61a744f825b18e6a2bG.jpg"
+    ],
+    "costZar": 19,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-14T21:16:40.638Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R84).",
+  "localLeads": []
+}
