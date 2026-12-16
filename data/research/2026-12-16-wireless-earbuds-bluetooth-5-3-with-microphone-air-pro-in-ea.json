@@ -1,0 +1,181 @@
+{
+  "generatedAt": "2026-12-16T00:34:08.117Z",
+  "trend": {
+    "id": "t_c404dd3ee1",
+    "title": "2026 Air Pro Wireless Bluetooth Earphones TWS Headset HiFi Earbuds Noise Reduction…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 84,
+    "keywords": [
+      "air",
+      "pro",
+      "wireless",
+      "bluetooth",
+      "earphones",
+      "tws",
+      "headset",
+      "hifi"
+    ],
+    "query": "air pro wireless bluetooth",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256808575841712.html",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-16T00:33:56.011Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "2026 Air Pro Wireless Bluetooth Earphones TWS Headset HiFi Earbuds Noise Reduction…",
+        "url": "https://www.aliexpress.com/item/3256808575841712.html",
+        "traffic": "10000 sold",
+        "score": 84
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Air Pro Wireless Earphone Bluetooth Headsets Noise Cancellation Wireless Charging TWS Earbuds Stereo TWS Headset HiFi Earbuds",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013484063553:12000061245877058&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S6eb8052c75f24febaaf7e3f051b78c7aW.jpg"
+      ],
+      "costZar": 59,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [
+        "llm: Listing contains generic e-commerce promotional text mixed with unrelated product snippets."
+      ],
+      "reviewedAt": "2026-12-16T00:34:11.105Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Wireless Earbuds Bluetooth 5.3 With Microphone, Air Pro In-ear Sports Waterproof TWS Earphones, Bluetooth Hands-Free Headset",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012700245929:12000059088443029&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S011b38c5be0d438b81e3716d5eb98e0fb.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-16T00:34:14.730Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Air Wireless Ultra-Thin Sports Headphones Wireless Sports Headband Headphones with Ultra-Thin HD Stereo Speakers, for Sleeping,Workout,Jogging,Yoga,Insomnia, Air Travel",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012725118594:12000059192474714&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S51bfcf0356604eacb4b801bb066cbcb8c.png"
+      ],
+      "costZar": 76,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-16T00:34:13.441Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Wireless Earbuds Bluetooth 5.3 With Microphone, Air Pro In-ear Sports Waterproof TWS Earphones, Bluetooth Hands-Free Headset",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012700245929:12000059088443029&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S011b38c5be0d438b81e3716d5eb98e0fb.jpg"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-16T00:34:14.730Z"
+  },
+  "decision": "Published automatically (high confidence, landed R71).",
+  "localLeads": []
+}

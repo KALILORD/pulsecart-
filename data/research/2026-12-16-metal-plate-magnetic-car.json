@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-16T00:34:08.117Z",
+  "trend": {
+    "id": "t_db334e1793",
+    "title": "Metal Plate For Magnetic Car Phone Holder Universal Iron Sheet Disk Sticker Mount Mobile…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81.9,
+    "keywords": [
+      "metal",
+      "plate",
+      "magnetic",
+      "car",
+      "phone",
+      "holder",
+      "universal",
+      "iron"
+    ],
+    "query": "metal plate magnetic car",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006982507966:12000038936042159&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "40000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-16T00:33:56.011Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Metal Plate For Magnetic Car Phone Holder Universal Iron Sheet Disk Sticker Mount Mobile…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006982507966:12000038936042159&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "40000 sold",
+        "score": 81.9
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "metal plate magnetic car",
+    "url": "",
+    "images": [],
+    "costZar": 255,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
