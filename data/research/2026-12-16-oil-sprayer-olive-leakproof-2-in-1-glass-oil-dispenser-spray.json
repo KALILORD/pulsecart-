@@ -1,0 +1,331 @@
+{
+  "generatedAt": "2026-12-16T15:30:17.104Z",
+  "trend": {
+    "id": "t_a64a1ad618",
+    "title": "470 ML Oil Sprayer for Cooking, 2-in-1 Olive Oil Dispenser and Oil Bottle with Stickers…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81,
+    "keywords": [
+      "oil",
+      "sprayer",
+      "cooking",
+      "olive",
+      "oil",
+      "dispenser",
+      "oil",
+      "bottle"
+    ],
+    "query": "oil sprayer cooking olive",
+    "category": "kitchen",
+    "url": "https://www.aliexpress.com/item/3256809702790434.html",
+    "traffic": "20000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-16T15:30:06.145Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "470 ML Oil Sprayer for Cooking, 2-in-1 Olive Oil Dispenser and Oil Bottle with Stickers…",
+        "url": "https://www.aliexpress.com/item/3256809702790434.html",
+        "traffic": "20000 sold",
+        "score": 81
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "2 in 1 Electric Oil Sprayer Dispenser Olive Oil Misting Spray Stream Jet 260ml Glass Bottle for Cooking Baking BBQ Rechargeable",
+      "url": "https://www.aliexpress.com/item/3256809848833853.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3944b7c323864bd6b78b9bc87e2d8885I.jpg"
+      ],
+      "costZar": 586,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-16T15:30:29.646Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Oil Sprayer Cooking Olive Oil Dispenser,Sprayer for Cooking 2 in 1- Spray and Pour,Dark Green Glass Oil Bottlewith Stickers,16oz/470ml Oil Sprayer",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009923686317:12000050588921192&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S6d9ee7baf36b4e6a8375e288ca4bb7c32.jpg"
+      ],
+      "costZar": 59,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-16T15:30:30.316Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Olive Oil Dispenser,Sprayer for Cooking 2 in 1- Spray and Pour,Dark Green Glass Oil Bottlewith Stickers,16oz/470ml Oil Sprayer",
+      "url": "https://www.aliexpress.com/item/3256813566948205.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sf38be2b49d0b4a478240a4729a7a3e47n.jpg"
+      ],
+      "costZar": 156,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-16T15:30:36.244Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Oil Sprayer for Cooking 100ml Refillable Bottom Nozzle Olive Oil Mister PP Food-Grade Portion Control for Air Fryer Salad BBQ",
+      "url": "https://www.aliexpress.com/item/3256813521681868.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S664db908b18d4b3ca2453aa1a0a0ff17L.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-16T15:30:29.439Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Oil Sprayer Olive Leakproof 2-in-1 Glass Oil Dispenser & Sprayer - 16oz/470ml Leakproof Olive Oil Sprayer Bottle for Cooking, Air Fryer, BBQ, Baking, Salad",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009030983170:12000047646779953&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sb7e6b9756d984493afe858447eaed036F.png"
+      ],
+      "costZar": 41,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [
+        "llm: Listing text contains unrelated product data and promotional items."
+      ],
+      "reviewedAt": "2026-12-16T15:30:31.407Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Glass Oil Sprayer for Cooking Olive Spray Mister for Salad BBQ Kitchen Gadgets Accessories Baking for Empty",
+      "url": "https://www.aliexpress.com/item/3256808683580895.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S8181f4ca11ba4664aa69f0f2ae627476X.jpg"
+      ],
+      "costZar": 110,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-16T15:30:29.675Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Oil Sprayer Olive BBQ Baking Olive Oil Spray Bottle 304 Stainless Steel Oil Spray Bottle Vinegar Spray Bottles BQ Sprayer Seasoning Bottle Kitche",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007240895017:12000039919388057&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sc9192f23be304075bed479b31df0f077n.png"
+      ],
+      "costZar": 59,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-16T15:30:30.027Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Oil Sprayer Olive Leakproof 2-in-1 Glass Oil Dispenser & Sprayer - 16oz/470ml Leakproof Olive Oil Sprayer Bottle for Cooking, Air Fryer, BBQ, Baking, Salad",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009030983170:12000047646779953&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sb7e6b9756d984493afe858447eaed036F.png"
+    ],
+    "costZar": 41,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [
+      "llm: Listing text contains unrelated product data and promotional items."
+    ],
+    "reviewedAt": "2026-12-16T15:30:31.407Z"
+  },
+  "decision": "Published automatically (high confidence, landed R106).",
+  "localLeads": []
+}
