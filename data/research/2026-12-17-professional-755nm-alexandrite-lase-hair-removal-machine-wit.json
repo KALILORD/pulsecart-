@@ -1,0 +1,113 @@
+{
+  "generatedAt": "2026-12-17T11:06:21.688Z",
+  "trend": {
+    "id": "t_666bc0b6e7",
+    "title": "Beauty Professional 755nm Alexandrite Lase Hair Removal Machine with DCD Cryogen Cooling…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 82.27145380850564,
+    "keywords": [
+      "beauty",
+      "professional",
+      "755nm",
+      "alexandrite",
+      "lase",
+      "hair",
+      "removal",
+      "machine"
+    ],
+    "query": "beauty professional 755nm alexandrite",
+    "category": "beauty",
+    "url": "https://www.aliexpress.com/item/3256812938739660.html",
+    "traffic": "9000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-17T11:06:10.227Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Beauty Professional 755nm Alexandrite Lase Hair Removal Machine with DCD Cryogen Cooling…",
+        "url": "https://www.aliexpress.com/item/3256812938739660.html",
+        "traffic": "9000 sold",
+        "score": 82.27145380850564
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Professional 755nm Alexandrite Lase Hair Removal Machine with DCD Cryogen Cooling Device for Beauty Salon",
+      "url": "https://www.aliexpress.com/item/3256812938739660.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S62a3835698514087aceacf9796763b9ez.png"
+      ],
+      "costZar": 19100,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-17T11:06:24.810Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Professional 755nm Alexandrite Lase Hair Removal Machine with DCD Cryogen Cooling Device for Beauty Salon",
+    "url": "https://www.aliexpress.com/item/3256812938739660.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S62a3835698514087aceacf9796763b9ez.png"
+    ],
+    "costZar": 19100,
+    "shippingZar": 0,
+    "deliveryDays": [
+      7,
+      14
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-17T11:06:24.810Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R19100).",
+  "localLeads": []
+}

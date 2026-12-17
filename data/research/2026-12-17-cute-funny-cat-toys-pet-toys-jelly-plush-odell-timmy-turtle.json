@@ -1,0 +1,150 @@
+{
+  "generatedAt": "2026-12-17T11:06:21.688Z",
+  "trend": {
+    "id": "t_00665173fa",
+    "title": "13cm Original Jelly New York Restaurant Muffin Doll Cat And Dog Play Interactive…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81.48632997712426,
+    "keywords": [
+      "13cm",
+      "original",
+      "jelly",
+      "york",
+      "restaurant",
+      "muffin",
+      "doll",
+      "cat"
+    ],
+    "query": "13cm original jelly york",
+    "category": "pets",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009882159474:12000060959484635&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "3000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-17T11:06:10.227Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "13cm Original Jelly New York Restaurant Muffin Doll Cat And Dog Play Interactive…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009882159474:12000060959484635&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "3000 sold",
+        "score": 81.48632997712426
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Super Cute Duffy and Friends Jelly Summer Series Duffy Plush Toy - Collectible Souvenir Gift",
+      "url": "https://www.aliexpress.com/item/3256812373186972.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S2b18b802b52b42e3bec695fecb6a50eav.jpg"
+      ],
+      "costZar": 1354,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-17T11:06:26.577Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Cute Funny Cat toys Pet toys Jelly plush ​Odell Timmy Turtle Birthday Christmas gifts Holiday gifts",
+      "url": "https://www.aliexpress.com/item/3256813608185811.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sebcdfc22ccb645cbac1dace5efbe5ad0z.jpg"
+      ],
+      "costZar": 430,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-17T11:06:26.572Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Cute Funny Cat toys Pet toys Jelly plush ​Odell Timmy Turtle Birthday Christmas gifts Holiday gifts",
+    "url": "https://www.aliexpress.com/item/3256813608185811.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sebcdfc22ccb645cbac1dace5efbe5ad0z.jpg"
+    ],
+    "costZar": 430,
+    "shippingZar": 0,
+    "deliveryDays": [
+      7,
+      14
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-17T11:06:26.572Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R430).",
+  "localLeads": []
+}

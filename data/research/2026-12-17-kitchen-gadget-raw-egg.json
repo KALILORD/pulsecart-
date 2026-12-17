@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-17T11:06:21.688Z",
+  "trend": {
+    "id": "t_ff4d21bcc3",
+    "title": "Kitchen Gadget for Raw Egg 1/2pcs Multifunctional Egg Shell Opener Handheld Egg Cracker…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78.37302599466784,
+    "keywords": [
+      "kitchen",
+      "gadget",
+      "raw",
+      "egg",
+      "2pcs",
+      "multifunctional",
+      "egg",
+      "shell"
+    ],
+    "query": "kitchen gadget raw egg",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256809729628313.html",
+    "traffic": "494 sold",
+    "eligible": true,
+    "observedAt": "2026-12-17T11:06:10.227Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Kitchen Gadget for Raw Egg 1/2pcs Multifunctional Egg Shell Opener Handheld Egg Cracker…",
+        "url": "https://www.aliexpress.com/item/3256809729628313.html",
+        "traffic": "494 sold",
+        "score": 78.37302599466784
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "kitchen gadget raw egg",
+    "url": "",
+    "images": [],
+    "costZar": 255,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
