@@ -1,0 +1,534 @@
+{
+  "generatedAt": "2026-12-18T10:40:29.203Z",
+  "trend": {
+    "id": "t_8ce6ee4acd",
+    "title": "2 In 1 Sealer Cutter Multifunctional Mini Bag Sealer Portable Resealer Machine Handheld…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 84,
+    "keywords": [
+      "sealer",
+      "cutter",
+      "multifunctional",
+      "mini",
+      "bag",
+      "sealer",
+      "portable",
+      "resealer"
+    ],
+    "query": "sealer cutter multifunctional mini",
+    "category": "fashion",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012814746843:12000059434412812&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "20000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-18T10:40:18.036Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "2 In 1 Sealer Cutter Multifunctional Mini Bag Sealer Portable Resealer Machine Handheld…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012814746843:12000059434412812&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "20000 sold",
+        "score": 84
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "2-in-1 Mini Bag Sealer and Cutter, Rechargeable Heat Sealer for Chip Bags & Snacks, Portable Plastic Bag Resealer, Compact Heat Seal Machine for Food Freshness",
+      "url": "https://www.aliexpress.com/item/3256813609418939.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S9d7f5f4988a74cc381d644b0f14c060cK.png"
+      ],
+      "costZar": 66,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Title includes performance claims ('Rechargeable', '2-in-1') without supporting listing text"
+      ],
+      "reviewedAt": "2026-12-18T10:40:31.557Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "2pcs Mini Snack Bag Sealing Machine, Portable Heat Sealer Handheld Plastic Bag Sealer for Food Storage Snack Bags",
+      "url": "https://www.aliexpress.com/item/3256811755122030.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sa6906e2a890b4916a6fd9f2c8be6a5bfE.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so title claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-18T10:40:31.819Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Mini Bag Sealer and Cutter, 2-in-1 Rechargeable Heat Sealer for Chip Bags, Portable Plastic Bag Resealer for Snacks & Food Storage, Compact Handheld Heat Seal Machine Keeps Food Fresh",
+      "url": "https://www.aliexpress.com/item/3256813621809919.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S2bca747e6d8f4d9da4991a1b701f0395w.png"
+      ],
+      "costZar": 68,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not provided to verify product claims",
+        "llm: Cannot confirm rechargeable or 2-in-1 features without listing text"
+      ],
+      "reviewedAt": "2026-12-18T10:40:31.515Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Sealer Mini Plastic Bag Sealer Mini Heat Bag Sealing Machine 2 in 1 Heat Bag Sealer Food Packaging Sealing Machine Portable Bags Sealer",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009186418258:12000048233617485&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sb09b0aa40f834604bfffa802d00d6b13C.png"
+      ],
+      "costZar": 357,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed",
+        "llm: Listing text does not match the product title",
+        "llm: Listing text contains unrelated bundle products"
+      ],
+      "reviewedAt": "2026-12-18T10:40:32.255Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Vacuum Sealer Machine for Food, Automatic Food Sealer with Vacuum Seal & Seal Only Modes, Compact Kitchen Vacuum Packaging Machine for Meat, Snacks and Food Storage",
+      "url": "https://www.aliexpress.com/item/3256812512301501.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/A05677d016dd14397b493d88e059e2a84j.png"
+      ],
+      "costZar": 314,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved",
+        "llm: Title claims cannot be verified against empty listing text"
+      ],
+      "reviewedAt": "2026-12-18T10:40:31.342Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Portable Powerful Handheld Vacuum Sealer Machine with 12 Reusable Vacuum Bags, Compact Food Sealer for Meal Saver, Home Kitchen Food Storage, Travel Friendly",
+      "url": "https://www.aliexpress.com/item/3256813561930898.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S139ddccf00724ab5b271a2eb11a368bey.jpg"
+      ],
+      "costZar": 212,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved",
+        "llm: Title claims cannot be verified against empty listing text"
+      ],
+      "reviewedAt": "2026-12-18T10:40:31.503Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "2 In 1 Sealer Cutter Multifunctional Mini Bag Sealer Portable Resealer Machine Handheld Bag Sealing Machine for Plastic Bags",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012814746843:12000059434412812&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S6c33f38f5fe0474cb5eaba15555322ffF.jpg"
+      ],
+      "costZar": 24,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed",
+        "llm: Listing text does not match the product title",
+        "llm: Missing description for the specific bag sealer item"
+      ],
+      "reviewedAt": "2026-12-18T10:40:48.076Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Sealer Mini Plastic Bag Sealer Handheld Heat Bag Sealing Machine Rechargeable Food Packaging Thermal Sealer Portable Heat Sealer",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012616016989:12000058828379322&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S7f11b79f72e0459dbe6b275897705f51a.jpg"
+      ],
+      "costZar": 94,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed"
+      ],
+      "reviewedAt": "2026-12-18T10:40:31.967Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Portable Magnetic 2 In 1 Sealer Cutter,Multifunctional Mini Bag Sealer,Handheld Resealer Machine&Opening Machine for Plastic Bag",
+      "url": "https://www.aliexpress.com/item/3256813058443498.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S85e5ac87ca924940a03911f6e0413ca7K.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, unable to verify claims.",
+        "llm: Title claims portable, magnetic, 2-in-1 sealer, cutter, and resealer without supporting text."
+      ],
+      "reviewedAt": "2026-12-18T10:40:45.342Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Mini Handheld Plastic Bag Sealer With Built-in Battery Portable Food Bag Heat Sealer Machine Opening Machine Kitchen Gadgets",
+      "url": "https://www.aliexpress.com/item/3256813594700591.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3baed90989fe45c2a9579cec334cfcacC.png"
+      ],
+      "costZar": 62,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved",
+        "llm: Cannot verify claims from title against empty text"
+      ],
+      "reviewedAt": "2026-12-18T10:40:31.426Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Mini Magnetic Heat Bag Sealer Portable Handheld Plastic Snack Bag Sealing Cutter 2-in-1 Kitchen Food Storage Gadget",
+      "url": "https://www.aliexpress.com/item/3256812642455624.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S1b0e16d4984c4f06a49179834aacf005K.jpg"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Cannot verify Mini, Magnetic, Heat Bag Sealer, Portable, Handheld, Plastic Snack Bag Sealing Cutter, 2-in-1, Kitchen, Food Storage Gadget features without listing text"
+      ],
+      "reviewedAt": "2026-12-18T10:40:31.536Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Sealer Cutter Mini Heat Mini Bag Sealer 2 in 1 Rechargeable Bag Sealer Heat Seal With Cutter and Magnet Bag Resealer Machine for Plastic Bags Snack Bags",
+      "url": "https://www.aliexpress.com/item/3256808072110908.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S52381588188d46b89d43aff0cb0b8e88e.png"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims"
+      ],
+      "reviewedAt": "2026-12-18T10:40:31.486Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "2 In 1 Sealer Cutter Multifunctional Mini Bag Sealer Portable Resealer Machine Handheld Bag Sealing Machine for Plastic Bags",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012814746843:12000059434412812&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S6c33f38f5fe0474cb5eaba15555322ffF.jpg"
+    ],
+    "costZar": 24,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "unknown",
+    "local": false,
+    "verified": false,
+    "needsReview": true,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "no declared origin found; country not guaranteed",
+      "llm: Listing text does not match the product title",
+      "llm: Missing description for the specific bag sealer item"
+    ],
+    "reviewedAt": "2026-12-18T10:40:48.076Z"
+  },
+  "decision": "Saved as draft (high confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
