@@ -1,0 +1,109 @@
+{
+  "generatedAt": "2026-12-19T10:12:07.237Z",
+  "trend": {
+    "id": "t_db445c2474",
+    "title": "Wireless Adhesive LED Car Interior Ambient Light Remote Control Decor Auto Roof Foot…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 83.8,
+    "keywords": [
+      "wireless",
+      "adhesive",
+      "led",
+      "car",
+      "interior",
+      "ambient",
+      "light",
+      "remote"
+    ],
+    "query": "wireless adhesive led car",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256807539507745.html",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-19T10:11:56.265Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Wireless Adhesive LED Car Interior Ambient Light Remote Control Decor Auto Roof Foot…",
+        "url": "https://www.aliexpress.com/item/3256807539507745.html",
+        "traffic": "10000 sold",
+        "score": 83.8
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Motion Sensor Led Light 650mAH USB Rechargeable Automatic Induction Sensing Light Wireless Foot Lamp for Car Trunk Door",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013100931184:12000060246133733&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S1d1ba146c7ff42f292907a970d6122f1V.jpg"
+      ],
+      "costZar": 130,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-19T10:12:09.825Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Motion Sensor Led Light 650mAH USB Rechargeable Automatic Induction Sensing Light Wireless Foot Lamp for Car Trunk Door",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013100931184:12000060246133733&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S1d1ba146c7ff42f292907a970d6122f1V.jpg"
+    ],
+    "costZar": 130,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-19T10:12:09.825Z"
+  },
+  "decision": "Published automatically (high confidence, landed R195).",
+  "localLeads": []
+}
