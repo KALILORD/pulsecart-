@@ -1,0 +1,529 @@
+{
+  "generatedAt": "2026-12-20T10:16:03.622Z",
+  "trend": {
+    "id": "t_db94b4c1e5",
+    "title": "Pet Hair Removal Tool Reusable Static Removal Gloves, Double-Sided Grooming Gloves for…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81,
+    "keywords": [
+      "pet",
+      "hair",
+      "removal",
+      "tool",
+      "reusable",
+      "static",
+      "removal",
+      "gloves"
+    ],
+    "query": "pet hair removal tool",
+    "category": "beauty",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009054932666:12000047736086819&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "30000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-20T10:15:52.547Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Pet Hair Removal Tool Reusable Static Removal Gloves, Double-Sided Grooming Gloves for…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009054932666:12000047736086819&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "30000 sold",
+        "score": 81
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Reusable Pet Hair Remover Roller with Cleaning Base, Washable Double-Sided Fur Removal Tool for Sofa, Carpet, Bedding and Clothing, Blue",
+      "url": "https://www.aliexpress.com/item/3256813521279544.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/A3808332c365640c3b80b3af2119d0e48L.png"
+      ],
+      "costZar": 232,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-20T10:16:09.158Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Cat Hair Brush Pet Removal Gloves Double-Sided Pet Grooming Gloves Kitten Cleaning Tool Dog Deshedding Brush Pet Supplies",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009806969082:12000050236623668&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S0cf0902c0e7b42e0b9f81667cfa96f1cF.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed"
+      ],
+      "reviewedAt": "2026-12-20T10:16:06.831Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Long Handle Pet Hair Remover Brush, Double Sided Pet Fur Removal Tool with Mini Gap Brush for Dog Cat, Clean Carpet Sofa Bed Furniture Car Seat",
+      "url": "https://www.aliexpress.com/item/3256812972166046.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sc27a65b5d4074db5b5f49e6f0072a7a2I.jpg"
+      ],
+      "costZar": 96,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, making it impossible to support explicit title claims."
+      ],
+      "reviewedAt": "2026-12-20T10:16:09.102Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "New Pet Hair Remover Portable Washable Clothes Hair Dehairing Gloves Pet Cleaning Products Pet Accessories",
+      "url": "https://www.aliexpress.com/item/3256813555721760.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S2de2862468284623b95f1cf1594b1d12c.png"
+      ],
+      "costZar": 23,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so title claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-20T10:16:09.288Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Each Pack - 120 Sheets of Extra Sticky Dust Roller Replacement, 16/19/24cm Wide - Manual Pet Hair Remover for Furniture and Carp",
+      "url": "https://www.aliexpress.com/item/3256813069076821.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S43aec2cf0f194c8198c0e6de8fe06640i.png"
+      ],
+      "costZar": 106,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved",
+        "llm: Cannot verify claims from title against empty listing text"
+      ],
+      "reviewedAt": "2026-12-20T10:16:09.255Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Pet Hair Removal Glove Cat & Dog Reusable Electrostatic Pet Hair Remover Grooming Gloves for Couch,Furniture,Carpet,Car",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009508921550:12000049319174510&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S48d24d907c3c489d95c5b50c4ea87f552.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed"
+      ],
+      "reviewedAt": "2026-12-20T10:16:06.640Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Pet Hair Removal Tool Dematting Brush for Cats Dogs Hair Removal Comb Shedding Trimmer Needle Comb Pet Grooming Tool MMRYP07",
+      "url": "https://www.aliexpress.com/item/3256810108292749.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S7c2d8b999b1c40b7bc4671e6406c54e1B.jpg"
+      ],
+      "costZar": 136,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims."
+      ],
+      "reviewedAt": "2026-12-20T10:16:09.200Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "200/400 Sheets Super Lint Roller For Pet Hair Removal From Clothes, Carpets, Sofa Covers | Perfect Home Lint Removal Tool, With",
+      "url": "https://www.aliexpress.com/item/3256813537382898.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sa59445dbe13a4ca9ae0c924f74d2f8f4Q.jpg"
+      ],
+      "costZar": 129,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing",
+        "llm: Title claims 200/400 sheets and pet hair removal, but cannot be verified without listing text"
+      ],
+      "reviewedAt": "2026-12-20T10:16:09.239Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Double Sided Electrostatic Lint Brush Clothes Wool Cashmere Coat Pet Hair Remover Bed Sheet Quilt Carpet Cleaning Tool Reusable",
+      "url": "https://www.aliexpress.com/item/3256813625076702.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3b8d0dd027174e2fb8a5f644fc9de0ddV.jpeg"
+      ],
+      "costZar": 38,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-20T10:16:09.083Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Reusable Pet Hair Remover for Washing Machine Laundry Dogs Cats Fur Lint Dust Collector Dryer Cleaning Tool Household Laundry",
+      "url": "https://www.aliexpress.com/item/3256806675625330.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3d842a580c184d15b8612216a6e95768p.png"
+      ],
+      "costZar": 19,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not provided to verify title claims",
+        "llm: Title contains unverified functional claims"
+      ],
+      "reviewedAt": "2026-12-20T10:16:15.960Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Pet Hair Removal Electric Trimmer Waterproof Pet Shaver Dog Foot Shaver Cat Hair Removal Electric Clipper Local Trimmer Animal Hair Trimmer",
+      "url": "https://www.aliexpress.com/item/3256808206265182.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sfb5030e6b17745bfae168e1e4dca5f616.jpg"
+      ],
+      "costZar": 161,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing",
+        "llm: Title claims waterproof and electric trimmer features without supporting text"
+      ],
+      "reviewedAt": "2026-12-20T10:16:08.922Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Portable Manual Lint Roller Pet Hair Cleaner Fabric Shaver Brush for Sofa Clothes Carpet Fuzz Remover Cleaning Tool",
+      "url": "https://www.aliexpress.com/item/3256813461077089.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sdac09d5bbe7e487abdebf6760847dc6b9.png"
+      ],
+      "costZar": 43,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved",
+        "llm: Cannot verify title claims against empty listing text"
+      ],
+      "reviewedAt": "2026-12-20T10:16:09.262Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Cat Hair Brush Pet Removal Gloves Double-Sided Pet Grooming Gloves Kitten Cleaning Tool Dog Deshedding Brush Pet Supplies",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009806969082:12000050236623668&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S0cf0902c0e7b42e0b9f81667cfa96f1cF.jpg"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "unknown",
+    "local": false,
+    "verified": false,
+    "needsReview": true,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "no declared origin found; country not guaranteed"
+    ],
+    "reviewedAt": "2026-12-20T10:16:06.831Z"
+  },
+  "decision": "Saved as draft (high confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

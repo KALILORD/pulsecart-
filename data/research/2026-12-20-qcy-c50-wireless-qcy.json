@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-20T10:16:03.622Z",
+  "trend": {
+    "id": "t_b91210ce01",
+    "title": "QCY C50 Wireless QCY Crossky C50 Open Ear Wireless Earbuds Bluetooth 6.0 Comfort Clip On…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.3,
+    "keywords": [
+      "qcy",
+      "c50",
+      "wireless",
+      "qcy",
+      "crossky",
+      "c50",
+      "open",
+      "ear"
+    ],
+    "query": "qcy c50 wireless qcy",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256808898671503.html",
+    "traffic": "20000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-20T10:15:52.547Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "QCY C50 Wireless QCY Crossky C50 Open Ear Wireless Earbuds Bluetooth 6.0 Comfort Clip On…",
+        "url": "https://www.aliexpress.com/item/3256808898671503.html",
+        "traffic": "20000 sold",
+        "score": 79.3
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "qcy c50 wireless qcy",
+    "url": "",
+    "images": [],
+    "costZar": 255,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
