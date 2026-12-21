@@ -1,0 +1,534 @@
+{
+  "generatedAt": "2026-12-21T12:03:55.262Z",
+  "trend": {
+    "id": "t_58c73c5cc4",
+    "title": "expected january fuel price cuts",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 82.79588001734407,
+    "keywords": [
+      "expected",
+      "january",
+      "fuel",
+      "price",
+      "cuts"
+    ],
+    "query": "expected january fuel price cuts",
+    "event": "New January 2027 fuel price forecast for South Africa: smaller petrol cuts, diesel set for big drop",
+    "category": "lifestyle",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "500+",
+    "eligible": true,
+    "observedAt": "2026-12-21T12:03:43.939Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "expected january fuel price cuts",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "500+",
+        "score": 82.79588001734407
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "10 piece set, industrial grade 23 # carbon steel blade, daily paper cutting, DIY carving, | precision cutting",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010759386864:12000053416198459&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S34a58b677c504c32b5279a3179486197Q.jpg"
+      ],
+      "costZar": 24,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed"
+      ],
+      "reviewedAt": "2026-12-21T12:03:57.876Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Stainless Steel Box Cutter Knife ,Multi-Function Heavy All-Metal Craft Knife Bottle Opener/Ruler/Screw taglierino professionale",
+      "url": "https://www.aliexpress.com/item/3256805851441633.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S014e248025674a049029f71b815c4e8bu.jpg"
+      ],
+      "costZar": 51,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing",
+        "llm: Cannot verify title claims against empty text"
+      ],
+      "reviewedAt": "2026-12-21T12:03:57.073Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Deli Mini Retractable Utility Knife,Pocket Size SK5 High Carbon Steel Blade Carton Carboard Box Opener Tool Perfect for DIY",
+      "url": "https://www.aliexpress.com/item/3256809379552359.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S9c0bd006dbb94a869451e539aa45b589V.jpg"
+      ],
+      "costZar": 47,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to support title claims",
+        "llm: Cannot verify SK5 high carbon steel blade claim without listing text",
+        "llm: Cannot verify DIY suitability without listing text"
+      ],
+      "reviewedAt": "2026-12-21T12:03:57.172Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Deli 1/3 Pcs Utility Knife Set Multifunction Self-locking or Rebound Art Knife Sets Portable Office Home Courier Unboxing Knifes",
+      "url": "https://www.aliexpress.com/item/3256808529283112.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S5a37417c380e42e085a99337b13b85d7l.jpg"
+      ],
+      "costZar": 56,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-21T12:03:57.186Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Multi Utility Knife 9/18mm Retractable Snap-Off Pocket Knives, Black Carbon Steel Blades AutoLock Mini Box Cutter Package Opener",
+      "url": "https://www.aliexpress.com/item/3256806140795105.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S4185482d012349a9abcc9dfecb438c05b.jpg"
+      ],
+      "costZar": 31,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-21T12:03:57.167Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Deli Retractable Box Cutter 9mm 30 Degree Blade Utility Knife Carbon Steel Self-Locking Design Cutting Tools Wallpaper Carton",
+      "url": "https://www.aliexpress.com/item/3256803639366162.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S661c2bb046cd4b66ac9e389b5ded4cf3W.jpg"
+      ],
+      "costZar": 28,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing",
+        "llm: Cannot verify claims from title without listing text"
+      ],
+      "reviewedAt": "2026-12-21T12:03:57.101Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Refilling Nozzle Gun Automatic Cut off Fuel Refilling Nozzle Diesel Oil Dispensing Tool Fuel Transfer Oil Water Refueling Gun",
+      "url": "https://www.aliexpress.com/item/3256806989326275.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S188069fa0cd14e68b3e18e576d860e533.jpg"
+      ],
+      "costZar": 806,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-21T12:03:57.110Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "5 Pieces Universal 12V Car Fuel Saver Device – Plug & Play Gas Economizer for Cars, Trucks, SUVs, Vans – Enhance Fuel Flow & Engine Performance – Blue ABS Material",
+      "url": "https://www.aliexpress.com/item/3256813324293940.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S1d675148ddd04bbcb9691a7b5b24bfffC.jpg"
+      ],
+      "costZar": 225,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to support title claims",
+        "llm: Unverified performance claims in title",
+        "llm: Missing product details"
+      ],
+      "reviewedAt": "2026-12-21T12:03:57.161Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "1PC Fuel Saver Fuel Sync Device, Improve Fuel Economy, Save Gas, Car Fuel Saving Accessory for Vehicle Fuel Filling",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012095709244:12000057499285347&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S85d4f692325d4069a489e624be6985a5W.jpg"
+      ],
+      "costZar": 24,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "unknown",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "no declared origin found; country not guaranteed",
+        "llm: Listing text does not contain description for the fuel saver device",
+        "llm: Claims of fuel economy improvement cannot be verified from text"
+      ],
+      "reviewedAt": "2026-12-21T12:03:58.063Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "10-1PC Vehicle Gas Fuel Economizer Car Fuel Saver Oil Pressure Regulator Saving Gas Device Tool for Cars Trucks Auto Parts",
+      "url": "https://www.aliexpress.com/item/3256812085565352.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S67f20651aecc4353993930ad2eaea97eu.jpg"
+      ],
+      "costZar": 68,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to support title claims",
+        "llm: Unverified performance claims in title (Fuel Economizer, Fuel Saver)",
+        "llm: Unverified technical claims (Oil Pressure Regulator)"
+      ],
+      "reviewedAt": "2026-12-21T12:03:57.224Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "2pcs Magnetic Fuel Saver Universal Magnetic Fuel Gasoline Saver Energy-Saving Emission Reduction Device",
+      "url": "https://www.aliexpress.com/item/3256806876718469.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S52d977020c9e44c2b704a7e8e093f1c4Y.jpg"
+      ],
+      "costZar": 59,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so claims cannot be verified.",
+        "llm: Title makes performance and energy-saving claims that lack supporting evidence."
+      ],
+      "reviewedAt": "2026-12-21T12:03:57.253Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "1-5pcs Portable Car Fuel Saver Save On Gas Fuel Economizer Save Gas Features Practical Auto Fuel Saver For Vehicles Fuel-saving",
+      "url": "https://www.aliexpress.com/item/3256811947041603.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S37f92950723f4c5f9649a84e04d7f5fcI.jpg"
+      ],
+      "costZar": 75,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing",
+        "llm: Title makes performance claims that cannot be verified without text"
+      ],
+      "reviewedAt": "2026-12-21T12:03:57.201Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "10 piece set, industrial grade 23 # carbon steel blade, daily paper cutting, DIY carving, | precision cutting",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010759386864:12000053416198459&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S34a58b677c504c32b5279a3179486197Q.jpg"
+    ],
+    "costZar": 24,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "unknown",
+    "local": false,
+    "verified": false,
+    "needsReview": true,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "no declared origin found; country not guaranteed"
+    ],
+    "reviewedAt": "2026-12-21T12:03:57.876Z"
+  },
+  "decision": "Saved as draft (high confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

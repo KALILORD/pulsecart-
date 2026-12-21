@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-12-21T12:03:55.262Z",
+  "trend": {
+    "id": "t_1f8ebee89f",
+    "title": "rassie erasmus dividing rugby",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 79.20411998265593,
+    "keywords": [
+      "rassie",
+      "erasmus",
+      "dividing",
+      "rugby"
+    ],
+    "query": "rassie erasmus dividing rugby",
+    "event": "Rassie Erasmus: ‘A lot of rugby’s power is in the boardrooms which is very unhealthy’",
+    "category": "fashion",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "200+",
+    "eligible": true,
+    "observedAt": "2026-12-21T12:03:43.939Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "rassie erasmus dividing rugby",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "200+",
+        "score": 79.20411998265593
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "rassie erasmus dividing rugby",
+    "url": "",
+    "images": [],
+    "costZar": 250,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

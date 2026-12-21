@@ -1,0 +1,475 @@
+{
+  "generatedAt": "2026-12-21T12:03:55.262Z",
+  "trend": {
+    "id": "t_9a25c12597",
+    "title": "Car Accessories Door Projector Light LED Car Door Logo Projector Welcome Ghost Shadow…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 80.78632997712427,
+    "keywords": [
+      "car",
+      "accessories",
+      "door",
+      "projector",
+      "light",
+      "led",
+      "car",
+      "door"
+    ],
+    "query": "car accessories door projector",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008599029549:12000045969941007&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "3000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-21T12:03:43.537Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Car Accessories Door Projector Light LED Car Door Logo Projector Welcome Ghost Shadow…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008599029549:12000045969941007&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "3000 sold",
+        "score": 80.78632997712427
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "2Pcs Car LED Door Projector Light For Skoda 2004-2024 VRS Octavia 2 3 A5 A7 MK2 MK3 Superb 3V 3T B6 B8 Kodiaq Karoq Accessories",
+      "url": "https://www.aliexpress.com/item/3256813617372449.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sfa482f729c6543bea1cd6502bff42d2c7.jpg"
+      ],
+      "costZar": 184,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-21T12:04:01.058Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Car welcome light, car door light, sensing angel wing, car projector, atmosphere decoration, modified car door welcome light",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007805498633:12000042262024456&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3fe7b9311afd4a02ae32136d6bb165d0L.jpg"
+      ],
+      "costZar": 24,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-21T12:04:01.921Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Car Accessories Door Projector Light LED Car Door Logo Projector Welcome Ghost Shadow Light Accessories For LEXUS RX ES GX LS LX IS GS RC UX Series IS250 IS300 IS350",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005008599029549:12000045969941007&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S2ff4648525c14b4dad1cc35d213368a9y.png"
+      ],
+      "costZar": 77,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-21T12:04:01.813Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Universal Car Door LED Welcome Night Light Projection Decor Lamp Projector Cat Paw Shadow Light Car Accessories Kit",
+      "url": "https://www.aliexpress.com/item/3256813602010795.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sa1a350b42f884b1d9bbd46d7ed5b5f2aX.jpg"
+      ],
+      "costZar": 83,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-21T12:04:01.079Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Car Door HD LED Lamps Projector Courtesy Welcome Lights For Saab 9-5 95 YS3E YS3G 1998-2011 For Saab 9-3 93 9440 2003-2014",
+      "url": "https://www.aliexpress.com/item/3256813607047353.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Se9e69932978844c7831eaf9365ae00992.jpg"
+      ],
+      "costZar": 181,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-21T12:04:01.070Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "For Volvo XC40 XC60 XC90 V40 V60 V90 S60 S90 Rdesign LED Car Door Welcome Lamp Logo Projector Light Accessories",
+      "url": "https://www.aliexpress.com/item/3256813613667247.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S281232563feb4bc7ae137738e145248f5.png"
+      ],
+      "costZar": 186,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-21T12:04:01.024Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Cool Devil Wings Motorcycle Projection Light Bottom Waterproof Welcome Light Decoration Night Riding",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013613117250:12000061627617597&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S36b57ca3a5624d62981c2e422d14398cU.jpg"
+      ],
+      "costZar": 130,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-21T12:04:01.662Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "2/4Pcs Bat wings Car Door Welcome Courtesy Shadow Projector Lamp LED Light Cars Accessories，Without battery pack",
+      "url": "https://www.aliexpress.com/item/3256813578666886.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S8d2c97d759d94c2c92be1b2d0fb4ba595.jpg"
+      ],
+      "costZar": 112,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-21T12:04:01.069Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "LED Car Logo Projector Ghost Shadow Welcome Door Light For Tesla Model 3/S Model Y/X Decoration Accessories",
+      "url": "https://www.aliexpress.com/item/3256813292730950.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S67d118834e48446c8e2a25d0154c45b3I.jpg"
+      ],
+      "costZar": 262,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-21T12:04:01.040Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Car Door HD LED Lamps Projector Courtesy Welcome Lights For Volvo Rdesign XC40 XC60 XC90 V40 V60 V90 S60 S90 Accessories",
+      "url": "https://www.aliexpress.com/item/3256813609742433.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S0fcec421d7b3481da8153a1b1b358ae8Z.jpg"
+      ],
+      "costZar": 164,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-21T12:04:01.088Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Car Door Projector 2pcs Wireless HD Angel Wings Car Door Courtesy Welcome Projector Lamp, Battery Powered No Wiring, IR Sensor, Car Decoration",
+      "url": "https://www.aliexpress.com/item/3256812957707559.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S4a6b3491f721490a9265d33aac05e7117.jpg"
+      ],
+      "costZar": 408,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-21T12:04:01.033Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Car welcome light, car door light, sensing angel wing, car projector, atmosphere decoration, modified car door welcome light",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007805498633:12000042262024456&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S3fe7b9311afd4a02ae32136d6bb165d0L.jpg"
+    ],
+    "costZar": 24,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-21T12:04:01.921Z"
+  },
+  "decision": "Published automatically (high confidence, landed R89).",
+  "localLeads": []
+}

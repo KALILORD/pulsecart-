@@ -1,0 +1,91 @@
+{
+  "id": "p_9820c9fa0f",
+  "slug": "10-piece-set-industrial-grade-23-carbon-steel-blade-daily",
+  "title": "10 piece set, industrial grade 23 # carbon steel blade, daily…",
+  "tagline": "A practical trending pick with a real reason to exist.",
+  "description": [
+    "\"expected january fuel price cuts\" is a signal worth checking. It is the New January 2027 fuel price forecast for South Africa: smaller petrol cuts, diesel set for big drop moment everyone is talking about. Here is the product behind it.",
+    "A useful upgrade for everyday trending — easy to use, easy to store, and priced for South Africa. We check the supplier, the landed cost, and the delivery window before it goes live.",
+    "Ships from an overseas supplier to South Africa. Estimated ~10-18 working days after dispatch; not guaranteed. Import fees and duties may apply. 7-day returns on unused items."
+  ],
+  "bullets": [
+    "The product behind the trend",
+    "Simple to use, straight out of the box",
+    "Compact and easy to store",
+    "Delivery estimated, not guaranteed",
+    "Ships from an overseas supplier"
+  ],
+  "priceZar": 230.99,
+  "currency": "ZAR",
+  "images": [
+    "/products/10-piece-set-industrial-grade-23-carbon-steel-blade-daily.webp"
+  ],
+  "category": "lifestyle",
+  "tags": [
+    "expected",
+    "january",
+    "fuel",
+    "price",
+    "South Africa"
+  ],
+  "trend": {
+    "id": "t_58c73c5cc4",
+    "title": "expected january fuel price cuts",
+    "source": "google-trends",
+    "score": 83,
+    "event": "New January 2027 fuel price forecast for South Africa: smaller petrol cuts, diesel set for big drop"
+  },
+  "supplier": {
+    "supplier": "AliExpress",
+    "title": "10 piece set, industrial grade 23 # carbon steel blade, daily paper cutting, DIY carving, | precision cutting",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010759386864:12000053416198459&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S34a58b677c504c32b5279a3179486197Q.jpg"
+    ],
+    "costZar": 24,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "unknown",
+    "local": false,
+    "verified": false,
+    "needsReview": true,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "no declared origin found; country not guaranteed"
+    ],
+    "reviewedAt": "2026-12-21T12:03:57.876Z",
+    "checkedAt": "2026-12-21T12:03:55.262Z"
+  },
+  "seo": {
+    "title": "10 piece set, industrial grade 23 # carbon steel blade, daily… | PulseCart",
+    "description": "10 piece set, industrial grade 23 # carbon steel blade, daily… — a practical find for South Africa. What actually works. Delivered. Ships overseas…",
+    "keywords": [
+      "10 piece set, industrial grade 23 # carbon steel blade, daily…",
+      "Trending",
+      "South Africa",
+      "practical find",
+      "expected",
+      "january",
+      "fuel",
+      "price"
+    ]
+  },
+  "status": "draft",
+  "createdAt": "2026-12-21T12:03:55.262Z",
+  "updatedAt": "2026-12-21T12:04:02.800Z"
+}
