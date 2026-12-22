@@ -1,0 +1,113 @@
+{
+  "generatedAt": "2026-12-22T11:51:22.494Z",
+  "trend": {
+    "id": "t_75fec181bb",
+    "title": "Lazy Phone Tablet Holder, Desktop Bedside Universal Stand, Multi-functional Bracket for…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 82.01084275689499,
+    "keywords": [
+      "lazy",
+      "phone",
+      "tablet",
+      "holder",
+      "desktop",
+      "bedside",
+      "universal",
+      "stand"
+    ],
+    "query": "lazy phone tablet holder",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013550681876:12000061437561204&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "4000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-22T11:51:11.088Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Lazy Phone Tablet Holder, Desktop Bedside Universal Stand, Multi-functional Bracket for…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013550681876:12000061437561204&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "4000 sold",
+        "score": 82.01084275689499
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Lazy Phone Tablet Holder Bed BFOLLOW Lazy Bracket Stand for Bed Desk with Tablet Mobile Phone Holder Magsafe Magnetic Mount iPhone Flexiable Boom Arm",
+      "url": "https://www.aliexpress.com/item/3256808094064331.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3310348571594c3aa96c72932b5a5de3j.jpg"
+      ],
+      "costZar": 521,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-22T11:51:24.740Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Lazy Phone Tablet Holder Bed BFOLLOW Lazy Bracket Stand for Bed Desk with Tablet Mobile Phone Holder Magsafe Magnetic Mount iPhone Flexiable Boom Arm",
+    "url": "https://www.aliexpress.com/item/3256808094064331.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S3310348571594c3aa96c72932b5a5de3j.jpg"
+    ],
+    "costZar": 521,
+    "shippingZar": 0,
+    "deliveryDays": [
+      7,
+      14
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-22T11:51:24.740Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R521).",
+  "localLeads": []
+}

@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-22T11:51:22.494Z",
+  "trend": {
+    "id": "t_886e978182",
+    "title": "Electric Cupping Massager 12 Levels Vacuum Suction Red Light Heating LCD Display 20Min…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78.80963919210265,
+    "keywords": [
+      "electric",
+      "cupping",
+      "massager",
+      "levels",
+      "vacuum",
+      "suction",
+      "red",
+      "light"
+    ],
+    "query": "electric cupping massager levels",
+    "category": "home",
+    "url": "https://www.aliexpress.com/item/3256812962049173.html",
+    "traffic": "577 sold",
+    "eligible": true,
+    "observedAt": "2026-12-22T11:51:11.088Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Electric Cupping Massager 12 Levels Vacuum Suction Red Light Heating LCD Display 20Min…",
+        "url": "https://www.aliexpress.com/item/3256812962049173.html",
+        "traffic": "577 sold",
+        "score": 78.80963919210265
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "electric cupping massager levels",
+    "url": "",
+    "images": [],
+    "costZar": 230,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

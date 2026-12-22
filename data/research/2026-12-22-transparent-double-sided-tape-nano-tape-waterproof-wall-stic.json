@@ -1,0 +1,323 @@
+{
+  "generatedAt": "2026-12-22T11:51:22.494Z",
+  "trend": {
+    "id": "t_430e45a0d7",
+    "title": "home affairs",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 80.79588001734407,
+    "keywords": [
+      "home",
+      "affairs"
+    ],
+    "query": "home affairs",
+    "event": "Warning for anyone in South Africa with a Green ID book",
+    "category": "home",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "500+",
+    "eligible": true,
+    "observedAt": "2026-12-22T11:51:11.308Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "home affairs",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "500+",
+        "score": 80.79588001734407
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "New！T9 Electric Hair Trimmer/Accessories | USB Professional Shaver | 0mm Bald Fade Cutting Machine Portable for Men Home Haircut",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006904693214:12000062157986257&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S4f5375bd885b42eaa461bc6e9f481c98s.jpg"
+      ],
+      "costZar": 24,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-22T11:51:32.727Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Ceramic Space Heater for Indoor Use Portable Electric Desk Heater 60 Degree Oscillation 750W 1500W Modes White Fast Heating Personal Room Heater for Bedroom and Office Energy Efficient Quiet",
+      "url": "https://www.aliexpress.com/item/3256813444248926.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S30dc81d1dc8f4338bdb00e630a2f5bdbc.png"
+      ],
+      "costZar": 383,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-22T11:51:32.140Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Home Decoration Bear Art Personalized Wooden Art Bear Puzzle for Families Free Customization Name Family Anniversary Holiday Warm Gift Home Decoration",
+      "url": "https://www.aliexpress.com/item/3256808573083269.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sd0f39068588247fb83632dcc31c1ceefy.jpg"
+      ],
+      "costZar": 169,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-22T11:51:32.128Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Transparent Double Sided Tape Nano Tape Waterproof Wall Stickers Reusable Heat Resistant Bathroom Home Decoration Tapes",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013265986990:12000060703928035&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S0dcdd2cb62c84fa1bfa6f275c50a7a5eT.jpg"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-22T11:51:33.109Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "LARGNER Hair Clipper & T-Blade Trimmer & Foil Shaver Set, 7500RPM LED Digital Display USB Rechargeable Barber Kit with 8 Guide Combs, Cordless Gradient Metal Grooming Machine for Fade Styling Home Salon Men Gift",
+      "url": "https://www.aliexpress.com/item/3256813489489645.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S9896a131d9a142e293ba508916848176Q.jpg"
+      ],
+      "costZar": 785,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-22T11:51:32.664Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "HTMCK 500W Portable PTC Ceramic Mini Heater Quiet Fast Heating Warm Air Fan for Home Indoor Office Use in Winter",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006995846430:12000038986901564&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S6bd17049fd4f4286b55a48977996ee52n.png"
+      ],
+      "costZar": 97,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-22T11:51:33.076Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Home Extra Large Custom Print Canvas Painting By Your Photo Oversized Personalized Wall Art Poster for Living Room Home Office Decor",
+      "url": "https://www.aliexpress.com/item/3256813277836096.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S51ae0f03bb3948e991300019e88ee8abn.png"
+      ],
+      "costZar": 191,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-22T11:51:32.127Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Transparent Double Sided Tape Nano Tape Waterproof Wall Stickers Reusable Heat Resistant Bathroom Home Decoration Tapes",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013265986990:12000060703928035&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S0dcdd2cb62c84fa1bfa6f275c50a7a5eT.jpg"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-22T11:51:33.109Z"
+  },
+  "decision": "Published automatically (high confidence, landed R71).",
+  "localLeads": []
+}

@@ -1,0 +1,187 @@
+{
+  "generatedAt": "2026-12-22T11:51:22.494Z",
+  "trend": {
+    "id": "t_990da42d58",
+    "title": "Beauty Dual Frequency RF Skin Tightening Machine 6.78MHz 2MHz Monopolar RF Facial Beauty…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.01084275689499,
+    "keywords": [
+      "beauty",
+      "dual",
+      "frequency",
+      "skin",
+      "tightening",
+      "machine",
+      "78mhz",
+      "2mhz"
+    ],
+    "query": "beauty dual frequency skin",
+    "category": "beauty",
+    "url": "https://www.aliexpress.com/item/3256813445858967.html",
+    "traffic": "4000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-22T11:51:11.088Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Beauty Dual Frequency RF Skin Tightening Machine 6.78MHz 2MHz Monopolar RF Facial Beauty…",
+        "url": "https://www.aliexpress.com/item/3256813445858967.html",
+        "traffic": "4000 sold",
+        "score": 79.01084275689499
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Myoslim 6.78MHz 2MHz Dual Frequency Monopolar RF Beauty Machine Non-invasive Skin Lifting Collagen Stimulation Facial Firming",
+      "url": "https://www.aliexpress.com/item/3256813471876582.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sc4f3101d31e04753b0fb830de25e99c1d.jpg"
+      ],
+      "costZar": 19692,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-22T11:51:37.032Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Beauty Dual Red Light Therapy Panel Dual Chip Red Light T Panel Lamp 630nm 660nm Near Infrared Light 810nm 850nm LED Beauty Devices for Face and Body",
+      "url": "https://www.aliexpress.com/item/3256803707883215.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S14b02eafde0e448b84ebffd846f868c8P.jpg"
+      ],
+      "costZar": 3124,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-22T11:51:37.039Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Latest Factories 4 In 1 Directly Sell Ultrasound Tools for Lifting and Tightening Water Drops Dual Frequency Anti-Aging for Sps",
+      "url": "https://www.aliexpress.com/item/3256810504066529.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S80aea0e98bb2401289c1a1f7d38acecbw.jpg"
+      ],
+      "costZar": 7890,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-22T11:51:37.077Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Beauty Dual Red Light Therapy Panel Dual Chip Red Light T Panel Lamp 630nm 660nm Near Infrared Light 810nm 850nm LED Beauty Devices for Face and Body",
+    "url": "https://www.aliexpress.com/item/3256803707883215.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S14b02eafde0e448b84ebffd846f868c8P.jpg"
+    ],
+    "costZar": 3124,
+    "shippingZar": 0,
+    "deliveryDays": [
+      7,
+      14
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-22T11:51:37.039Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R3124).",
+  "localLeads": []
+}
