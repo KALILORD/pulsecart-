@@ -1,0 +1,150 @@
+{
+  "generatedAt": "2026-12-23T11:40:45.481Z",
+  "trend": {
+    "id": "t_748eb2d0b6",
+    "title": "Foldable Car Door Cup Holder Leather Drink Rack Elastic Back Clip Dual Use Auto Back…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.89111813383047,
+    "keywords": [
+      "foldable",
+      "car",
+      "door",
+      "cup",
+      "holder",
+      "leather",
+      "drink",
+      "rack"
+    ],
+    "query": "foldable car door cup",
+    "category": "kitchen",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013288812987:12000060762208777&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "6000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-23T11:40:34.117Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Foldable Car Door Cup Holder Leather Drink Rack Elastic Back Clip Dual Use Auto Back…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013288812987:12000060762208777&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "6000 sold",
+        "score": 79.89111813383047
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Universal Vehicle Cup Holder Foldable Side Door Mount Bottle Bracket Car Interior Storage Organizer Fits All Car Models",
+      "url": "https://www.aliexpress.com/item/3256813364562632.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S45bf3efea91445b3b75d60c81050284fX.jpg"
+      ],
+      "costZar": 110,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-23T11:40:47.631Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Foldable Car Door Cup Multi-Purpose Car Storage Hooks Foldable Car Door Cup Holder Car Mobile Phone Holder and Door Storage Compartment",
+      "url": "https://www.aliexpress.com/item/3256813326858660.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S2559f59af64a45638a4bb69035cf2bdfX.jpg"
+      ],
+      "costZar": 154,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-23T11:40:47.716Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Universal Vehicle Cup Holder Foldable Side Door Mount Bottle Bracket Car Interior Storage Organizer Fits All Car Models",
+    "url": "https://www.aliexpress.com/item/3256813364562632.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S45bf3efea91445b3b75d60c81050284fX.jpg"
+    ],
+    "costZar": 110,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-23T11:40:47.631Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R175).",
+  "localLeads": []
+}

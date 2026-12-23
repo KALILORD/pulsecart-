@@ -1,0 +1,181 @@
+{
+  "generatedAt": "2026-12-23T11:40:45.481Z",
+  "trend": {
+    "id": "t_5a089a02d2",
+    "title": "beach",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 79.20411998265593,
+    "keywords": [
+      "beach"
+    ],
+    "query": "beach",
+    "event": "Sydney beach warning signs branded 'problematic' and 'draconian'",
+    "category": "home",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "200+",
+    "eligible": true,
+    "observedAt": "2026-12-23T11:40:34.281Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "beach",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "200+",
+        "score": 79.20411998265593
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Beach 2026 New U-Neck Tie-Waist Sexy Bikini Set High-Waisted Swimsuit Ideal for Beach Vacation And Parties",
+      "url": "https://www.aliexpress.com/item/3256812243786675.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S79fefa9ff10f4733b6a55eca6baad8eef.jpg"
+      ],
+      "costZar": 215,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-23T11:40:54.130Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Women's Red Ruffled One-piece Swimsuit with Hollowed Out Waist and Anti Roll Camisole Sexy Swimsuit Suitable for Beach Vacations",
+      "url": "https://www.aliexpress.com/item/3256812604436649.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S849789e29f3c482cb695dd5dfe78217bh.jpg"
+      ],
+      "costZar": 173,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-23T11:40:53.976Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Beach Fashionable Women's Two-Piece Set Swimwear 2026 Sexy Solid Lady Bikinis Triangle Thong String Beachwear Beach Wear",
+      "url": "https://www.aliexpress.com/item/3256811790479051.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S6073cffddef34fac807cdd588685ef8e2.jpg"
+      ],
+      "costZar": 57,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-23T11:40:53.993Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Beach Fashionable Women's Two-Piece Set Swimwear 2026 Sexy Solid Lady Bikinis Triangle Thong String Beachwear Beach Wear",
+    "url": "https://www.aliexpress.com/item/3256811790479051.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S6073cffddef34fac807cdd588685ef8e2.jpg"
+    ],
+    "costZar": 57,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-23T11:40:53.993Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R122).",
+  "localLeads": []
+}
