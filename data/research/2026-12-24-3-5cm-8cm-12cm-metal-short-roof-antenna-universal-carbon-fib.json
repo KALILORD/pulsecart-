@@ -1,0 +1,107 @@
+{
+  "generatedAt": "2026-12-24T11:45:14.625Z",
+  "trend": {
+    "id": "t_bbc555b861",
+    "title": "vehicle",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 80.79588001734407,
+    "keywords": [
+      "vehicle"
+    ],
+    "query": "vehicle",
+    "event": "Three men shot dead in vehicle in Cape Town",
+    "category": "auto",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "500+",
+    "eligible": true,
+    "observedAt": "2026-12-24T11:45:03.162Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "vehicle",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "500+",
+        "score": 80.79588001734407
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "3.5cm 8cm 12cm Metal Short Roof Antenna Universal Carbon Fiber Black FM AM Radio Aerial For Vehicle Signal Reception",
+      "url": "https://www.aliexpress.com/item/3256812564507640.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S97e02ecca3c04c08a651a09bcfd408c0o.jpg"
+      ],
+      "costZar": 41,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-24T11:45:18.964Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "3.5cm 8cm 12cm Metal Short Roof Antenna Universal Carbon Fiber Black FM AM Radio Aerial For Vehicle Signal Reception",
+    "url": "https://www.aliexpress.com/item/3256812564507640.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S97e02ecca3c04c08a651a09bcfd408c0o.jpg"
+    ],
+    "costZar": 41,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-24T11:45:18.964Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R106).",
+  "localLeads": []
+}

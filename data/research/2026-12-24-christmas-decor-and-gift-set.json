@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-24T11:45:14.625Z",
+  "trend": {
+    "id": "t_2a3e32f42d",
+    "title": "christmas songs",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 80,
+    "keywords": [
+      "christmas",
+      "songs"
+    ],
+    "query": "christmas decor and gift set",
+    "event": "make it feel like Christmas",
+    "category": "home",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "100+",
+    "eligible": true,
+    "observedAt": "2026-12-24T11:45:03.162Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "christmas songs",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "100+",
+        "score": 80
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "christmas decor and gift set",
+    "url": "",
+    "images": [],
+    "costZar": 230,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
