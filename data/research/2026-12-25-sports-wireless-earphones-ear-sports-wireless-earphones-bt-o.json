@@ -1,0 +1,183 @@
+{
+  "generatedAt": "2026-12-25T11:40:27.158Z",
+  "trend": {
+    "id": "t_5011745662",
+    "title": "Sports Wireless Earphones BT Over Ear Buds with Earhooks Sports Earphones Running In-Ear…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.4,
+    "keywords": [
+      "sports",
+      "wireless",
+      "earphones",
+      "ear",
+      "buds",
+      "earhooks",
+      "sports",
+      "earphones"
+    ],
+    "query": "sports wireless earphones ear",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009045264533:12000047698670074&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-25T11:40:14.865Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Sports Wireless Earphones BT Over Ear Buds with Earhooks Sports Earphones Running In-Ear…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005009045264533:12000047698670074&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "10000 sold",
+        "score": 79.4
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Sports Wireless Earphones Ear Sports Wireless Earphones BT Over Ear Buds with Earhooks Sports Earphones Running In-Ear Headphones VV2",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007166519305:12000039763297156&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S654edb7588b940a1acda6ccab7018cc5n.jpg"
+      ],
+      "costZar": 113,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-25T11:40:31.741Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Baseus Bass BP1 Pro -50dB Noise Cancelling Wireless Earbuds Bluetooth 6.0 LDAC Hi-Res Sound 6-Mic AI Clear Calls IP55 Earphones",
+      "url": "https://www.aliexpress.com/item/3256812463738839.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S8d5f42cdff834ed093099ecf33530e2fl.jpg"
+      ],
+      "costZar": 424,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-25T11:40:30.895Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Sport Wireless Earphone Swimming Earbuds 20 Hours Play Time Swimming Waterproof Bluetooth Earphone Dual Wear Style Sport Wireless Headset TWS IPX7 Earbuds Stereo",
+      "url": "https://www.aliexpress.com/item/3256802500658683.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sab6c7bf194864f3abcdd454598a03735x.png"
+      ],
+      "costZar": 535,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-25T11:40:30.827Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Sports Wireless Earphones Ear Sports Wireless Earphones BT Over Ear Buds with Earhooks Sports Earphones Running In-Ear Headphones VV2",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007166519305:12000039763297156&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S654edb7588b940a1acda6ccab7018cc5n.jpg"
+    ],
+    "costZar": 113,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-25T11:40:31.741Z"
+  },
+  "decision": "Published automatically (high confidence, landed R178).",
+  "localLeads": []
+}
