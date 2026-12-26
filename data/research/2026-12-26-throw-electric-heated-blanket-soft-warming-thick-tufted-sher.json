@@ -1,0 +1,404 @@
+{
+  "generatedAt": "2026-12-26T11:08:44.108Z",
+  "trend": {
+    "id": "t_8d8fb43451",
+    "title": "australian snowfall",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 79.20411998265593,
+    "keywords": [
+      "australian",
+      "snowfall"
+    ],
+    "query": "heated blanket throw",
+    "event": "stay warm",
+    "category": "home",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "200+",
+    "eligible": true,
+    "observedAt": "2026-12-26T11:08:33.355Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "australian snowfall",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "200+",
+        "score": 79.20411998265593
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "90\"x100\" Heated Electric Throw Blanket 5 Heat Settings Soft Faux Fur Heating Blanket for Couch Auto Shut-Off ETL Certified Grey 50\" x 60\" Gifts for Grandma",
+      "url": "https://www.aliexpress.com/item/3256813149844017.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3c82dfca0fb84c48a232b9de46513e10Q.jpg"
+      ],
+      "costZar": 693,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-26T11:08:51.150Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Electric Heated Blanket & Throw, Plaid Jacquard Fleece & Sherpa, Dual LCD Controllers, Soft Warm Winter Bedding, Machine Washable, ETL Certified, Multiple Sizes & Colors",
+      "url": "https://www.aliexpress.com/item/3256813523234196.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sb89d18d967b74df4b7889875ed89b921q.jpg"
+      ],
+      "costZar": 794,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-26T11:08:51.318Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "SucceBuy Wearable Portable Electric Heated Throw Blanket for Women Auto Shut-Off Machine Washable",
+      "url": "https://www.aliexpress.com/item/3256813523308115.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sb98e41138c654c179d2f1ca0cd8c2a4c4.jpg"
+      ],
+      "costZar": 892,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-26T11:08:51.149Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Fast Warming Electric Blanket - Dual Control, 4 Heat Settings, Soft Flannel, Auto Off, Machine Washable, ETL Certified Throw or Queen Size for Bed or Couch, Grey Purple",
+      "url": "https://www.aliexpress.com/item/3256813655415873.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S69cf8d1a352e4b1f84fb083009075719G.jpg"
+      ],
+      "costZar": 892,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-26T11:08:51.123Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Flannel Heated Throw, Electric Blanket with 10 Heat Settings & 1-10H Auto Off, 3D Jacquard Flannel Heated Blanket with Sherpa, Fast Heating, Overheat Protection",
+      "url": "https://www.aliexpress.com/item/3256813616406901.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sfd4640bf606e4bb5afe12a31acc0edd27.jpg"
+      ],
+      "costZar": 647,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-26T11:08:51.122Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Heating Blanket Wearable Electric Heating Sleeve Blanket Flannel & Sherpa, Electric Blankets 6 Heat Settings, 10-hour Time Auto-Off Function",
+      "url": "https://www.aliexpress.com/item/3256805964865323.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S9b0e66263a4b42859e8b6bdd4f57d235M.jpg"
+      ],
+      "costZar": 1911,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-26T11:08:51.136Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Electric Heated Blanket Throw - Ribbed Flannel & Soft Plush - Fast Heating, 10 Levels & LCD Control - Preheat, Machine Washable for Bed, Couch & Sofa",
+      "url": "https://www.aliexpress.com/item/3256813661363444.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S37d1c14d5a854f3794d837bb7bc473bbw.jpg"
+      ],
+      "costZar": 574,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-26T11:08:51.140Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Throw Electric Heated Blanket, Soft Warming, Thick Tufted Sherpa, Machine Washable, for Bed and Couch",
+      "url": "https://www.aliexpress.com/item/3256813661415474.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sa773ebfba786467597a17d0f39016423i.jpg"
+      ],
+      "costZar": 383,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-26T11:08:51.182Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Heating Blanket 12v Cars Electric Blanket Heating Level Heated Travel Blanket For Car Outdoor Traveling Camping Pad 70x180cm",
+      "url": "https://www.aliexpress.com/item/3256813397530025.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3b9cc9da223d48e29631b852a15eecbcY.jpg"
+      ],
+      "costZar": 470,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-26T11:08:51.145Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Throw Electric Heated Blanket, Soft Warming, Thick Tufted Sherpa, Machine Washable, for Bed and Couch",
+    "url": "https://www.aliexpress.com/item/3256813661415474.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sa773ebfba786467597a17d0f39016423i.jpg"
+    ],
+    "costZar": 383,
+    "shippingZar": 0,
+    "deliveryDays": [
+      7,
+      14
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-26T11:08:51.182Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R383).",
+  "localLeads": []
+}

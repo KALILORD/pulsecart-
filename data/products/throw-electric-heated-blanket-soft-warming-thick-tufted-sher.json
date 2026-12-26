@@ -1,0 +1,90 @@
+{
+  "id": "p_f13fd7011b",
+  "slug": "throw-electric-heated-blanket-soft-warming-thick-tufted-sher",
+  "title": "Throw Electric Heated Blanket, Soft Warming, Thick Tufted Sherpa…",
+  "tagline": "A practical home & living pick with a real reason to exist.",
+  "description": [
+    "\"australian snowfall\" is a signal worth checking. It is the stay warm moment everyone is talking about. Here is the product behind it.",
+    "A useful upgrade for everyday home & living — easy to use, easy to store, and priced for South Africa. We check the supplier, the landed cost, and the delivery window before it goes live.",
+    "Ships from an overseas supplier to South Africa. Estimated ~10-18 working days after dispatch; not guaranteed. Import fees and duties may apply. 7-day returns on unused items."
+  ],
+  "bullets": [
+    "Makes the everyday a little easier",
+    "Looks good enough to leave on display",
+    "Sturdy build that survives real life",
+    "Easy to clean and store",
+    "A small upgrade with an instant payoff"
+  ],
+  "priceZar": 842.99,
+  "currency": "ZAR",
+  "images": [
+    "/products/throw-electric-heated-blanket-soft-warming-thick-tufted-sher.webp"
+  ],
+  "category": "home",
+  "tags": [
+    "Home & Living",
+    "australian",
+    "snowfall",
+    "South Africa"
+  ],
+  "trend": {
+    "id": "t_8d8fb43451",
+    "title": "australian snowfall",
+    "source": "google-trends",
+    "score": 79,
+    "event": "stay warm"
+  },
+  "supplier": {
+    "supplier": "AliExpress",
+    "title": "Throw Electric Heated Blanket, Soft Warming, Thick Tufted Sherpa, Machine Washable, for Bed and Couch",
+    "url": "https://www.aliexpress.com/item/3256813661415474.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Sa773ebfba786467597a17d0f39016423i.jpg"
+    ],
+    "costZar": 383,
+    "shippingZar": 0,
+    "deliveryDays": [
+      7,
+      14
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-26T11:08:51.182Z",
+    "checkedAt": "2026-12-26T11:08:44.108Z"
+  },
+  "seo": {
+    "title": "Throw Electric Heated Blanket, Soft Warming, Thick Tufted Sherpa… | PulseCart",
+    "description": "Throw Electric Heated Blanket, Soft Warming, Thick Tufted Sherpa… — a practical find for South Africa. What actually works. Delivered. Ships overseas…",
+    "keywords": [
+      "Throw Electric Heated Blanket, Soft Warming, Thick Tufted Sherpa…",
+      "Home & Living",
+      "South Africa",
+      "practical find",
+      "australian",
+      "snowfall"
+    ]
+  },
+  "status": "published",
+  "createdAt": "2026-12-26T11:08:44.108Z",
+  "updatedAt": "2026-12-26T11:09:07.081Z"
+}
