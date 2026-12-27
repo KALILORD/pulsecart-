@@ -1,0 +1,150 @@
+{
+  "generatedAt": "2026-12-27T11:17:55.121Z",
+  "trend": {
+    "id": "t_9ae8bf3ae9",
+    "title": "Dog Poop Bags for Dog Large Cat Waste Bags Doggie Outdoor Home Clean Refill Garbage Bag…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.89111813383047,
+    "keywords": [
+      "dog",
+      "poop",
+      "bags",
+      "dog",
+      "large",
+      "cat",
+      "waste",
+      "bags"
+    ],
+    "query": "dog poop bags dog",
+    "category": "pets",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012688622548:12000059051523938&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "6000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-27T11:17:43.097Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Dog Poop Bags for Dog Large Cat Waste Bags Doggie Outdoor Home Clean Refill Garbage Bag…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012688622548:12000059051523938&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "6000 sold",
+        "score": 79.89111813383047
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Dog Poop Bags Dog Roll Dog Poop Bags for Dog Large Cat Waste Bags Doggie Outdoor Home Clean Refill Garbage Bag 15 Bags/ Roll Pet Supplies",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012688622548:12000059051523938&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S31b631f3214b40058646da67f43795d09.png"
+      ],
+      "costZar": 6,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [
+        "llm: Listing text contains unrelated product descriptions mixed into the page"
+      ],
+      "reviewedAt": "2026-12-27T11:17:59.301Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Dog Poop Bag Outdoor Cleaning Poop Bag Outdoor Clean Pet Supplies For Dog Refill Garbage Bag Pet Supply",
+      "url": "https://www.aliexpress.com/item/3256813449874369.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sf736bf7b2b0d474cb289f3bd8f48fac06.png"
+      ],
+      "costZar": 76,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-27T11:17:58.729Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Dog Poop Bags Dog Roll Dog Poop Bags for Dog Large Cat Waste Bags Doggie Outdoor Home Clean Refill Garbage Bag 15 Bags/ Roll Pet Supplies",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005012688622548:12000059051523938&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S31b631f3214b40058646da67f43795d09.png"
+    ],
+    "costZar": 6,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [
+      "llm: Listing text contains unrelated product descriptions mixed into the page"
+    ],
+    "reviewedAt": "2026-12-27T11:17:59.301Z"
+  },
+  "decision": "Published automatically (high confidence, landed R71).",
+  "localLeads": []
+}
