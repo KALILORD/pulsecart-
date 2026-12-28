@@ -1,0 +1,113 @@
+{
+  "generatedAt": "2026-12-28T13:29:07.804Z",
+  "trend": {
+    "id": "t_3317d50b0f",
+    "title": "1PCS Deep Cleansing Blackhead and Whitehead Removal Tool for Nasal Facial Skin Cleaning…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81.2,
+    "keywords": [
+      "1pcs",
+      "deep",
+      "cleansing",
+      "blackhead",
+      "whitehead",
+      "removal",
+      "tool",
+      "nasal"
+    ],
+    "query": "1pcs deep cleansing blackhead",
+    "category": "beauty",
+    "url": "https://www.aliexpress.com/item/3256811621811378.html",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-28T13:28:56.000Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "1PCS Deep Cleansing Blackhead and Whitehead Removal Tool for Nasal Facial Skin Cleaning…",
+        "url": "https://www.aliexpress.com/item/3256811621811378.html",
+        "traffic": "10000 sold",
+        "score": 81.2
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Deep Cleansing Blackhead Pore Cleaning Mud Mask Blackhead Remover AHA BHA Deep Cleansing Clay Exfoliator Oily Acne Skin Minimize Pores Peel Off",
+      "url": "https://www.aliexpress.com/item/3256813605112403.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S94234f068f42463795c4a0013f815b6dX.jpg"
+      ],
+      "costZar": 217,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-28T13:29:11.598Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Deep Cleansing Blackhead Pore Cleaning Mud Mask Blackhead Remover AHA BHA Deep Cleansing Clay Exfoliator Oily Acne Skin Minimize Pores Peel Off",
+    "url": "https://www.aliexpress.com/item/3256813605112403.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S94234f068f42463795c4a0013f815b6dX.jpg"
+    ],
+    "costZar": 217,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2026-12-28T13:29:11.598Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R282).",
+  "localLeads": []
+}

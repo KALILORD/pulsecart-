@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-28T13:29:07.804Z",
+  "trend": {
+    "id": "t_912f2f2bf4",
+    "title": "Magnetic Car Phone Holder Vacuum Magnet Bracket Upgraded Version Multi-angles Adjustment…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78.3,
+    "keywords": [
+      "magnetic",
+      "car",
+      "phone",
+      "holder",
+      "vacuum",
+      "magnet",
+      "bracket",
+      "upgraded"
+    ],
+    "query": "magnetic car phone holder",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256811517591287.html",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-28T13:28:56.000Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Magnetic Car Phone Holder Vacuum Magnet Bracket Upgraded Version Multi-angles Adjustment…",
+        "url": "https://www.aliexpress.com/item/3256811517591287.html",
+        "traffic": "10000 sold",
+        "score": 78.3
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "magnetic car phone holder",
+    "url": "",
+    "images": [],
+    "costZar": 255,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
