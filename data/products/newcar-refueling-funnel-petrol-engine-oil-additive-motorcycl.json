@@ -1,0 +1,94 @@
+{
+  "id": "p_65ba787873",
+  "slug": "newcar-refueling-funnel-petrol-engine-oil-additive-motorcycl",
+  "title": "·NewCar Refueling Funnel Petrol Engine Oil Additive Motorcycle…",
+  "tagline": "A practical trending pick with a real reason to exist.",
+  "description": [
+    "\"expected petrol price january\" is a signal worth checking. It is the Here is the expected petrol price for January moment everyone is talking about. Here is the product behind it.",
+    "A useful upgrade for everyday trending — easy to use, easy to store, and priced for South Africa. We check the supplier, the landed cost, and the delivery window before it goes live.",
+    "Ships from an overseas supplier to South Africa. Estimated ~10-18 working days after dispatch; not guaranteed. Import fees and duties may apply. 7-day returns on unused items."
+  ],
+  "bullets": [
+    "The product behind the trend",
+    "Simple to use, straight out of the box",
+    "Compact and easy to store",
+    "Delivery estimated, not guaranteed",
+    "Ships from an overseas supplier"
+  ],
+  "priceZar": 262.99,
+  "currency": "ZAR",
+  "images": [
+    "/products/newcar-refueling-funnel-petrol-engine-oil-additive-motorcycl.webp"
+  ],
+  "category": "lifestyle",
+  "tags": [
+    "expected",
+    "petrol",
+    "price",
+    "january",
+    "South Africa"
+  ],
+  "trend": {
+    "id": "t_7cb9b0d6b4",
+    "title": "expected petrol price january",
+    "source": "google-trends",
+    "score": 87,
+    "event": "Here is the expected petrol price for January"
+  },
+  "supplier": {
+    "supplier": "AliExpress",
+    "title": "·NewCar Refueling Funnel Petrol Engine Oil Additive Motorcycle Farm Machine Funnel·",
+    "url": "https://www.aliexpress.com/item/3256812686559847.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S01ae50cdb0594b4c889a593357f550a77.jpg"
+    ],
+    "costZar": 36,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": false,
+    "needsReview": true,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data",
+      "llm: Listing text is missing, so title claims cannot be verified"
+    ],
+    "reviewedAt": "2026-12-29T12:51:51.583Z",
+    "checkedAt": "2026-12-29T12:51:48.381Z"
+  },
+  "seo": {
+    "title": "·NewCar Refueling Funnel Petrol Engine Oil Additive Motorcycle… | PulseCart",
+    "description": "·NewCar Refueling Funnel Petrol Engine Oil Additive Motorcycle… — a practical find for South Africa. What actually works. Delivered. Ships overseas…",
+    "keywords": [
+      "·NewCar Refueling Funnel Petrol Engine Oil Additive Motorcycle…",
+      "Trending",
+      "South Africa",
+      "practical find",
+      "expected",
+      "petrol",
+      "price",
+      "january"
+    ]
+  },
+  "status": "draft",
+  "createdAt": "2026-12-29T12:51:48.381Z",
+  "updatedAt": "2026-12-29T12:52:20.623Z"
+}

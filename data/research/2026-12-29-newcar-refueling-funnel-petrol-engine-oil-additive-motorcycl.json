@@ -1,0 +1,540 @@
+{
+  "generatedAt": "2026-12-29T12:51:48.381Z",
+  "trend": {
+    "id": "t_7cb9b0d6b4",
+    "title": "expected petrol price january",
+    "source": "google-trends",
+    "geo": "ZA",
+    "score": 86.79588001734407,
+    "keywords": [
+      "expected",
+      "petrol",
+      "price",
+      "january"
+    ],
+    "query": "expected petrol price january",
+    "event": "Here is the expected petrol price for January",
+    "category": "lifestyle",
+    "url": "https://trends.google.com/trending/rss?geo=ZA",
+    "traffic": "5000+",
+    "eligible": true,
+    "observedAt": "2026-12-29T12:51:36.868Z",
+    "signals": [
+      {
+        "source": "google-trends",
+        "title": "expected petrol price january",
+        "url": "https://trends.google.com/trending/rss?geo=ZA",
+        "traffic": "5000+",
+        "score": 86.79588001734407
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Economy Fuel Saver Tuning Box Car Power Boost Fuel Saver High Performance Car Fuel Saver For Petrol Car Oils Saving",
+      "url": "https://www.aliexpress.com/item/3256812464604152.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3693089f29b54066b349a1567b5ea62dw.jpg"
+      ],
+      "costZar": 67,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so claims cannot be verified.",
+        "llm: Title makes performance and fuel-saving claims without supporting details."
+      ],
+      "reviewedAt": "2026-12-29T12:51:51.440Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "60ml Fuel Gasolines Injector Cleaner Car Fuels System Cleaner auto Gasoline Diesel Fuel Additive Gas Oil Additive Fuels Cleaner",
+      "url": "https://www.aliexpress.com/item/3256806490709981.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S5e158a3c9d9e4864b93f1d5be0b36d02v.jpg"
+      ],
+      "costZar": 66,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Title claims unverified without product description"
+      ],
+      "reviewedAt": "2026-12-29T12:51:50.247Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "RCEXL ME-8/CM-6/BPMR6F/BMR6A CDI Single/Twin Ignition For Gas Petrol DLE Engine RC Airplane With Hall Wire",
+      "url": "https://www.aliexpress.com/item/3256813661737858.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sa0b998f19ec44c57897f07297dcb2588l.jpg"
+      ],
+      "costZar": 1096,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is not retrieved, so claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-29T12:51:50.245Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Car Fuel Gasoline Injector Cleaner Gas Oil Additive Remove Engine Carbon Deposit Increase Power In Oil Ethanol Fuel Saver",
+      "url": "https://www.aliexpress.com/item/3256807456690708.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S62ee8249c64e4374b1a4646850761e01n.jpg"
+      ],
+      "costZar": 76,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, preventing verification of title claims.",
+        "llm: Title contains unverified performance and additive claims."
+      ],
+      "reviewedAt": "2026-12-29T12:51:49.957Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "RCGF 10CC BM Petrol Engine Side Exhaust Pipe 10ccBM 2-Stroke Compatible with RC Gas Model Airplane",
+      "url": "https://www.aliexpress.com/item/3256813703559834.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sf53f710203cc462187bbfb9b67137a990.jpg"
+      ],
+      "costZar": 5683,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not provided to verify product claims"
+      ],
+      "reviewedAt": "2026-12-29T12:51:50.244Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Millers Oils PETROL POWER ECOMAX Fuel Additive Petrol Engine Injector Cleaner Carbon Removal Improve Efficiency Power Boost Powe",
+      "url": "https://www.aliexpress.com/item/3256811930598139.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sd602fbb72ab74081b3eb7714d4e27e04e.jpg"
+      ],
+      "costZar": 653,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Title contains explicit performance claims that cannot be verified"
+      ],
+      "reviewedAt": "2026-12-29T12:51:50.385Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "6pcs Fuel Gasolines Injector Cleaner Car System Petrol Saver Save Gas Oil Additive Restore Saving Fuel Clear Carbon Deposit",
+      "url": "https://www.aliexpress.com/item/3256807456748286.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S39634d867e314ada8876813815894b29g.jpg"
+      ],
+      "costZar": 417,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing",
+        "llm: Title claims cannot be verified against empty listing text"
+      ],
+      "reviewedAt": "2026-12-29T12:51:51.704Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "·NewCar Refueling Funnel Petrol Engine Oil Additive Motorcycle Farm Machine Funnel·",
+      "url": "https://www.aliexpress.com/item/3256812686559847.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S01ae50cdb0594b4c889a593357f550a77.jpg"
+      ],
+      "costZar": 36,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so title claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-29T12:51:51.583Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "[SU]2 Stroke 1L Fuel Mixing Bottle Plastic Petrol Oil Ratio Mix Container Leak Proof For Chainsaw Lawn Mower Garden Engine Use",
+      "url": "https://www.aliexpress.com/item/3256813552723526.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3093f8fd915543a395522f1b903f929eA.jpg"
+      ],
+      "costZar": 74,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "safety/quality claims present in listing; NOT independently verified",
+        "llm: Listing text is missing, so title claims cannot be verified.",
+        "llm: Title makes leak-proof claim which is an unverified safety/performance claim."
+      ],
+      "reviewedAt": "2026-12-29T12:51:51.833Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Universal Benzine Economy Fuels Saver Tuning Box Nitro OBD2 power fuels optimization device Petrol Auto Car Fuels Savings",
+      "url": "https://www.aliexpress.com/item/3256812312998346.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sea9916da3c1c4209bfc15b897e64ae28j.jpg"
+      ],
+      "costZar": 58,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, making it impossible to verify title claims.",
+        "llm: Title contains performance and economy claims ('Economy Fuels Saver', 'power fuels optimization') that are unsupported without listing text."
+      ],
+      "reviewedAt": "2026-12-29T12:51:50.418Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "X95-1174.E2 1174E2 Engine Oil Dipstick For 206 307 406 Citroen C5 Xsara 1.8I 2.0I EW10J4 EW7J4 Petrol Engines",
+      "url": "https://www.aliexpress.com/item/3256811371746974.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S75871400b9a54589a80d59de2f70d8f68.jpg"
+      ],
+      "costZar": 126,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is not retrieved, so title claims cannot be verified"
+      ],
+      "reviewedAt": "2026-12-29T12:51:54.921Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Fuel Petrol Oil Portable Container 1L Mixing Bottle Storage 2 Stroke Oil Engine For Chainsaw Trimmers Practical Garden Parts",
+      "url": "https://www.aliexpress.com/item/3256807471800637.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sd44aa74c18394dd6bcfbcacf708d7c55z.jpeg"
+      ],
+      "costZar": 98,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Title makes claims about 1L capacity and mixing bottle storage without supporting text"
+      ],
+      "reviewedAt": "2026-12-29T12:51:50.134Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "·NewCar Refueling Funnel Petrol Engine Oil Additive Motorcycle Farm Machine Funnel·",
+    "url": "https://www.aliexpress.com/item/3256812686559847.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S01ae50cdb0594b4c889a593357f550a77.jpg"
+    ],
+    "costZar": 36,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": false,
+    "needsReview": true,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data",
+      "llm: Listing text is missing, so title claims cannot be verified"
+    ],
+    "reviewedAt": "2026-12-29T12:51:51.583Z"
+  },
+  "decision": "Saved as draft (medium confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
