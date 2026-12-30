@@ -1,0 +1,183 @@
+{
+  "generatedAt": "2026-12-30T12:02:03.029Z",
+  "trend": {
+    "id": "t_e3c85d4dbf",
+    "title": "Ultrasonic Cleaning Machine USB Rechargeable Mode or Battery Mode High Frequency…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81.7,
+    "keywords": [
+      "ultrasonic",
+      "cleaning",
+      "machine",
+      "usb",
+      "rechargeable",
+      "mode",
+      "battery",
+      "mode"
+    ],
+    "query": "ultrasonic cleaning machine usb",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007500518724:12000041043159878&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-30T12:01:50.700Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Ultrasonic Cleaning Machine USB Rechargeable Mode or Battery Mode High Frequency…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007500518724:12000041043159878&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "10000 sold",
+        "score": 81.7
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "USB Electric Ultrasonic Cleaner Machine Multi-Function Denture Braces Box Cleaning for Invisible Retainer Dental Care",
+      "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010572887043:12000052858803339&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S7b4ad828708649418da699293bd8eb7eJ.jpg"
+      ],
+      "costZar": 179,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "high",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": true,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [],
+      "reviewedAt": "2026-12-30T12:02:06.318Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Portable Mini USB Powered Ultrasonic Turbo Washing Machine Cleaning for Underwear Socks for Home Travel",
+      "url": "https://www.aliexpress.com/item/3256806541428578.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sc2ab1622d8d74ec98509a453bae63734o.jpg"
+      ],
+      "costZar": 138,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-30T12:02:07.422Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "50KHz Ultrasonic Cleaner w/ Drain Basket & Tweezers, USB Rechargeable for Dentures Retainers",
+      "url": "https://www.aliexpress.com/item/3256813517230068.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S6f6fe13e65304868a0e43d64b91f97a8F.jpg"
+      ],
+      "costZar": 581,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2026-12-30T12:02:07.382Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "USB Electric Ultrasonic Cleaner Machine Multi-Function Denture Braces Box Cleaning for Invisible Retainer Dental Care",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005010572887043:12000052858803339&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S7b4ad828708649418da699293bd8eb7eJ.jpg"
+    ],
+    "costZar": 179,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "high",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "country": "South Africa",
+    "origin": "south-africa",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": true,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false,
+      "declaredOrigin": "South Africa"
+    },
+    "evidenceNotes": [],
+    "reviewedAt": "2026-12-30T12:02:06.318Z"
+  },
+  "decision": "Published automatically (high confidence, landed R244).",
+  "localLeads": []
+}

@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-30T12:02:03.029Z",
+  "trend": {
+    "id": "t_d7c736365a",
+    "title": "Beauty Portable Facial Beauty Machine Face Lifting Skin Firming Smooth Fine Lines Home…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79.50623544318105,
+    "keywords": [
+      "beauty",
+      "portable",
+      "facial",
+      "beauty",
+      "machine",
+      "face",
+      "lifting",
+      "skin"
+    ],
+    "query": "beauty portable facial beauty",
+    "category": "beauty",
+    "url": "https://www.aliexpress.com/item/3256813462764425.html",
+    "traffic": "2000 sold",
+    "eligible": true,
+    "observedAt": "2026-12-30T12:01:50.700Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Beauty Portable Facial Beauty Machine Face Lifting Skin Firming Smooth Fine Lines Home…",
+        "url": "https://www.aliexpress.com/item/3256813462764425.html",
+        "traffic": "2000 sold",
+        "score": 79.50623544318105
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "beauty portable facial beauty",
+    "url": "",
+    "images": [],
+    "costZar": 220,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
