@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2027-01-01T12:59:15.073Z",
+  "trend": {
+    "id": "t_4e75f19b12",
+    "title": "24 Cups Single-Side Suction Phone Holder Mat, Non Slip Silicone Suction Cup Phone Grip…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 79,
+    "keywords": [
+      "cups",
+      "single",
+      "side",
+      "suction",
+      "phone",
+      "holder",
+      "mat",
+      "non"
+    ],
+    "query": "cups single side suction",
+    "category": "tech",
+    "url": "https://www.aliexpress.com/item/3256811986546839.html",
+    "traffic": "60000 sold",
+    "eligible": true,
+    "observedAt": "2027-01-01T12:59:03.550Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "24 Cups Single-Side Suction Phone Holder Mat, Non Slip Silicone Suction Cup Phone Grip…",
+        "url": "https://www.aliexpress.com/item/3256811986546839.html",
+        "traffic": "60000 sold",
+        "score": 79
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "cups single side suction",
+    "url": "",
+    "images": [],
+    "costZar": 255,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

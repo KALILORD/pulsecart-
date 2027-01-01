@@ -1,0 +1,552 @@
+{
+  "generatedAt": "2027-01-01T12:59:15.073Z",
+  "trend": {
+    "id": "t_4f96e7a869",
+    "title": "Gadgets Can Opener Kitchen Stainless Steel Can Opener Multifunctional Grip Opener Side…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 81.79111813383048,
+    "keywords": [
+      "gadgets",
+      "opener",
+      "kitchen",
+      "stainless",
+      "steel",
+      "opener",
+      "multifunctional",
+      "grip"
+    ],
+    "query": "gadgets opener kitchen stainless",
+    "category": "home",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007003840474:12000039019548159&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "6000 sold",
+    "eligible": true,
+    "observedAt": "2027-01-01T12:59:03.550Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Gadgets Can Opener Kitchen Stainless Steel Can Opener Multifunctional Grip Opener Side…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007003840474:12000039019548159&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "6000 sold",
+        "score": 78.79111813383048
+      },
+      {
+        "source": "aliexpress",
+        "title": "Kitchen Gadgets Can Opener Stainless Steel Can Opener Multifunctional Grip Opener Side…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007003840474:12000039019548159&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "6000 sold",
+        "score": 78.79111813383048
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "Stainless Steel Adjustable Bottle Opener Multifunctional Kitchen Tool",
+      "url": "https://www.aliexpress.com/item/3256812989085003.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S35d7c683005047728fff1802ceba97a2Y.jpg"
+      ],
+      "costZar": 125,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, cannot verify title claims",
+        "llm: No supporting text provided for stainless steel or adjustable features"
+      ],
+      "reviewedAt": "2027-01-01T12:59:20.546Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Stainless Steel Multifunctional Professional Can Manual Can Opener Craft Beer Grip Can Opener Bottle Opener Kitchen Gadgets",
+      "url": "https://www.aliexpress.com/item/3256813502192612.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sfdeef58ec2804fa696ca7160ced38465f.png"
+      ],
+      "costZar": 92,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Title claims multifunctional professional features without supporting text"
+      ],
+      "reviewedAt": "2027-01-01T12:59:17.446Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Food Grade 304 Stainless Steel Long Tongs Multi Function Grill Clamp with Beer Opener Kitchen Gadgets Grill Accesories",
+      "url": "https://www.aliexpress.com/item/3256813363382987.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S099beaf2be2a4fe080ef0f2ca297eb2fG.jpg"
+      ],
+      "costZar": 167,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "safety/quality claims present in listing; NOT independently verified",
+        "llm: Listing text is missing",
+        "llm: Cannot verify claims from title against listing",
+        "llm: Safety claim 'Food Grade' present but unverified"
+      ],
+      "reviewedAt": "2027-01-01T12:59:17.830Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Wooden Handle Beer Bottle Opener Stainless Steel Portable Beverage Cap Remover Bar Kitchen Gadget",
+      "url": "https://www.aliexpress.com/item/3256812738743136.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sf7acacbca65d4ad6a6d5c6c235124d47H.jpg"
+      ],
+      "costZar": 81,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify product claims."
+      ],
+      "reviewedAt": "2027-01-01T12:59:19.708Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Adjustable Stainless Steel Jar Opener, Multifunctional Manual Bottle Cap Gripper, Easy Grip Kitchen Gadget",
+      "url": "https://www.aliexpress.com/item/3256813683328409.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sb9ec41248f0445a7a5b159db690adcef1.jpg"
+      ],
+      "costZar": 100,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing",
+        "llm: Cannot verify claims from title without listing text"
+      ],
+      "reviewedAt": "2027-01-01T12:59:18.177Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Labor Saving Cans Opener Adjustable 2.5-9.5cm Multifunctional Jar Bottle Opener Stainless Steel Wine Beer Opener Kitchen Gadgets",
+      "url": "https://www.aliexpress.com/item/3256812790954027.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sde4e2f8661ba45e191795fe5feaf9fcfZ.jpg"
+      ],
+      "costZar": 120,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to support title claims."
+      ],
+      "reviewedAt": "2027-01-01T12:59:17.218Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Chestnut Opener Cross Serrated Shell Cutter Ergonomic Stainless Steel Nutcracker Metal Pecan Walnut Sheller Kitchen Gadget Tool",
+      "url": "https://www.aliexpress.com/item/3256813384762680.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S37281ec3d9b84b9193a6e9cf4610e2ddA.jpg"
+      ],
+      "costZar": 83,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so title claims cannot be verified"
+      ],
+      "reviewedAt": "2027-01-01T12:59:17.576Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Magnetic Automatic Beer Bottle Opener Kitchen Stainless Steel Press Lid Beer Corkscrew Tools Portable Bar Gadgets wine opener",
+      "url": "https://www.aliexpress.com/item/3256813706787589.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sa3ee2855239f4685a6641efadefae4aaL.jpg"
+      ],
+      "costZar": 69,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved",
+        "llm: Title claims wine opener and stainless steel without supporting text",
+        "llm: Title claims magnetic automatic operation without supporting text"
+      ],
+      "reviewedAt": "2027-01-01T12:59:19.979Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Kitchen Peeler Stainless Steel Vegetable Peeler with Wooden Handle Fruit Potato Slicer Bottle Opener Kitchen Peeling Tools",
+      "url": "https://www.aliexpress.com/item/3256813191969393.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S7fba16dce1944d61bfe168e4a1301672k.jpeg"
+      ],
+      "costZar": 66,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, making it impossible to verify title claims."
+      ],
+      "reviewedAt": "2027-01-01T12:59:18.010Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Multi-Function Bottle Cap Opener Stainless Steel Adjustable Lids Off Jar Opener Labor-Saving Screw Can Opener Kitchen Gadget",
+      "url": "https://www.aliexpress.com/item/3256813659733602.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S1b14ba67b6094726af640a2837642b25E.jpg"
+      ],
+      "costZar": 53,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Title claims multiple functions and materials without verification text"
+      ],
+      "reviewedAt": "2027-01-01T12:59:20.289Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Shell Opener Kitchen Tools Commercial Open Scallops Professional Oyster Opening Tools Stainless Steel Oyster Knife Gadgets Bar",
+      "url": "https://www.aliexpress.com/item/3256812844409519.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3d38eadae7b747bfae1f1ec965c39886S.jpg"
+      ],
+      "costZar": 82,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to support title claims",
+        "llm: Title claims commercial and professional use without listing verification"
+      ],
+      "reviewedAt": "2027-01-01T12:59:19.612Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Stainless Steel Orange Peeler Citrus Fruit Opener Tool Flat Scoop Head Kitchen Gadget for Easy Peeling and Segmenting",
+      "url": "https://www.aliexpress.com/item/3256813248482581.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S340d8a5e2e3744699a5e17df99b8049ei.jpg"
+      ],
+      "costZar": 40,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Title claims easy peeling and segmenting without supporting text"
+      ],
+      "reviewedAt": "2027-01-01T12:59:17.276Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Stainless Steel Orange Peeler Citrus Fruit Opener Tool Flat Scoop Head Kitchen Gadget for Easy Peeling and Segmenting",
+    "url": "https://www.aliexpress.com/item/3256813248482581.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S340d8a5e2e3744699a5e17df99b8049ei.jpg"
+    ],
+    "costZar": 40,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": false,
+    "needsReview": true,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data",
+      "llm: Listing text not retrieved to verify title claims",
+      "llm: Title claims easy peeling and segmenting without supporting text"
+    ],
+    "reviewedAt": "2027-01-01T12:59:17.276Z"
+  },
+  "decision": "Saved as draft (medium confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}
