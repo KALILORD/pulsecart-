@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2027-01-02T11:38:33.172Z",
+  "trend": {
+    "id": "t_dbe5e88ca8",
+    "title": "Anti-scald Egg Fried Ring Professional Stainless Steel Nonstick Round Pancake Mold…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78,
+    "keywords": [
+      "anti",
+      "scald",
+      "egg",
+      "fried",
+      "ring",
+      "professional",
+      "stainless",
+      "steel"
+    ],
+    "query": "anti scald egg fried",
+    "category": "fashion",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007805721122:12000042262275385&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "10000 sold",
+    "eligible": true,
+    "observedAt": "2027-01-02T11:38:21.604Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Anti-scald Egg Fried Ring Professional Stainless Steel Nonstick Round Pancake Mold…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005007805721122:12000042262275385&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "10000 sold",
+        "score": 78
+      }
+    ]
+  },
+  "offers": [],
+  "chosen": {
+    "supplier": "Estimated — verify supplier",
+    "title": "anti scald egg fried",
+    "url": "",
+    "images": [],
+    "costZar": 250,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "low",
+    "notes": "No verifiable supplier price found automatically. Confirm a supplier, landed cost, and image before publishing."
+  },
+  "decision": "Saved as draft (low confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

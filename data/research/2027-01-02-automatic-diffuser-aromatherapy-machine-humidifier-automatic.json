@@ -1,0 +1,547 @@
+{
+  "generatedAt": "2027-01-02T11:38:33.172Z",
+  "trend": {
+    "id": "t_ab793b7545",
+    "title": "Automatic Diffuser Aromatherapy Machine Air Fragrance Air Freshener Toilet Bathroom…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 83.81572135204769,
+    "keywords": [
+      "automatic",
+      "diffuser",
+      "aromatherapy",
+      "machine",
+      "air",
+      "fragrance",
+      "air",
+      "freshener"
+    ],
+    "query": "automatic diffuser aromatherapy machine",
+    "category": "home",
+    "url": "https://www.aliexpress.com/item/3256807891087173.html",
+    "traffic": "8000 sold",
+    "eligible": true,
+    "observedAt": "2027-01-02T11:38:21.604Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "Automatic Diffuser Aromatherapy Machine Air Fragrance Air Freshener Toilet Bathroom…",
+        "url": "https://www.aliexpress.com/item/3256807891087173.html",
+        "traffic": "8000 sold",
+        "score": 83.81572135204769
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "New Aluminum Alloy Aromatherapy Machine Atomization Mineral Aromatherapy Machine Anhydrous Essential Oil Aromatherapy Machine Portable Car Diffuser Intelligent Spray Fragrance Machine Car Aromatherapy",
+      "url": "https://www.aliexpress.com/item/3256813698867935.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S8b7d9dbebcb9482a93bcf1c47f577716j.jpg"
+      ],
+      "costZar": 499,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so title claims cannot be verified.",
+        "llm: Title makes multiple explicit claims (aluminum alloy, anhydrous, intelligent spray, portable car diffuser) that lack supporting text."
+      ],
+      "reviewedAt": "2027-01-02T11:38:36.497Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "USB Rechargeable Portable Aromatherapy Diffuser, Produces Fine Mist, Suitable for Various Indoor Settings like Bedrooms, Offices, and Living Rooms",
+      "url": "https://www.aliexpress.com/item/3256813668955213.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S097810f69e1348a585451dcf0f8032d7u.png"
+      ],
+      "costZar": 234,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing",
+        "llm: Title claims cannot be verified against empty listing"
+      ],
+      "reviewedAt": "2027-01-02T11:38:36.372Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Commercial Scent Air Machine, Plug-in Waterless Aroma Diffuser with Smart LCD Display & Programmable Timer, 160ml Essential Oil Diffuser for Large Rooms, Hotels, Offices (Essential Oil NOT Included)",
+      "url": "https://www.aliexpress.com/item/3256813684964318.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S9c5ddfdb24c1423d8bdbf7866ead50aci.png"
+      ],
+      "costZar": 996,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, so claims cannot be verified"
+      ],
+      "reviewedAt": "2027-01-02T11:38:36.467Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Automatic Diffuser Aromatherapy Machine Humidifier Automatic Diffuser Aromatherapy Machine Air Fragrance Air Freshener Toilet Bathroom Aroma Essential Oil Dispenser Humidifier",
+      "url": "https://www.aliexpress.com/item/3256807498716941.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Saf7f8c6565414914ab7517bc6db533ebv.png"
+      ],
+      "costZar": 44,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Title claims multiple functions like humidifier and diffuser without supporting text"
+      ],
+      "reviewedAt": "2027-01-02T11:38:36.475Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Automatic Car Aroma Diffuser, Hotel Fragrance Diffuser, Home Aromatherapy Machine,Bathroom Deodorizer and Odor Remover",
+      "url": "https://www.aliexpress.com/item/3256813575201370.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S988d2311e38644c790fac63b8ea0c726Q.png"
+      ],
+      "costZar": 190,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved to verify title claims",
+        "llm: Title claims multiple uses (car, hotel, home, bathroom, odor remover) without supporting text"
+      ],
+      "reviewedAt": "2027-01-02T11:38:36.520Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Namste Aroma Diffuser 5000m³ Large Coverage Smart Bluetooth Essential Oils Fragrance Diffuser 800ML Scent Machine for Home Hotel Office Air Freshener",
+      "url": "https://www.aliexpress.com/item/3256813282652762.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S60371a446b1e480c82943317df595d8c8.png"
+      ],
+      "costZar": 3851,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, unable to verify title claims",
+        "llm: Title contains specific technical claims (5000m³ coverage, 800ML capacity, Smart Bluetooth) that cannot be verified"
+      ],
+      "reviewedAt": "2027-01-02T11:38:36.602Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Aroma Diffuser Scent Machine Coverage 200m³ Bluetooth APP Control Fragrance Diffuser Smell Distributor For Home Fragrance Smell",
+      "url": "https://www.aliexpress.com/item/3256807670688139.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sa45f01d30db14813a584a7c7deb842b3E.jpg"
+      ],
+      "costZar": 634,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing",
+        "llm: Cannot verify claims from title without listing text"
+      ],
+      "reviewedAt": "2027-01-02T11:38:36.609Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Automatic Diffuser Aromatherapy Machine Oil Wall-mounted Oil Aromatherapy Machine Air Purifying Automatic Diffuser Toilet Deodorization Fragrance Humidifier Colorful Night",
+      "url": "https://www.aliexpress.com/item/3256807209396429.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S1bd93c5e42a1433ba6c60434e553ddaeY.jpg"
+      ],
+      "costZar": 57,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "country": "South Africa",
+      "origin": "south-africa",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false,
+        "declaredOrigin": "South Africa"
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing",
+        "llm: Title claims cannot be verified"
+      ],
+      "reviewedAt": "2027-01-02T11:38:36.464Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Waterless Essential Oil Diffuser, 1000 sq.ft. Large Area Aroma Nebulizer, Cold Air Diffusion Technology, Quiet 30dB, 6 Speeds, Timer, USB-C Rechargeable, for Home Office Hotel Yoga",
+      "url": "https://www.aliexpress.com/item/3256813690969555.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S5dc679015c724959bea708ac8974e343l.jpg"
+      ],
+      "costZar": 1164,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing",
+        "llm: Title claims cannot be verified against empty listing text"
+      ],
+      "reviewedAt": "2027-01-02T11:38:36.411Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Christmas Gifts, Car Waterless Diffuser, Car Perfume with Adjustable Fragrance Intensity In 3 Levels, 7-Color Lights, 1300mAh Battery, Long-lasting Odor Removal, Misty Fragrance, Starts with The Car, Smart Car Aroma Diffuser for Cars, Homes, Bedrooms",
+      "url": "https://www.aliexpress.com/item/3256813641366612.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sd042f86b1bf74d559c7e5981ea08ec50X.png"
+      ],
+      "costZar": 494,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text not retrieved",
+        "llm: Title claims cannot be verified against empty text"
+      ],
+      "reviewedAt": "2027-01-02T11:38:36.405Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Waterless Aroma Diffuser, Cold Air Nebulizer, 1000 sq.ft. Large Area Coverage, Quiet Operation, USB Type-C Rechargeable, Black & White Colors, for Home Office Yoga Bedroom",
+      "url": "https://www.aliexpress.com/item/3256813690817616.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S3c7d6bae190448daa8e7d0eea1e276bfu.png"
+      ],
+      "costZar": 1164,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing",
+        "llm: Cannot verify title claims without listing text"
+      ],
+      "reviewedAt": "2027-01-02T11:38:36.565Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Automatic Diffuser Machine Professional Aroma Diffuser Electric Smell for Home Wall Mounted Fragrance Diffuser Automatic Spray Scent Air Machine For Hotel",
+      "url": "https://www.aliexpress.com/item/3256809947351462.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S85ab18f683854183b827b4da90452db1F.jpg"
+      ],
+      "costZar": 643,
+      "shippingZar": 0,
+      "deliveryDays": [
+        7,
+        14
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": false,
+      "needsReview": true,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data",
+        "llm: Listing text is missing, making it impossible to verify title claims.",
+        "llm: Title includes performance and usage claims ('Professional', 'Home', 'Wall Mounted', 'Hotel') that cannot be supported without listing details."
+      ],
+      "reviewedAt": "2027-01-02T11:38:36.758Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "Automatic Diffuser Aromatherapy Machine Humidifier Automatic Diffuser Aromatherapy Machine Air Fragrance Air Freshener Toilet Bathroom Aroma Essential Oil Dispenser Humidifier",
+    "url": "https://www.aliexpress.com/item/3256807498716941.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/Saf7f8c6565414914ab7517bc6db533ebv.png"
+    ],
+    "costZar": 44,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": false,
+    "needsReview": true,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data",
+      "llm: Listing text not retrieved to verify title claims",
+      "llm: Title claims multiple functions like humidifier and diffuser without supporting text"
+    ],
+    "reviewedAt": "2027-01-02T11:38:36.475Z"
+  },
+  "decision": "Saved as draft (medium confidence). Verify supplier and image before publishing.",
+  "localLeads": []
+}

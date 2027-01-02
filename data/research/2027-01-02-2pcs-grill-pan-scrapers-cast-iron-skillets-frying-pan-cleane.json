@@ -1,0 +1,187 @@
+{
+  "generatedAt": "2027-01-02T11:38:33.172Z",
+  "trend": {
+    "id": "t_e5c5836bc3",
+    "title": "3 size 316 Cast Iron Cleaner Kitchen Clean Pot Pans Stainless Steel Washing Supplies…",
+    "source": "aliexpress",
+    "geo": "GLOBAL",
+    "score": 78.31084275689498,
+    "keywords": [
+      "size",
+      "cast",
+      "iron",
+      "cleaner",
+      "kitchen",
+      "clean",
+      "pot",
+      "pans"
+    ],
+    "query": "size cast iron cleaner",
+    "category": "home",
+    "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013255557157:12000060703434554&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+    "traffic": "4000 sold",
+    "eligible": true,
+    "observedAt": "2027-01-02T11:38:21.604Z",
+    "signals": [
+      {
+        "source": "aliexpress",
+        "title": "3 size 316 Cast Iron Cleaner Kitchen Clean Pot Pans Stainless Steel Washing Supplies…",
+        "url": "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013255557157:12000060703434554&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct",
+        "traffic": "4000 sold",
+        "score": 78.31084275689498
+      }
+    ]
+  },
+  "offers": [
+    {
+      "supplier": "AliExpress",
+      "title": "1pc Stainless Steel Cast Iron Cleaner Chain Mail Scrubber Brush Pan Net Home Cookware Kitchen Tool Clean Accessories",
+      "url": "https://www.aliexpress.com/item/3256812953491733.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S10cfb8a33e2e4c448d5dcdb122791ddbx.jpg"
+      ],
+      "costZar": 84,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2027-01-02T11:38:37.725Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "2pcs Grill Pan Scrapers Cast Iron Skillets Frying Pan Cleaners Cookware Grill Pan Cleaner Scraper Oil Stain Cleaning Tool",
+      "url": "https://www.aliexpress.com/item/3256804142574721.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S7c1878b264854c69b0583aa761759659g.jpg"
+      ],
+      "costZar": 34,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2027-01-02T11:38:37.697Z"
+    },
+    {
+      "supplier": "AliExpress",
+      "title": "Cast Iron Pan Scraper Grill Pan Scrapers Oil Stain Cleaner Scraper Frying Pan Cleaners Striped Cookware Cleaning Tool For Pans",
+      "url": "https://www.aliexpress.com/item/3256806312747478.html",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S692beb41a3254f75b5485ba3c33483754.jpg"
+      ],
+      "costZar": 52,
+      "shippingZar": 65,
+      "deliveryDays": [
+        10,
+        18
+      ],
+      "inStock": true,
+      "confidence": "medium",
+      "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+      "origin": "overseas",
+      "local": false,
+      "verified": true,
+      "needsReview": false,
+      "evidence": {
+        "listingReachable": true,
+        "notBlocked": false,
+        "hasProductData": true,
+        "hasSupplierName": true,
+        "hasImage": true,
+        "inStock": true,
+        "hasRating": false,
+        "hasSoldCount": false
+      },
+      "evidenceNotes": [
+        "listing appears blocked / anti-bot page",
+        "overseas marketplace listing; manufacturing country not independently verified",
+        "direct listing fetch blocked; verification based on public search-result data"
+      ],
+      "reviewedAt": "2027-01-02T11:38:37.762Z"
+    }
+  ],
+  "chosen": {
+    "supplier": "AliExpress",
+    "title": "2pcs Grill Pan Scrapers Cast Iron Skillets Frying Pan Cleaners Cookware Grill Pan Cleaner Scraper Oil Stain Cleaning Tool",
+    "url": "https://www.aliexpress.com/item/3256804142574721.html",
+    "images": [
+      "https://ae-pic-a1.aliexpress-media.com/kf/S7c1878b264854c69b0583aa761759659g.jpg"
+    ],
+    "costZar": 34,
+    "shippingZar": 65,
+    "deliveryDays": [
+      10,
+      18
+    ],
+    "inStock": true,
+    "confidence": "medium",
+    "notes": "Auto-discovered from public product data. Re-check price and stock before dispatch.",
+    "origin": "overseas",
+    "local": false,
+    "verified": true,
+    "needsReview": false,
+    "evidence": {
+      "listingReachable": true,
+      "notBlocked": false,
+      "hasProductData": true,
+      "hasSupplierName": true,
+      "hasImage": true,
+      "inStock": true,
+      "hasRating": false,
+      "hasSoldCount": false
+    },
+    "evidenceNotes": [
+      "listing appears blocked / anti-bot page",
+      "overseas marketplace listing; manufacturing country not independently verified",
+      "direct listing fetch blocked; verification based on public search-result data"
+    ],
+    "reviewedAt": "2027-01-02T11:38:37.697Z"
+  },
+  "decision": "Published automatically (medium confidence, landed R99).",
+  "localLeads": []
+}
